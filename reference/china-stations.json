@@ -2,6 +2,103 @@
   "format": "card-stations-china-station-evidence-v1",
   "entries": [
     {
+      "name": "銅鑼灣",
+      "name_en": "Causeway Bay",
+      "latitude": "22.2793889",
+      "longitude": "114.1837397",
+      "osm_ref": "way/248971549",
+      "code": "03440001021C000100",
+      "line": "港島綫",
+      "city_code": "0344",
+      "evidence": [
+        {
+          "reason": "Exact native station name and explicit membership via a railway stop area.",
+          "code_source": "https://cardbal.ieb.app/",
+          "osm_snapshot": {
+            "url": "https://api.openstreetmap.org/api/0.6/way/248971549/42.json",
+            "sha256": "5a760dd2b1357914284ac163ba246f04492bdfa01081236f6e41edee6baf34f0"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/248971549",
+            "https://www.openstreetmap.org/relation/8062962",
+            "https://www.openstreetmap.org/relation/4432665",
+            "https://www.mtr.com.hk/en/customer/services/system_map.html"
+          ],
+          "route_relations": [
+            4432665
+          ],
+          "coordinate_source": {
+            "method": "Station way bounding-box centre",
+            "sha256": "5f9fc5420b763026e4e7aa6c337ac16ca0601b0a45ed07a777cc59b17cd05202",
+            "url": "https://api.openstreetmap.org/api/0.6/way/248971549/full.json"
+          }
+        }
+      ]
+    },
+    {
+      "name": "落馬洲",
+      "name_en": "Lok Ma Chau",
+      "latitude": "22.5144569",
+      "longitude": "114.0656816",
+      "osm_ref": "way/1165593256",
+      "code": "034400014F00000100",
+      "line": "東鐵綫",
+      "city_code": "0344",
+      "evidence": [
+        {
+          "reason": "Exact native station name and explicit membership via a railway stop area.",
+          "code_source": "https://cardbal.ieb.app/",
+          "osm_snapshot": {
+            "url": "https://api.openstreetmap.org/api/0.6/way/1165593256/5.json",
+            "sha256": "a97075258b53af93d4ce0af4a58a75eba68ba4090a65023efc516600fd345a83"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/1165593256",
+            "https://www.openstreetmap.org/relation/9772518",
+            "https://www.openstreetmap.org/relation/4248589",
+            "https://www.mtr.com.hk/en/customer/tickets/to_form_lw_lmc.html"
+          ],
+          "route_relations": [
+            4248589
+          ],
+          "coordinate_source": {
+            "method": "Station way bounding-box centre",
+            "sha256": "bd2ddbcccf48552dc4030e34b30da3f2cb339ef19d9fcc130f1035b142cb8641",
+            "url": "https://api.openstreetmap.org/api/0.6/way/1165593256/full.json"
+          }
+        }
+      ]
+    },
+    {
+      "name": "大埔墟",
+      "name_en": "Tai Po Market",
+      "latitude": "22.4446507",
+      "longitude": "114.1706348",
+      "osm_ref": "node/4338478841",
+      "code": "034400014F49000100",
+      "line": "東鐵綫",
+      "city_code": "0344",
+      "evidence": [
+        {
+          "reason": "Exact native station name and explicit membership via a railway stop area.",
+          "code_source": "https://cardbal.ieb.app/",
+          "osm_snapshot": {
+            "url": "https://api.openstreetmap.org/api/0.6/node/4338478841/12.json",
+            "sha256": "d31257f4cc6fbdd581ebb2f7ad9b3479cba985e6646631e877461de17f240b32"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/4338478841",
+            "https://www.openstreetmap.org/relation/6465259",
+            "https://www.openstreetmap.org/relation/4248591",
+            "https://www.mtr.com.hk/en/corporate/operations/station_east_tpm.html"
+          ],
+          "route_relations": [
+            4248591
+          ]
+        }
+      ]
+    },
+    {
       "code": "1000010001",
       "city_code": "1000",
       "name": "高井",
@@ -2741,6 +2838,41 @@
       ]
     },
     {
+      "name": "山东博物馆",
+      "name_en": "Shandong Museum",
+      "latitude": "36.6549096",
+      "longitude": "117.0868107",
+      "osm_ref": "way/664622589",
+      "code": "4510040019",
+      "line": "4号线",
+      "line_code": "451004",
+      "city_code": "4510",
+      "evidence": [
+        {
+          "reason": "Exact native station name and explicit membership via a railway stop area.",
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Shandong/Jinan/metro-tu.csv",
+          "osm_snapshot": {
+            "url": "https://api.openstreetmap.org/api/0.6/way/664622589/3.json",
+            "sha256": "0d2ca44dbade1b404e6717b570484414e0274def01dbc88ee6cebc290ec88278"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/664622589",
+            "https://www.openstreetmap.org/relation/20009474",
+            "https://www.openstreetmap.org/relation/20008328",
+            "https://www.jinan.gov.cn/col/col118356/art/2026/art_cad07f633e18480ead237bb4ed61f1ca.html"
+          ],
+          "route_relations": [
+            20008328
+          ],
+          "coordinate_source": {
+            "method": "Station way bounding-box centre",
+            "sha256": "917c750b25bb7e41548de971bef67092b10151ef4a874ca0b2956f0462629376",
+            "url": "https://api.openstreetmap.org/api/0.6/way/664622589/full.json"
+          }
+        }
+      ]
+    },
+    {
       "code": "45200218",
       "city_code": "4520",
       "name": "四川路（轮渡）",
@@ -3093,6 +3225,36 @@
             "longitude": "https://www.openstreetmap.org/node/8988340199",
             "osm_ref": "https://www.openstreetmap.org/node/8988340199"
           }
+        }
+      ]
+    },
+    {
+      "name": "工业四路",
+      "name_en": "Gongye 4th Road",
+      "latitude": "30.6101911",
+      "longitude": "114.4000681",
+      "osm_ref": "node/2134350590",
+      "code": "521000040456045600",
+      "line": "4号线",
+      "line_code": "52100004",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "reason": "Exact native station name and explicit membership via a railway stop area.",
+          "code_source": "https://cardbal.ieb.app/",
+          "osm_snapshot": {
+            "url": "https://api.openstreetmap.org/api/0.6/node/2134350590/5.json",
+            "sha256": "2a83c51a65841e8fa225ec9c1fa38faa50a9efcd3acfdb5348d76d6b22d8f792"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/2134350590",
+            "https://www.openstreetmap.org/relation/19352906",
+            "https://www.openstreetmap.org/relation/9633081",
+            "https://fgw.wuhan.gov.cn/xwzx/fgyw/202001/t20200115_857840.html"
+          ],
+          "route_relations": [
+            9633081
+          ]
         }
       ]
     },

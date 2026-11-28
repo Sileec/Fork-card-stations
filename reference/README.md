@@ -18,7 +18,7 @@ upstream repository, rather than this repository.
 | [china-osm.json](china-osm.json) | `card-stations-china-osm-provenance-v1`: `source_snapshots` records city-scoped OSM payload and query hashes; `line_memberships` cites route relation IDs; `bilingual_names` preserves source tags. |
 | [china-stations.json](china-stations.json) | `card-stations-china-station-evidence-v1`: `entries` joins exact `code` values to current CSV identity fields and an `evidence` array of public sources, field sources, and historical names. `excluded_osm_ref` distinguishes an incorrect station body from the accepted identity. |
 | [name-equivalences.json](name-equivalences.json) | `card-stations-name-equivalences-v1`: `entries` identifies each exact code, retained native name, documented equivalent name, OSM identity, route memberships, and source citations. |
-| [tunion-aliases.json](tunion-aliases.json) | `card-stations-tunion-aliases-v1`: `aliases` maps complete observed keys to an existing `station_code`, with independent OSM identity and public station sources. Keys are exact matches, never prefixes. |
+| [tunion-aliases.json](tunion-aliases.json) | `card-stations-tunion-aliases-v1`: `aliases` maps complete observed keys to an existing `station_code`, with independent OSM identity and public station sources. `terminals` records full, city- and record-scoped terminal IDs, with the independent station identity and any published prefix used as corroboration. |
 | [tripreader-provenance.json](tripreader-provenance.json) | `sources` pins the upstream repository revision and individual file hashes, and identifies the separate APK supplement and its terms. |
 
 OSM establishes physical identity; it does not establish a card lookup code.
@@ -34,6 +34,8 @@ including trailing zeroes. See the [matching rules](../AGENTS.md) and
 - `sources` pins official data revisions, hashes, OSM object-version URL
   templates, and public source locations.
 - `observed_alias_codes` lists accepted complete lookup keys.
+- `settlement_alias_districts` groups additional accepted keys by their exact
+  official district and pins the public observation aggregate by checksum.
 - `official_seoul_stations` records official station ID and name bridges.
 - `osm_matches` records accepted OSM identities, object versions, and matching
   rules for the listed codes.

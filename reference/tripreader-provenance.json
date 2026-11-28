@@ -82,6 +82,23 @@
       "url": "https://github.com/HaoTian22/tripreader-data"
     },
     {
+      "attribution": "Domosekai Limited and Trip Reader data contributors",
+      "files": {
+        "Guangdong/Guangzhou/metro-yct.csv": "475e82e9d73c833af9df26fc113bf5f3dbacfb0033a32b14826840a14892fb26",
+        "Guangdong/Shenzhen/cu.csv": "8de0df1f0cd7ddd66f5deda6f64947a2b2bfc6da5511d8d6a06e464c0d3f659f",
+        "Guangxi/Nanning/metro-tu.csv": "a7b2b8762f0f280b35d2fbbebc437d28f4e21030fcca0a4a32564363af758940",
+        "Shandong/Jinan/metro-tu.csv": "ea8fbf5b36c73a87d706b7e080084fb52f41e77f76dd1774bc4611177dcaeca2"
+      },
+      "license": "CC-BY-4.0",
+      "revision": "a64e36604de1a834d80182272726dba8408a421b",
+      "url": "https://github.com/HaoTian22/tripreader-data",
+      "notes": "One Jinan station key, two Guangzhou Lingnan Pass terminals, two Nanning SFI 18 terminals, and Shenzhen CU prefixes that corroborate three complete SFI 1E terminal observations.",
+      "protocol_reference": {
+        "url": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+        "sha256": "63fb6485a0b330b2d8ee22211deded6fa465f14a9a1f6895563c7fe814d04476"
+      }
+    },
+    {
       "attribution": "Domosekai Limited, Trip Reader 读卡识途",
       "license": "APK data terms not specified",
       "notes": "Three rail station-code/name pairs absent from the existing registry, plus 4014 exact terminal-to-station aliases matching published gate IDs. Eleven aliases resolve the current name 长安. Literal data from the official APK; no application code or executable is redistributed.",

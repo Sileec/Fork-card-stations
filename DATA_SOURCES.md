@@ -12,6 +12,8 @@ path to its license.
 | Japanese FeliCa and bus code/name registries | Existing CardBal code tables | No upstream grant recorded |
 | T-Union stations, lines, gates, and Shanghai/Shenzhen CU prefixes | Domosekai Limited and Trip Reader data contributors, [domosekai/tripreader-data](https://github.com/domosekai/tripreader-data), revision `c5584d6b8d9a39d7162b7b9781134be52db66186` | [CC BY 4.0](licenses/CC-BY-4.0.txt) |
 | Additional T-Union station codes (including Wuhan), station renames, Hangzhou Metro CU terminals, and Lingnan Pass metro terminals | Domosekai Limited and Trip Reader data contributors, [HaoTian22/tripreader-data](https://github.com/HaoTian22/tripreader-data) (maintained fork), revision `3b54dbb90607826c4ab7bfa697fa255c4480971e` | [CC BY 4.0](licenses/CC-BY-4.0.txt) |
+| Shandong Museum station key, Guangzhou Lingnan Pass terminals, and Nanning T-Union terminals | Domosekai Limited and Trip Reader data contributors, [HaoTian22/tripreader-data](https://github.com/HaoTian22/tripreader-data/tree/a64e36604de1a834d80182272726dba8408a421b), revision `a64e36604de1a834d80182272726dba8408a421b` | [CC BY 4.0](licenses/CC-BY-4.0.txt) |
+| Reported station and terminal keys | [CardBal public station requests](https://cardbal.ieb.app/) and the independent railway identities cited under `reference/` | Public station facts only |
 | Chinese coordinates and OSM names | [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | [ODbL 1.0](licenses/ODbL-1.0.txt) |
 | Three Taizhou station codes and reviewed terminal-to-station links | Domosekai Limited, Trip Reader 读卡识途 1.7.17-cn | APK data terms not specified; not relicensed |
 | Base Korean location aliases | [iebb/korean-stations](https://github.com/iebb/korean-stations), revision `f63c4050f862f4b64a530bf923d5f21cd2698847`, SHA-256 `a8b3076d10bd19a18f00fff650b4c96ddfa26d2f7fc458fa801911c4e10e86c0` | Korean public-sector datasets (KORAIL KOTRIS, MOLIT, Seoul Metropolitan Government, Busan BIMS, KRIC, Daegu Transportation Corporation), each under its publisher's terms; Seoul data is [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) |
@@ -54,7 +56,9 @@ The OSM source snapshots are dated 2026-10-28:
 - [Name equivalences](reference/name-equivalences.json) records former and
   short/full names with Wikipedia and OSM citations.
 - [Exact T-Union aliases](reference/tunion-aliases.json) records complete
-  observed keys and their independently established station identities.
+  observed station and terminal keys and their independently established station
+  identities in Chengdu and Shenzhen. The complete Wuhan and Hong Kong station
+  keys are recorded under Chinese station evidence.
 
 Cited Wikipedia articles, operator publications, and government naming records
 establish historical names. Their coordinates and station numbers are not

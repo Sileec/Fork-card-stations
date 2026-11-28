@@ -24,6 +24,167 @@
         "https://www.openstreetmap.org/relation/8297270",
         "https://www.openstreetmap.org/relation/6517083"
       ]
+    },
+    {
+      "code": "651000010126000000",
+      "station_code": "65100126",
+      "name": "天府广场",
+      "osm_ref": "node/7417454927",
+      "code_evidence": "Complete observed card lookup key. Applies only to this exact string.",
+      "code_source": "https://cardbal.ieb.app/",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/7417454927/9.json",
+        "sha256": "6fa637dd5ff6a975233051c8378d3505179367ac9e4f4fb0f8fba748a03a37db"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/7417454927",
+        "https://www.openstreetmap.org/relation/2381510",
+        "https://www.openstreetmap.org/relation/2381768"
+      ]
+    },
+    {
+      "code": "651000010128000000",
+      "station_code": "65100128",
+      "name": "华西坝",
+      "osm_ref": "node/7622913645",
+      "code_evidence": "Complete observed card lookup key. Applies only to this exact string.",
+      "code_source": "https://cardbal.ieb.app/",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/7622913645/2.json",
+        "sha256": "ecfa0ac9e97e062c85c0b6ea28a38b5fdb3e3cb2cceb7978711799529772224c"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/7622913645",
+        "https://www.openstreetmap.org/relation/2381505",
+        "https://www.openstreetmap.org/relation/2381768"
+      ]
+    },
+    {
+      "code": "651000030315000000",
+      "station_code": "65100315",
+      "name": "马超西路",
+      "osm_ref": "node/10773578580",
+      "code_evidence": "Complete observed card lookup key. Applies only to this exact string.",
+      "code_source": "https://cardbal.ieb.app/",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/10773578580/2.json",
+        "sha256": "89d3d4d69d1a7da9a05e55b37c5dabbed607a865a8e5556f0f5da3a6bc934e08"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/10773578580",
+        "https://www.openstreetmap.org/relation/15663237",
+        "https://www.openstreetmap.org/relation/8297265"
+      ]
+    },
+    {
+      "code": "651000060647000000",
+      "station_code": "65100647",
+      "name": "牛王庙",
+      "osm_ref": "node/8242639362",
+      "code_evidence": "Complete observed card lookup key. Applies only to this exact string.",
+      "code_source": "https://cardbal.ieb.app/",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/8242639362/4.json",
+        "sha256": "7855b1ea9d6cf7ccd98118c547e564f9507434bc951ea6d021f34b20a84804e5"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/8242639362",
+        "https://www.openstreetmap.org/relation/12038957",
+        "https://www.openstreetmap.org/relation/9627850"
+      ]
+    }
+  ],
+  "terminals": [
+    {
+      "code": "TU:5840:1E:0000000243017118",
+      "name": "高新中",
+      "line": "13号线",
+      "osm_ref": "node/12456016669",
+      "code_source": "https://cardbal.ieb.app/",
+      "corroborating_prefix": "518043017",
+      "prefix_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Guangdong/Shenzhen/cu.csv",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/12456016669/2.json",
+        "sha256": "e1b35246ac8dc4a62d530c34c4dfb1a7aeefa3d422c675de4671efb829b5c7c8"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/12456016669",
+        "https://www.openstreetmap.org/relation/18473832",
+        "https://www.openstreetmap.org/relation/18470805",
+        "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/dt/ywxx/dtxlxx/content/post_11086812.html"
+      ]
+    },
+    {
+      "code": "TU:5840:1E:0000000244011110",
+      "name": "岗厦北",
+      "line": "14号线",
+      "osm_ref": "node/6715085280",
+      "code_source": "https://cardbal.ieb.app/",
+      "corroborating_prefix": "518044011",
+      "prefix_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Guangdong/Shenzhen/cu.csv",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/6715085280/10.json",
+        "sha256": "90092d28df462ee5b262140b077edfabc3750511038bac8503859c59a3514167"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6715085280",
+        "https://www.openstreetmap.org/relation/14765812",
+        "https://www.openstreetmap.org/relation/14752075",
+        "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/dt/ywxx/dtxlxx/content/post_11086812.html"
+      ]
+    },
+    {
+      "code": "TU:5840:1E:0000000244011154",
+      "name": "岗厦北",
+      "line": "14号线",
+      "osm_ref": "node/6715085280",
+      "code_source": "https://cardbal.ieb.app/",
+      "corroborating_prefix": "518044011",
+      "prefix_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Guangdong/Shenzhen/cu.csv",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/6715085280/10.json",
+        "sha256": "90092d28df462ee5b262140b077edfabc3750511038bac8503859c59a3514167"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6715085280",
+        "https://www.openstreetmap.org/relation/14765812",
+        "https://www.openstreetmap.org/relation/14752075",
+        "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/dt/ywxx/dtxlxx/content/post_11086812.html"
+      ]
+    },
+    {
+      "code": "TU:6110:18:413106074451",
+      "name": "青秀山",
+      "line": "3号线",
+      "osm_ref": "node/6524758273",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Guangxi/Nanning/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/6524758273/4.json",
+        "sha256": "a6a82ff8a6ee5353eae76b43c1644a04cf2a7f04e440d8261c2163f08ade845e"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6524758273",
+        "https://www.openstreetmap.org/relation/9656333",
+        "https://www.openstreetmap.org/relation/9656349"
+      ]
+    },
+    {
+      "code": "TU:6110:18:413106074559",
+      "name": "埌西",
+      "line": "3号线",
+      "osm_ref": "node/6524768687",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/a64e36604de1a834d80182272726dba8408a421b/Guangxi/Nanning/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "osm_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/6524768687/7.json",
+        "sha256": "9cf743b39f1852a852cc85c27929179f856f84e4e28488fd7916ff85bcc257d7"
+      },
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6524768687",
+        "https://www.openstreetmap.org/relation/9656335",
+        "https://www.openstreetmap.org/relation/9656349"
+      ]
     }
   ]
 }

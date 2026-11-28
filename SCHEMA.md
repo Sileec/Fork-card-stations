@@ -48,8 +48,9 @@ them. Routing tables are documented in `routing/README.md`.
 
 ## Shenzhen terminal lookup
 
-For T-Union travel city `5840`, an eight-byte terminal starting `00000002`
-uses `5180` followed by the terminal's final four bytes (eight hex characters)
+For T-Union travel city `5840`, look up the complete SFI `1E` terminal in
+`data/t-union/terminals/1e/5840.csv` when available. For the prefix lookup, an
+eight-byte terminal starting `00000002` uses `5180` followed by the terminal's final four bytes (eight hex characters)
 as its lookup key. Match the longest published prefix in
 `data/t-union/cityunion/5180.csv`. A City Union PBOC terminal beginning `5180`
 uses that table directly.
