@@ -14,7 +14,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 70100113,南垭路,Nanya Road,,701001,1号线,26.6189961,106.7006799,node/11434697411,tripreader-public
 70100114,八鸽岩,Bageyan,,701001,1号线,26.6007358,106.6993003,node/4632174228,tripreader-public
 70100115,北京路,Beijing Road,,701001,1号线,26.5967083,106.7023315,node/11433144996,tripreader-public
-70100116,喷水池,,,701001,1号线,26.5871705,106.7065389,node/8676808954,tripreader-public
+70100116,喷水池,Penshuichi,,701001,1号线,26.5871705,106.7065389,node/8676808954,tripreader-public
 70100117,中山西路,West Zhongshan Road,,701001,1号线,26.5809267,106.7060605,node/4632174226,tripreader-public
 70100118,河滨公园,Hebin Park,,701001,1号线,26.5731596,106.7041043,node/11434697399,tripreader-public
 70100119,贵阳火车站,Guiyang Railway Station,,701001,1号线,26.561032,106.6997822,node/11434697392,tripreader-public
@@ -43,14 +43,14 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 70100217,黔春路,,,701002,2号线,26.5843421,106.6764306,node/4656392937,tripreader-public
 70100218,延安西路,West Yan'an Road,,701002,2号线,26.5854316,106.6942772,node/8676920072,tripreader-public
 70100219,紫林庵,Zilin'an,,701002,2号线,26.5856932,106.7015134,node/8676877365,tripreader-public
-70100220,喷水池,,,701002,2号线,26.5871705,106.7065389,node/8676808954,tripreader-public
-70100221,阳明祠,,,701002,2号线,26.5858925,106.7193777,node/8676838634,tripreader-public
-70100222,省人民医院,,,701002,2号线,26.5805438,106.7209113,node/8676838637,tripreader-public
+70100220,喷水池,Penshuichi,,701002,2号线,26.5871705,106.7065389,node/8676808954,tripreader-public
+70100221,阳明祠,Yangmingci,,701002,2号线,26.5858925,106.7193777,node/8676838634,tripreader-public
+70100222,省人民医院,Shengyi,,701002,2号线,26.5805438,106.7209113,node/8676838637,tripreader-public
 70100223,宝山南路,,,701002,2号线,26.5739695,106.7252626,node/8676796685,tripreader-public
 70100224,油榨街,Youzhajie,,701002,2号线,26.5653284,106.7281287,node/8676796692,tripreader-public
 70100225,贵钢,Guigang,,701002,2号线,26.5586848,106.7280863,node/8676796701,tripreader-public
 70100226,富源北路,Fuyuanbeilu,,701002,2号线,26.5528278,106.7355681,node/8674529712,tripreader-public
-70100227,森林公园,,,701002,2号线,26.5499398,106.7664901,node/8674529714,tripreader-public
+70100227,森林公园,Senlingongyuan,,701002,2号线,26.5499398,106.7664901,node/8674529714,tripreader-public
 70100228,见龙洞,Jianlongdong,,701002,2号线,26.5501748,106.776521,node/8674529713,tripreader-public
 70100229,龙洞堡机场,Longdongbao International Airport,,701002,2号线,26.5473887,106.7949367,node/4656392948,tripreader-public
 70100230,小碧,Xiaobi,,701002,2号线,26.5383824,106.7852788,node/4656392949,tripreader-public

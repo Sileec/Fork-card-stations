@@ -22,7 +22,7 @@ reports in the matching station or terminal reference below.
 
 | File | Format and contents |
 | --- | --- |
-| [china-osm.json](china-osm.json) | `card-stations-china-osm-provenance-v1`: `source_snapshots` records city-scoped OSM payload and query hashes; `line_memberships` cites route relation IDs; `bilingual_names` preserves source tags. |
+| [china-osm.json](china-osm.json) | `card-stations-china-osm-provenance-v1`. `source_snapshots` records city-scoped OSM payload and query hashes. `line_memberships` cites route relation IDs. `bilingual_names` preserves source tags. `station_field_sources` pins the Geofabrik extract, OSM API batches and published transport sources behind station-field evidence. |
 | [china-stations.json](china-stations.json) | `card-stations-china-station-evidence-v1`: `entries` joins exact `code` values to current CSV identity fields and an `evidence` array of public sources, field sources, and historical names. `excluded_osm_ref` distinguishes an incorrect station body from the accepted identity. |
 | [name-equivalences.json](name-equivalences.json) | `card-stations-name-equivalences-v1`: `entries` identifies each exact code, retained native name, documented equivalent name, OSM identity, route memberships, and source citations. |
 | [tunion-aliases.json](tunion-aliases.json) | `card-stations-tunion-aliases-v1`: `aliases` maps complete observed keys to an existing `station_code`, with independent OSM identity and public station sources. `terminals` records full, city- and record-scoped terminal IDs, with the independent station identity and any published prefix used as corroboration. |

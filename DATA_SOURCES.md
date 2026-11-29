@@ -49,7 +49,11 @@ and the separate APK supplement. The APK supplies three station codes, `34503113
 (仙居南), `34503116` (临海南), and `34503119` (台州西), plus exact terminal links.
 No APK, decompiled code, card identifiers, or travel histories are distributed.
 
-The OSM source snapshots are dated 2026-10-28:
+Chinese map references and English labels come from city-scoped Overpass
+snapshots, the [Geofabrik China extract](https://download.geofabrik.de/asia/china.html),
+and versioned OSM objects. Published English designations from municipal
+transport sources supplement the OSM labels. Official route records verify
+cross-boundary stations in the same card-code group.
 
 - [China OSM provenance](reference/china-osm.json) records source and query
   hashes, explicit line memberships, and bilingual source tags.

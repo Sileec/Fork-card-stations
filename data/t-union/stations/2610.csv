@@ -16,14 +16,14 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 261001FF0F,太平桥,,,261001FF,1号线,45.7925769,126.6813483,node/8948967845,tripreader-public
 261001FF10,交通学院,Jiaotongxueyuan,,261001FF,1号线,45.7856727,126.6811678,node/9238112432,tripreader-public
 261001FF11,桦树街,Huashu Street,,261001FF,1号线,45.7860909,126.6918757,node/9238112433,tripreader-public
-261001FF12,哈尔滨东站,,,261001FF,1号线,45.7865776,126.7056057,node/678564923,tripreader-public
+261001FF12,哈尔滨东站,Harbin East,,261001FF,1号线,45.7865776,126.7056057,node/678564923,tripreader-public
 261001FF56,新疆大街,Xinjiang Street,,261001FF,1号线,45.6038172,126.6266745,node/4632610692,tripreader-public
 261001FF57,渤海路,Bohai Road,,261001FF,1号线,45.6134208,126.641867,node/4632610584,tripreader-public
 261001FF58,镜泊路,Jingpo Road,,261001FF,1号线,45.6305489,126.6305495,node/4632610581,tripreader-public
 261001FF59,瓦盆窑,Wapenyao,,261001FF,1号线,45.6436291,126.6274213,node/4632610574,tripreader-public
 261001FF5A,同江路,Tongjiang Road,,261001FF,1号线,45.6543645,126.6187878,node/4632610567,tripreader-public
 261002FF1F,江北大学城,Jiangbei University Town,江北大學城,261002FF,2号线,45.8718244,126.5375245,node/9024004191,tripreader-public
-261002FF20,哈尔滨北站,,,261002FF,2号线,45.8480841,126.5295861,node/3701366547,tripreader-public
+261002FF20,哈尔滨北站,Harbin North,,261002FF,2号线,45.8480841,126.5295861,node/3701366547,tripreader-public
 261002FF21,大耿家,Dagengjia,,261002FF,2号线,45.83315,126.5345838,node/9112308404,tripreader-public
 261002FF22,龙川路,Longchuan Road,,261002FF,2号线,45.8212169,126.5434384,node/6898644315,tripreader-public
 261002FF23,世茂大道,Shimao Avenue,,261002FF,2号线,45.8049263,126.5465636,node/7921695493,tripreader-public
@@ -32,7 +32,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 261002FF26,人民广场,People's Square,人民廣場,261002FF,2号线,45.7714628,126.5980977,node/8416679114,tripreader-public
 261002FF27,中央大街,Zhongyang Street,,261002FF,2号线,45.7669453,126.6106826,node/8416702418,tripreader-public
 261002FF28,尚志大街,Shangzhi Street,,261002FF,2号线,45.7638942,126.6192513,node/8416702419,tripreader-public
-261002FF29,哈尔滨站,,,261002FF,2号线,45.7600422,126.6254465,node/334358067,tripreader-public
+261002FF29,哈尔滨站,Harbin,,261002FF,2号线,45.7600422,126.6254465,node/334358067,tripreader-public
 261002FF2A,博物馆,Museum of Heilongjiang Province,,261002FF,2号线,45.7563803,126.6377342,node/9238176869,tripreader-public
 261002FF2B,工人文化宫,Workers' Cultural Palace,,261002FF,2号线,45.7482309,126.6477244,node/9295531281,tripreader-public
 261002FF2C,省政府,The People's Government of Heilongjiang Province,,261002FF,2号线,45.740783,126.6570442,node/7921695524,tripreader-public
@@ -42,7 +42,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 261002FF30,东北农业大学,Northeast Agricultural University,,261002FF,2号线,45.7276694,126.7179532,node/8627304262,tripreader-public
 261002FF31,气象台,Meteorological Observatory,,261002FF,2号线,45.7249003,126.7366447,node/8416702455,tripreader-public
 261003FF01,城乡路,Chengxiang Road,,261003FF,3号线,45.7099136,126.5613823,node/9284589718,tripreader-public
-261003FF02,哈尔滨西站,,,261003FF,3号线,45.7051442,126.5723242,node/2155516551,tripreader-public
+261003FF02,哈尔滨西站,Harbin West,,261003FF,3号线,45.7051442,126.5723242,node/2155516551,tripreader-public
 261003FF03,凯盛源广场,Kaishengyuan Plaza,,261003FF,3号线,45.6993889,126.5793537,node/12762270327,tripreader-public
 261003FF04,哈西大街,Haxi Street,,261003FF,3号线,45.6935274,126.5906464,node/12757032503,tripreader-public
 261003FF05,医大二院,The Second Affiliated Hospital of Harbin Medical University,醫大二院,261003FF,3号线,45.6955916,126.6097981,node/9293218193,tripreader-public

@@ -45,7 +45,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 332000020045,倪家堰,Nijiayan,33200002,2号线,29.9009679,121.5626492,node/12595222575,tripreader-public
 332000020046,压赛堰,Yasaiyan,33200002,2号线,29.9060855,121.5712711,node/8601597127,tripreader-public
 332000020047,大通桥,Datong Bridge,33200002,2号线,29.9066747,121.5777516,node/7040297617,tripreader-public
-332000020048,孔浦,,33200002,2号线,29.9070088,121.5882596,node/12597662358,tripreader-public
+332000020048,孔浦,Kongpu,33200002,2号线,29.9070088,121.5882596,node/12597662358,tripreader-public
 332000020049,路林,Lulin,33200002,2号线,29.9116491,121.6085494,node/12597897572,tripreader-public
 332000020050,三官堂,Sanguantang,33200002,2号线,29.914392,121.6159852,node/9385517461,tripreader-public
 332000020051,宁波大学,Ningbo University,33200002,2号线,29.9141469,121.6311117,node/12587372092,tripreader-public
@@ -122,72 +122,72 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 332000050055,永茂路,Yongmao Road,33200005,5号线,29.9519222,121.579859,node/7781000619,tripreader-fork
 332000050056,镇海大道（慈海）,Zhenhai Avenue(Cihai),33200005,5号线,29.9696617,121.5801976,node/12520995759,tripreader-fork
 332000050057,骆驼桥,Luotuo Bridge,33200005,5号线,29.9870093,121.5813602,node/7781000608,tripreader-fork
-332000060032,古林,,33200006,6号线,,,,tripreader-fork
-332000060033,云林西路,,33200006,6号线,,,,tripreader-fork
-332000060034,集士港,,33200006,6号线,,,,tripreader-fork
-332000060035,汇士路,,33200006,6号线,,,,tripreader-fork
-332000060036,卖面桥,,33200006,6号线,,,,tripreader-fork
-332000060037,宋家漕,,33200006,6号线,,,,tripreader-fork
-332000060038,望春桥,,33200006,6号线,,,,tripreader-fork
-332000060039,市中医院,,33200006,6号线,,,,tripreader-fork
-332000060040,翠柏里,,33200006,6号线,,,,tripreader-fork
-332000060041,新芝路,,33200006,6号线,,,,tripreader-fork
-332000060042,宁波大剧院,,33200006,6号线,,,,tripreader-fork
-332000060043,正大路,,33200006,6号线,,,,tripreader-fork
-332000060044,庆丰桥东,,33200006,6号线,,,,tripreader-fork
-332000060045,明楼,,33200006,6号线,,,,tripreader-fork
-332000060046,明珠路,,33200006,6号线,,,,tripreader-fork
-332000060047,沧海北路,,33200006,6号线,,,,tripreader-fork
-332000060048,院士路,,33200006,6号线,,,,tripreader-fork
-332000060049,聚贤路,,33200006,6号线,,,,tripreader-fork
-332000060050,梅墟,,33200006,6号线,,,,tripreader-fork
-332000060051,谢墅,,33200006,6号线,,,,tripreader-fork
-332000060052,小港西,,33200006,6号线,,,,tripreader-fork
-332000060053,衙前,,33200006,6号线,,,,tripreader-fork
-332000060054,红联,,33200006,6号线,,,,tripreader-fork
-332000070031,云龙,,33200007,7号线,,,,tripreader-fork
-332000070032,小洋江,,33200007,7号线,,,,tripreader-fork
-332000070033,安石路,,33200007,7号线,,,,tripreader-fork
-332000070034,回龙,,33200007,7号线,,,,tripreader-fork
-332000070035,尚德路,,33200007,7号线,,,,tripreader-fork
-332000070036,邱隘,,33200007,7号线,,,,tripreader-fork
-332000070037,盛莫路,,33200007,7号线,,,,tripreader-fork
-332000070038,北明程路,,33200007,7号线,,,,tripreader-fork
-332000070039,民安东路,,33200007,7号线,,,,tripreader-fork
-332000070040,新天路,,33200007,7号线,,,,tripreader-fork
-332000070041,福民公园,,33200007,7号线,,,,tripreader-fork
-332000070042,体育馆,,33200007,7号线,,,,tripreader-fork
-332000070043,曙光,,33200007,7号线,,,,tripreader-fork
-332000070044,外滩大桥,,33200007,7号线,,,,tripreader-fork
-332000070045,宁波大剧院,,33200007,7号线,,,,tripreader-fork
-332000070046,湾头,,33200007,7号线,,,,tripreader-fork
-332000070047,云飞路（康桥南）,,33200007,7号线,,,,tripreader-fork
-332000070048,宁慈东路,,33200007,7号线,,,,tripreader-fork
-332000070049,应嘉路,,33200007,7号线,,,,tripreader-fork
-332000070050,骆兴,,33200007,7号线,,,,tripreader-fork
-332000070051,镇海大道（慈海）,,33200007,7号线,,,,tripreader-fork
-332000070052,镇海市民广场,,33200007,7号线,,,,tripreader-fork
-332000070053,贵驷,,33200007,7号线,,,,tripreader-fork
-332000070054,明海北路,,33200007,7号线,,,,tripreader-fork
-332000070055,俞范,,33200007,7号线,,,,tripreader-fork
-332000080032,寒松路,,33200008,8号线,,,,tripreader-fork
-332000080033,学府路,,33200008,8号线,,,,tripreader-fork
-332000080034,南部商务区,,33200008,8号线,,,,tripreader-fork
-332000080035,鄞州公园南,,33200008,8号线,,,,tripreader-fork
-332000080036,庙堰,,33200008,8号线,,,,tripreader-fork
-332000080037,堇山西路,,33200008,8号线,,,,tripreader-fork
-332000080038,段塘,,33200008,8号线,,,,tripreader-fork
-332000080039,南苑,,33200008,8号线,,,,tripreader-fork
-332000080040,丽园南路,,33200008,8号线,,,,tripreader-fork
-332000080041,联丰,,33200008,8号线,,,,tripreader-fork
-332000080042,泽民,,33200008,8号线,,,,tripreader-fork
-332000080043,市中医院,,33200008,8号线,,,,tripreader-fork
-332000080044,青林湾,,33200008,8号线,,,,tripreader-fork
-332000080045,榭嘉,,33200008,8号线,,,,tripreader-fork
-332000080046,洪大路,,33200008,8号线,,,,tripreader-fork
-332000080047,洪盛路,,33200008,8号线,,,,tripreader-fork
-332000080048,洪塘,,33200008,8号线,,,,tripreader-fork
-332000080049,开元路,,33200008,8号线,,,,tripreader-fork
+332000060032,古林,Gulin,33200006,6号线,29.8366593,121.4320993,node/13456668261,tripreader-fork
+332000060033,云林西路,Yunlin West Road,33200006,6号线,29.8512211,121.4335357,node/13456668262,tripreader-fork
+332000060034,集士港,Jishigang,33200006,6号线,29.8633906,121.4339273,node/13456668263,tripreader-fork
+332000060035,汇士路,Huishi Road,33200006,6号线,29.8759447,121.4442055,node/13456668264,tripreader-fork
+332000060036,卖面桥,MaiMianqiao,33200006,6号线,29.8777948,121.4683279,node/13456668265,tripreader-fork
+332000060037,宋家漕,Songjiacao,33200006,6号线,29.8814880,121.4861754,node/13456668266,tripreader-fork
+332000060038,望春桥,Wangchun Bridge,33200006,6号线,29.8842407,121.5047501,node/5325681122,tripreader-fork
+332000060039,市中医院,Ningbo Traditional Chinese Medicine Hospital,33200006,6号线,29.8906760,121.5149656,node/12960770401,tripreader-fork
+332000060040,翠柏里,Cuibaili,33200006,6号线,29.8907427,121.5280389,node/9863371226,tripreader-fork
+332000060041,新芝路,Xinzhi Road,33200006,6号线,29.8897739,121.5352960,node/13456668267,tripreader-fork
+332000060042,宁波大剧院,Ningbo Grand Theater,33200006,6号线,29.8921269,121.5462994,node/13104019857,tripreader-fork
+332000060043,正大路,Zhengda Road,33200006,6号线,29.8919400,121.5575737,node/12595222574,tripreader-fork
+332000060044,庆丰桥东,Qingfeng Bridge East,33200006,6号线,29.8851636,121.5733847,node/13456668269,tripreader-fork
+332000060045,明楼,Minglou,33200006,6号线,29.8812453,121.5845856,node/9921885314,tripreader-fork
+332000060046,明珠路,Mingzhu Road,33200006,6号线,29.8847746,121.5940826,node/13456668270,tripreader-fork
+332000060047,沧海北路,Canghai North Road,33200006,6号线,29.8892297,121.5991500,node/13456668271,tripreader-fork
+332000060048,院士路,Yuanshi Road,33200006,6号线,29.8911463,121.6182639,node/9385517449,tripreader-fork
+332000060049,聚贤路,Juxian Road,33200006,6号线,29.8910982,121.6300169,node/13456668272,tripreader-fork
+332000060050,梅墟,Meixu,33200006,6号线,29.8964424,121.6509683,node/13456668273,tripreader-fork
+332000060051,谢墅,Xieshu,33200006,6号线,29.9123013,121.6751571,node/13456668274,tripreader-fork
+332000060052,小港西,Xiaogang West,33200006,6号线,29.9264817,121.6962118,node/13456668275,tripreader-fork
+332000060053,衙前,Yaoqian,33200006,6号线,29.9326445,121.7056371,node/13456668276,tripreader-fork
+332000060054,红联,Honglian,33200006,6号线,29.9415386,121.7195088,node/12595124598,tripreader-fork
+332000070031,云龙,Yunlong,33200007,7号线,29.7838312,121.5975493,node/13104019848,tripreader-fork
+332000070032,小洋江,Xiaoyangjiang,33200007,7号线,29.7952232,121.6080331,node/9863349182,tripreader-fork
+332000070033,安石路,Anshi Road,33200007,7号线,29.8021145,121.6223732,node/13104019849,tripreader-fork
+332000070034,回龙,Huilong,33200007,7号线,29.8209068,121.6234292,node/13104019850,tripreader-fork
+332000070035,尚德路,Shangde Road,33200007,7号线,29.8335329,121.6262894,node/13104019851,tripreader-fork
+332000070036,邱隘,Qiuga,33200007,7号线,29.8490171,121.6298228,node/13104019852,tripreader-fork
+332000070037,盛莫路,Shengmo Road,33200007,7号线,29.8591874,121.6321025,node/2969814138,tripreader-fork
+332000070038,北明程路,Beimingcheng Road,33200007,7号线,29.8682603,121.6226006,node/13104019853,tripreader-fork
+332000070039,民安东路,Min'an East Road,33200007,7号线,29.8707666,121.6132980,node/9385517433,tripreader-fork
+332000070040,新天路,Xintian Road,33200007,7号线,29.8739205,121.6014157,node/13104019854,tripreader-fork
+332000070041,福民公园,Fumin Park,33200007,7号线,29.8746591,121.5929751,node/13104019855,tripreader-fork
+332000070042,体育馆,Sports Center,33200007,7号线,29.8750052,121.5814881,node/9921885315,tripreader-fork
+332000070043,曙光,Shuguang,33200007,7号线,29.8795297,121.5681438,node/13104019856,tripreader-fork
+332000070044,外滩大桥,Waitan Bridge,33200007,7号线,29.8853367,121.5547413,node/10276025492,tripreader-fork
+332000070045,宁波大剧院,Ningbo Grand Theater,33200007,7号线,29.8921269,121.5462994,node/13104019857,tripreader-fork
+332000070046,湾头,Wantou,33200007,7号线,29.9017207,121.5469914,node/13104019858,tripreader-fork
+332000070047,云飞路（康桥南）,Yunfei Road(Kangqiao South),33200007,7号线,29.9187084,121.5394798,node/13104019859,tripreader-fork
+332000070048,宁慈东路,Ningci East Road,33200007,7号线,29.9327643,121.5405409,node/13104019860,tripreader-fork
+332000070049,应嘉路,Yingjia Road,33200007,7号线,29.9570863,121.5459902,node/13104019861,tripreader-fork
+332000070050,骆兴,Luoxing,33200007,7号线,29.9701616,121.5615166,node/13104019862,tripreader-fork
+332000070051,镇海大道（慈海）,Zhenhai Avenue(Cihai),33200007,7号线,29.9696617,121.5801976,node/12520995759,tripreader-fork
+332000070052,镇海市民广场,Zhenhai Citizen Square,33200007,7号线,29.9692388,121.5942057,node/13104019863,tripreader-fork
+332000070053,贵驷,Guisi,33200007,7号线,29.9671471,121.6084078,node/13104019864,tripreader-fork
+332000070054,明海北路,Minghai North Road,33200007,7号线,29.9640816,121.6189561,node/13104019865,tripreader-fork
+332000070055,俞范,Yufan,33200007,7号线,29.9663415,121.6544850,node/13104019866,tripreader-fork
+332000080032,寒松路,Hansong Road,33200008,8号线,29.7961694,121.5723654,node/12960380312,tripreader-fork
+332000080033,学府路,Xuefu Road,33200008,8号线,29.8072742,121.5554571,node/12960392725,tripreader-fork
+332000080034,南部商务区,Southern Business District,33200008,8号线,29.8105082,121.5453800,node/9921887720,tripreader-fork
+332000080035,鄞州公园南,Yinzhou Park South,33200008,8号线,29.8101051,121.5366286,node/12960438774,tripreader-fork
+332000080036,庙堰,Miaoyan,33200008,8号线,29.8217529,121.5246762,node/9378853105,tripreader-fork
+332000080037,堇山西路,Jinshan West Road,33200008,8号线,29.8311797,121.5245974,node/12960462862,tripreader-fork
+332000080038,段塘,Duantang,33200008,8号线,29.8436596,121.5192728,node/12960652934,tripreader-fork
+332000080039,南苑,Nanyuan,33200008,8号线,29.8516253,121.5196953,node/12960755908,tripreader-fork
+332000080040,丽园南路,Liyuan South Road,33200008,8号线,29.8606365,121.5135835,node/12595798340,tripreader-fork
+332000080041,联丰,Lianfeng,33200008,8号线,29.8721869,121.5115351,node/12960747000,tripreader-fork
+332000080042,泽民,Zemin,33200008,8号线,29.8814602,121.5153137,node/5325681123,tripreader-fork
+332000080043,市中医院,Ningbo Traditional Chinese Medicine Hospital,33200008,8号线,29.8906760,121.5149656,node/12960770401,tripreader-fork
+332000080044,青林湾,Qinglinwan,33200008,8号线,29.9032991,121.5147527,node/12960770402,tripreader-fork
+332000080045,榭嘉,Xiejia,33200008,8号线,29.9164980,121.5156077,node/12960771936,tripreader-fork
+332000080046,洪大路,Hongda Road,33200008,8号线,29.9243416,121.5142671,node/9863373278,tripreader-fork
+332000080047,洪盛路,Hongsheng Road,33200008,8号线,29.9333061,121.5128203,node/12960771939,tripreader-fork
+332000080048,洪塘,Hongtang,33200008,8号线,29.9416387,121.5027501,node/12960771940,tripreader-fork
+332000080049,开元路,Kaiyuan Road,33200008,8号线,29.9484534,121.4948272,node/12960771942,tripreader-fork
 332000310051,金海路,Jinhai Road,33200031,3号线,29.6540693,121.4449523,node/10897242611,tripreader-public
 332000310052,大成东路,Dacheng East Road,33200031,3号线,29.6745054,121.4451876,node/10897242610,tripreader-public
 332000310053,南渡,Nandu,33200031,3号线,29.7111719,121.4429777,node/9921878304,tripreader-public
@@ -244,7 +244,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 33200245,倪家堰,Nijiayan,332002,2号线,29.9009679,121.5626492,node/12595222575,tripreader-public
 33200246,压赛堰,Yasaiyan,332002,2号线,29.9060855,121.5712711,node/8601597127,tripreader-public
 33200247,大通桥,Datong Bridge,332002,2号线,29.9066747,121.5777516,node/7040297617,tripreader-public
-33200248,孔浦,,332002,2号线,29.9070088,121.5882596,node/12597662358,tripreader-public
+33200248,孔浦,Kongpu,332002,2号线,29.9070088,121.5882596,node/12597662358,tripreader-public
 33200249,路林,Lulin,332002,2号线,29.9116491,121.6085494,node/12597897572,tripreader-public
 33200250,三官堂,Sanguantang,332002,2号线,29.914392,121.6159852,node/9385517461,tripreader-public
 33200251,宁波大学,Ningbo University,332002,2号线,29.9141469,121.6311117,node/12587372092,tripreader-public
@@ -267,72 +267,72 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 33200343,明楼,Minglou,332003,3号线,29.8812453,121.5845856,node/9921885314,tripreader-public
 33200344,中兴大桥南,Zhongxing Bridge South,332003,3号线,29.8921581,121.5841354,node/9921885313,tripreader-public
 33200345,大通桥,Datong Bridge,332003,3号线,29.9066747,121.5777516,node/7040297617,tripreader-public
-33200632,古林,,332006,6号线,,,,tripreader-fork
-33200633,云林西路,,332006,6号线,,,,tripreader-fork
-33200634,集士港,,332006,6号线,,,,tripreader-fork
-33200635,汇士路,,332006,6号线,,,,tripreader-fork
-33200636,卖面桥,,332006,6号线,,,,tripreader-fork
-33200637,宋家漕,,332006,6号线,,,,tripreader-fork
-33200638,望春桥,,332006,6号线,,,,tripreader-fork
-33200639,市中医院,,332006,6号线,,,,tripreader-fork
-33200640,翠柏里,,332006,6号线,,,,tripreader-fork
-33200641,新芝路,,332006,6号线,,,,tripreader-fork
-33200642,宁波大剧院,,332006,6号线,,,,tripreader-fork
-33200643,正大路,,332006,6号线,,,,tripreader-fork
-33200644,庆丰桥东,,332006,6号线,,,,tripreader-fork
-33200645,明楼,,332006,6号线,,,,tripreader-fork
-33200646,明珠路,,332006,6号线,,,,tripreader-fork
-33200647,沧海北路,,332006,6号线,,,,tripreader-fork
-33200648,院士路,,332006,6号线,,,,tripreader-fork
-33200649,聚贤路,,332006,6号线,,,,tripreader-fork
-33200650,梅墟,,332006,6号线,,,,tripreader-fork
-33200651,谢墅,,332006,6号线,,,,tripreader-fork
-33200652,小港西,,332006,6号线,,,,tripreader-fork
-33200653,衙前,,332006,6号线,,,,tripreader-fork
-33200654,红联,,332006,6号线,,,,tripreader-fork
-33200731,云龙,,332007,7号线,,,,tripreader-fork
-33200732,小洋江,,332007,7号线,,,,tripreader-fork
-33200733,安石路,,332007,7号线,,,,tripreader-fork
-33200734,回龙,,332007,7号线,,,,tripreader-fork
-33200735,尚德路,,332007,7号线,,,,tripreader-fork
-33200736,邱隘,,332007,7号线,,,,tripreader-fork
-33200737,盛莫路,,332007,7号线,,,,tripreader-fork
-33200738,北明程路,,332007,7号线,,,,tripreader-fork
-33200739,民安东路,,332007,7号线,,,,tripreader-fork
-33200740,新天路,,332007,7号线,,,,tripreader-fork
-33200741,福民公园,,332007,7号线,,,,tripreader-fork
-33200742,体育馆,,332007,7号线,,,,tripreader-fork
-33200743,曙光,,332007,7号线,,,,tripreader-fork
-33200744,外滩大桥,,332007,7号线,,,,tripreader-fork
-33200745,宁波大剧院,,332007,7号线,,,,tripreader-fork
-33200746,湾头,,332007,7号线,,,,tripreader-fork
-33200747,云飞路（康桥南）,,332007,7号线,,,,tripreader-fork
-33200748,宁慈东路,,332007,7号线,,,,tripreader-fork
-33200749,应嘉路,,332007,7号线,,,,tripreader-fork
-33200750,骆兴,,332007,7号线,,,,tripreader-fork
-33200751,镇海大道（慈海）,,332007,7号线,,,,tripreader-fork
-33200752,镇海市民广场,,332007,7号线,,,,tripreader-fork
-33200753,贵驷,,332007,7号线,,,,tripreader-fork
-33200754,明海北路,,332007,7号线,,,,tripreader-fork
-33200755,俞范,,332007,7号线,,,,tripreader-fork
-33200832,寒松路,,332008,8号线,,,,tripreader-fork
-33200833,学府路,,332008,8号线,,,,tripreader-fork
-33200834,南部商务区,,332008,8号线,,,,tripreader-fork
-33200835,鄞州公园南,,332008,8号线,,,,tripreader-fork
-33200836,庙堰,,332008,8号线,,,,tripreader-fork
-33200837,堇山西路,,332008,8号线,,,,tripreader-fork
-33200838,段塘,,332008,8号线,,,,tripreader-fork
-33200839,南苑,,332008,8号线,,,,tripreader-fork
-33200840,丽园南路,,332008,8号线,,,,tripreader-fork
-33200841,联丰,,332008,8号线,,,,tripreader-fork
-33200842,泽民,,332008,8号线,,,,tripreader-fork
-33200843,市中医院,,332008,8号线,,,,tripreader-fork
-33200844,青林湾,,332008,8号线,,,,tripreader-fork
-33200845,榭嘉,,332008,8号线,,,,tripreader-fork
-33200846,洪大路,,332008,8号线,,,,tripreader-fork
-33200847,洪盛路,,332008,8号线,,,,tripreader-fork
-33200848,洪塘,,332008,8号线,,,,tripreader-fork
-33200849,开元路,,332008,8号线,,,,tripreader-fork
+33200632,古林,Gulin,332006,6号线,29.8366593,121.4320993,node/13456668261,tripreader-fork
+33200633,云林西路,Yunlin West Road,332006,6号线,29.8512211,121.4335357,node/13456668262,tripreader-fork
+33200634,集士港,Jishigang,332006,6号线,29.8633906,121.4339273,node/13456668263,tripreader-fork
+33200635,汇士路,Huishi Road,332006,6号线,29.8759447,121.4442055,node/13456668264,tripreader-fork
+33200636,卖面桥,MaiMianqiao,332006,6号线,29.8777948,121.4683279,node/13456668265,tripreader-fork
+33200637,宋家漕,Songjiacao,332006,6号线,29.8814880,121.4861754,node/13456668266,tripreader-fork
+33200638,望春桥,Wangchun Bridge,332006,6号线,29.8842407,121.5047501,node/5325681122,tripreader-fork
+33200639,市中医院,Ningbo Traditional Chinese Medicine Hospital,332006,6号线,29.8906760,121.5149656,node/12960770401,tripreader-fork
+33200640,翠柏里,Cuibaili,332006,6号线,29.8907427,121.5280389,node/9863371226,tripreader-fork
+33200641,新芝路,Xinzhi Road,332006,6号线,29.8897739,121.5352960,node/13456668267,tripreader-fork
+33200642,宁波大剧院,Ningbo Grand Theater,332006,6号线,29.8921269,121.5462994,node/13104019857,tripreader-fork
+33200643,正大路,Zhengda Road,332006,6号线,29.8919400,121.5575737,node/12595222574,tripreader-fork
+33200644,庆丰桥东,Qingfeng Bridge East,332006,6号线,29.8851636,121.5733847,node/13456668269,tripreader-fork
+33200645,明楼,Minglou,332006,6号线,29.8812453,121.5845856,node/9921885314,tripreader-fork
+33200646,明珠路,Mingzhu Road,332006,6号线,29.8847746,121.5940826,node/13456668270,tripreader-fork
+33200647,沧海北路,Canghai North Road,332006,6号线,29.8892297,121.5991500,node/13456668271,tripreader-fork
+33200648,院士路,Yuanshi Road,332006,6号线,29.8911463,121.6182639,node/9385517449,tripreader-fork
+33200649,聚贤路,Juxian Road,332006,6号线,29.8910982,121.6300169,node/13456668272,tripreader-fork
+33200650,梅墟,Meixu,332006,6号线,29.8964424,121.6509683,node/13456668273,tripreader-fork
+33200651,谢墅,Xieshu,332006,6号线,29.9123013,121.6751571,node/13456668274,tripreader-fork
+33200652,小港西,Xiaogang West,332006,6号线,29.9264817,121.6962118,node/13456668275,tripreader-fork
+33200653,衙前,Yaoqian,332006,6号线,29.9326445,121.7056371,node/13456668276,tripreader-fork
+33200654,红联,Honglian,332006,6号线,29.9415386,121.7195088,node/12595124598,tripreader-fork
+33200731,云龙,Yunlong,332007,7号线,29.7838312,121.5975493,node/13104019848,tripreader-fork
+33200732,小洋江,Xiaoyangjiang,332007,7号线,29.7952232,121.6080331,node/9863349182,tripreader-fork
+33200733,安石路,Anshi Road,332007,7号线,29.8021145,121.6223732,node/13104019849,tripreader-fork
+33200734,回龙,Huilong,332007,7号线,29.8209068,121.6234292,node/13104019850,tripreader-fork
+33200735,尚德路,Shangde Road,332007,7号线,29.8335329,121.6262894,node/13104019851,tripreader-fork
+33200736,邱隘,Qiuga,332007,7号线,29.8490171,121.6298228,node/13104019852,tripreader-fork
+33200737,盛莫路,Shengmo Road,332007,7号线,29.8591874,121.6321025,node/2969814138,tripreader-fork
+33200738,北明程路,Beimingcheng Road,332007,7号线,29.8682603,121.6226006,node/13104019853,tripreader-fork
+33200739,民安东路,Min'an East Road,332007,7号线,29.8707666,121.6132980,node/9385517433,tripreader-fork
+33200740,新天路,Xintian Road,332007,7号线,29.8739205,121.6014157,node/13104019854,tripreader-fork
+33200741,福民公园,Fumin Park,332007,7号线,29.8746591,121.5929751,node/13104019855,tripreader-fork
+33200742,体育馆,Sports Center,332007,7号线,29.8750052,121.5814881,node/9921885315,tripreader-fork
+33200743,曙光,Shuguang,332007,7号线,29.8795297,121.5681438,node/13104019856,tripreader-fork
+33200744,外滩大桥,Waitan Bridge,332007,7号线,29.8853367,121.5547413,node/10276025492,tripreader-fork
+33200745,宁波大剧院,Ningbo Grand Theater,332007,7号线,29.8921269,121.5462994,node/13104019857,tripreader-fork
+33200746,湾头,Wantou,332007,7号线,29.9017207,121.5469914,node/13104019858,tripreader-fork
+33200747,云飞路（康桥南）,Yunfei Road(Kangqiao South),332007,7号线,29.9187084,121.5394798,node/13104019859,tripreader-fork
+33200748,宁慈东路,Ningci East Road,332007,7号线,29.9327643,121.5405409,node/13104019860,tripreader-fork
+33200749,应嘉路,Yingjia Road,332007,7号线,29.9570863,121.5459902,node/13104019861,tripreader-fork
+33200750,骆兴,Luoxing,332007,7号线,29.9701616,121.5615166,node/13104019862,tripreader-fork
+33200751,镇海大道（慈海）,Zhenhai Avenue(Cihai),332007,7号线,29.9696617,121.5801976,node/12520995759,tripreader-fork
+33200752,镇海市民广场,Zhenhai Citizen Square,332007,7号线,29.9692388,121.5942057,node/13104019863,tripreader-fork
+33200753,贵驷,Guisi,332007,7号线,29.9671471,121.6084078,node/13104019864,tripreader-fork
+33200754,明海北路,Minghai North Road,332007,7号线,29.9640816,121.6189561,node/13104019865,tripreader-fork
+33200755,俞范,Yufan,332007,7号线,29.9663415,121.6544850,node/13104019866,tripreader-fork
+33200832,寒松路,Hansong Road,332008,8号线,29.7961694,121.5723654,node/12960380312,tripreader-fork
+33200833,学府路,Xuefu Road,332008,8号线,29.8072742,121.5554571,node/12960392725,tripreader-fork
+33200834,南部商务区,Southern Business District,332008,8号线,29.8105082,121.5453800,node/9921887720,tripreader-fork
+33200835,鄞州公园南,Yinzhou Park South,332008,8号线,29.8101051,121.5366286,node/12960438774,tripreader-fork
+33200836,庙堰,Miaoyan,332008,8号线,29.8217529,121.5246762,node/9378853105,tripreader-fork
+33200837,堇山西路,Jinshan West Road,332008,8号线,29.8311797,121.5245974,node/12960462862,tripreader-fork
+33200838,段塘,Duantang,332008,8号线,29.8436596,121.5192728,node/12960652934,tripreader-fork
+33200839,南苑,Nanyuan,332008,8号线,29.8516253,121.5196953,node/12960755908,tripreader-fork
+33200840,丽园南路,Liyuan South Road,332008,8号线,29.8606365,121.5135835,node/12595798340,tripreader-fork
+33200841,联丰,Lianfeng,332008,8号线,29.8721869,121.5115351,node/12960747000,tripreader-fork
+33200842,泽民,Zemin,332008,8号线,29.8814602,121.5153137,node/5325681123,tripreader-fork
+33200843,市中医院,Ningbo Traditional Chinese Medicine Hospital,332008,8号线,29.8906760,121.5149656,node/12960770401,tripreader-fork
+33200844,青林湾,Qinglinwan,332008,8号线,29.9032991,121.5147527,node/12960770402,tripreader-fork
+33200845,榭嘉,Xiejia,332008,8号线,29.9164980,121.5156077,node/12960771936,tripreader-fork
+33200846,洪大路,Hongda Road,332008,8号线,29.9243416,121.5142671,node/9863373278,tripreader-fork
+33200847,洪盛路,Hongsheng Road,332008,8号线,29.9333061,121.5128203,node/12960771939,tripreader-fork
+33200848,洪塘,Hongtang,332008,8号线,29.9416387,121.5027501,node/12960771940,tripreader-fork
+33200849,开元路,Kaiyuan Road,332008,8号线,29.9484534,121.4948272,node/12960771942,tripreader-fork
 33201131,余姚,Yuyao,332011,宁波城际,30.0568106,121.1569221,node/571882460,tripreader-public
 33201132,丈亭,Zhangting,332011,宁波城际,30.0181888,121.2850421,node/7952881489,tripreader-public
 33201133,慈城,Cicheng,332011,宁波城际,29.9777203,121.4454192,node/7719096922,tripreader-public

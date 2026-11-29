@@ -23,7 +23,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 39300122,天水路,Tianshui Road,,393001,1号线,24.6287136,118.0612081,node/6487454408,tripreader-public
 39300123,厦门北站,Xiamen North Railway Station,,393001,1号线,24.6400179,118.0683222,node/4525554463,tripreader-public
 39300124,岩内,Yannei,,393001,1号线,24.6462816,118.0648985,node/5359797748,tripreader-public
-39300201,天竺山,,,393002,2号线,24.5817069,117.9322432,way/764201434,tripreader-public
+39300201,天竺山,Tianzhushan,,393002,2号线,24.5817069,117.9322432,way/764201434,tripreader-public
 39300202,东孚,Dongfu,,393002,2号线,24.5463763,117.9233051,node/2502491263,tripreader-public
 39300203,东瑶,Dongyao,,393002,2号线,24.5530236,117.9568034,way/764606377,tripreader-public
 39300204,鼎美,Dingmei,,393002,2号线,24.5499389,117.9695055,way/764606378,tripreader-public
@@ -113,7 +113,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 39302135,美峰,MeiFeng,,393021,,24.6209565,118.1344232,relation/2321912,tripreader-public
 39302136,蔡店,CaiDian,,393021,,24.6296342,118.1417067,relation/2321920,tripreader-public
 39302137,潘涂,PanTu,,393021,,24.6405467,118.1460015,relation/2321992,tripreader-public
-39302138,滨海新城（西柯）枢纽站,,,393021,,24.6460364,118.1548545,relation/2322196,tripreader-public
+39302138,滨海新城（西柯）枢纽站,BinHui New Town (XiKe) Juction,,393021,,24.6460364,118.1548545,relation/2322196,tripreader-public
 39302139,官浔,GuanXun,,393021,,24.656213,118.1434503,node/1847758753,tripreader-public
 39302140,轻工食品园,Light Food Industrial Park,,393021,,24.6638743,118.1324023,node/1847781507,tripreader-public
 39302141,四口圳,SiKouZhen,,393021,,24.6833217,118.1347948,node/1847860788,tripreader-public

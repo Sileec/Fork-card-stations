@@ -33,11 +33,11 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 1000020007,和平门,Hepingmen,,,,10000200,2号线,39.8986925,116.3777751,node/5428312892,tripreader-public
 1000020008,前门,Qianmen,前門,,,10000200,2号线,39.8982814,116.3929416,node/6724644886,tripreader-public
 1000020009,崇文门,Chongwenmen,,,,10000200,2号线,39.8997371,116.4119567,node/5430420858,tripreader-public
-100002000A,北京站,,,,,10000200,2号线,39.9011168,116.4210134,node/269996666,tripreader-public
+100002000A,北京站,Beijing Railway Station,,,,10000200,2号线,39.9011168,116.4210134,node/269996666,tripreader-public
 100002000B,建国门,Jianguomen,,,,10000200,2号线,39.9071594,116.4292321,node/5430497283,tripreader-public
 100002000C,朝阳门,Chaoyangmen,,,,10000200,2号线,39.9230647,116.4279504,node/5430525703,tripreader-public
 100002000D,东四十条,Dongsi Shitiao,,,東四十條,10000200,2号线,39.932287,116.4280068,node/6497754454,tripreader-public
-100002000E,东直门,,,,,10000200,2号线,39.9398861,116.4281041,node/5430434767,tripreader-public
+100002000E,东直门,Dongzhimen,,,,10000200,2号线,39.9398861,116.4281041,node/5430434767,tripreader-public
 100002000F,雍和宫,Yonghegong Lama Temple,,,雍和宮,10000200,2号线,39.9469713,116.4101645,node/5305505987,tripreader-public
 1000020010,安定门,Andingmen,,,安定門,10000200,2号线,39.9476674,116.4020676,node/6724644889,tripreader-public
 1000020011,鼓楼大街,Gulou Dajie,,,,10000200,2号线,39.947544,116.3879183,node/5305505994,tripreader-public
@@ -72,7 +72,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 1000040037,宣武门,Xuanwumen,,,,10000400,4号线,39.8983866,116.3680141,node/5430419547,tripreader-public
 1000040039,菜市口,Caishikou,,,,10000400,4号线,39.887991,116.3682164,node/3369459847,tripreader-public
 100004003B,陶然亭,Taoranting,,,,10000400,4号线,39.8774369,116.3682029,node/7861046855,tripreader-public
-100004003D,北京南站,,,,,10000400,4号线,39.8634831,116.3723994,node/539260172,tripreader-public
+100004003D,北京南站,Beijingnan,,,,10000400,4号线,39.8634831,116.3723994,node/539260172,tripreader-public
 100004003F,马家堡,Majiapu,,,,10000400,4号线,39.8516352,116.365207,node/7861046856,tripreader-public
 1000040041,角门西,Jiaomen West,,,,10000400,4号线,39.8444824,116.3647807,node/5430507192,tripreader-public
 1000040043,公益西桥,Gongyixiqiao,,,,10000400,4号线,39.8352632,116.3646715,node/5430444271,tripreader-public
@@ -137,7 +137,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 100006002D,东大桥,Dongdaqiao,,,,10000600,6号线,39.921482,116.4455603,node/7896877680,tripreader-public
 100006002F,呼家楼,Hujialou,,,,10000600,6号线,39.9220995,116.4554956,node/5430443221,tripreader-public
 1000060031,金台路,Jintailu,,,,10000600,6号线,39.9215918,116.4723407,node/6606206479,tripreader-public
-1000060033,十里堡,,,,,10000600,6号线,39.9216269,116.4960424,node/5365586568,tripreader-public
+1000060033,十里堡,Shilipu,,,,10000600,6号线,39.9216269,116.4960424,node/5365586568,tripreader-public
 1000060035,青年路,Qingnianlu,,,,10000600,6号线,39.9216819,116.5108366,node/5444431618,tripreader-public
 1000060037,褡裢坡,Dalianpo,,,,10000600,6号线,39.9226731,116.5581345,node/5441499243,tripreader-public
 1000060039,黄渠,Huangqu,,,,10000600,6号线,39.9228365,116.5730712,node/7896877677,tripreader-public
@@ -304,7 +304,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 10000E0027,菜户营,Caihuying,,,,10000E00,14号线,39.8662594,116.3366819,node/3367069257,tripreader-public
 10000E0029,西铁营,Xitieying,,,西鐵營,10000E00,14号线,39.859977,116.3497096,node/9365006124,tripreader-public
 10000E002B,景风门,Jingfengmen,,,,10000E00,14号线,39.8614067,116.3600963,node/3367069256,tripreader-public
-10000E002D,北京南站,,,,,10000E00,14号线,39.8634831,116.3723994,node/539260172,tripreader-public
+10000E002D,北京南站,Beijingnan,,,,10000E00,14号线,39.8634831,116.3723994,node/539260172,tripreader-public
 10000E002F,陶然桥,Taoranqiao(under construction),,,,10000E00,14号线,39.8675967,116.3816795,node/3367857706,tripreader-public
 10000E0031,永定门外,Outer Yongdingmen,,,,10000E00,14号线,39.8647562,116.3930393,node/6172173700,tripreader-public
 10000E0033,景泰,Jingtai,,,,10000E00,14号线,39.8636494,116.4049409,node/3367857703,tripreader-public
@@ -437,7 +437,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 1000530023,南口,Nankou,,,,10005300,S2线,40.2380421,116.123183,node/7798847270,tripreader-public
 1000530025,黄土店,Huangtudian,,,,10005300,S2线,40.0691902,116.342306,node/1419186468,tripreader-public
 1000540011,北京北,Beijingbei,,,,10005400,怀密线,39.9459061,116.3461866,node/8016534536,tripreader-public
-1000540013,清河,,,,,10005400,怀密线,40.0397784,116.3086826,node/7116372189,tripreader-public
+1000540013,清河,Qinghe Railway Station,,,,10005400,怀密线,40.0397784,116.3086826,node/7116372189,tripreader-public
 1000540015,黄土店,Huangtudian,,,,10005400,怀密线,40.0691902,116.342306,node/1419186468,tripreader-public
 1000540017,昌平北,Changpingbei,,,,10005400,怀密线,40.2300228,116.2269405,node/7805052938,tripreader-public
 1000540019,雁栖湖,Yanqihu,,,,10005400,怀密线,40.3726301,116.6533256,node/7805085887,tripreader-public
@@ -579,7 +579,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 100061000F,花庄,Huazhuang,,,,10006100,八通线,39.8553801,116.6890142,node/6930098785,tripreader-public
 1000610010,环球度假区,Universal Resort,,,,10006100,八通线,39.8481659,116.673529,node/6930098800,tripreader-public
 1000620013,北新桥,Beixinqiao,,,,10006200,首都机场线,39.9393851,116.4108894,node/5429400342,tripreader-public
-1000620015,东直门,,,,,10006200,首都机场线,39.9398861,116.4281041,node/5430434767,tripreader-public
+1000620015,东直门,Dongzhimen,,,,10006200,首都机场线,39.9398861,116.4281041,node/5430434767,tripreader-public
 1000620017,三元桥,Sanyuan Qiao,,,,10006200,首都机场线,39.9597061,116.4514799,node/5441521553,tripreader-public
 1000620019,2号航站楼,Terminal 2,,,,10006200,首都机场线,40.0786194,116.5873812,relation/1652652,tripreader-public
 100062001B,3号航站楼,Capital Airport Terminal 3,,,,10006200,首都机场线,40.0515344,116.6097731,node/9380267870,tripreader-public

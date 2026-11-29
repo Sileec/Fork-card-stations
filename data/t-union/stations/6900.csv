@@ -242,7 +242,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 69001016,上湾路,Shangwanlu,,,690010,10号线,29.6527308,106.6057615,node/9454896094,tripreader-public
 69001017,环山公园,Huanshan Park,,,690010,10号线,29.6617684,106.6184273,node/13663947654,tripreader-public
 69001018,长河,Changhe,,,690010,10号线,29.6768826,106.6257114,node/9437264410,tripreader-public
-69001019,江北机场T3航站楼,,,,690010,10号线,29.7107134,106.6509975,node/7165568413,tripreader-public
+69001019,江北机场T3航站楼,Terminal 3 of Jiangbei Airport,,,690010,10号线,29.7107134,106.6509975,node/7165568413,tripreader-public
 69001020,江北机场T2航站楼,Jiangbei Airport T2,,,690010,10号线,29.7209262,106.6345372,node/1855304381,tripreader-public
 69001021,渝北广场,Yubei Square,,,690010,10号线,29.721495,106.6252032,node/13423471379,tripreader-public
 69001022,鹿山,Lushan,,,690010,10号线,29.7233582,106.6036094,node/13423471377,tripreader-public

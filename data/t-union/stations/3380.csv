@@ -26,6 +26,6 @@ code,name,name_en,name_zh_hans,line_code,latitude,longitude,osm_ref,data_source
 338000010035,会展中心,Conference & Exhibition Center,,33800001,29.2739299,120.2550112,node/13119148906,tripreader-fork
 338000010036,体育馆,Sports Center,,33800001,29.2692716,120.2754754,node/7702313767,tripreader-fork
 338000010037,明清宫,Ming & Qing Dynasty Palace,,33800001,29.1779297,120.3023985,node/7702313744,tripreader-fork
-338000010038,春晗,,,33800001,,,,tripreader-fork
-338000010039,凌云,,,33800001,,,,tripreader-fork
-338000010040,义乌高铁站,,,33800001,,,,tripreader-fork
+338000010038,春晗,Chunhan,,33800001,29.3395866,120.0651987,node/7702323723,tripreader-fork
+338000010039,凌云,Lingyun,,33800001,29.3537357,120.0526717,node/7702323724,tripreader-fork
+338000010040,义乌高铁站,Yiwu Railway Station,,33800001,29.3806310,120.0392170,node/7702323725,tripreader-fork
