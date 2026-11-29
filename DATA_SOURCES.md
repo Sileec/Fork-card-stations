@@ -1,7 +1,9 @@
 # Data sources and attribution
 
-Every correction or new mapping must cite its evidence in the pull request.
-Station CSVs hold no timestamps, matching scores, or per-row source payloads.
+Every row carries a `data_source` identifier. Resolve it in the
+[source registry](reference/data-sources.json) or through the CardBal review
+export for reporter aliases. Station CSVs hold no timestamps, matching scores,
+or per-row source payloads.
 Source revisions, checksums, and per-code evidence live in
 [`reference/`](reference/README.md). [`licenses/`](licenses/README.md) maps each
 path to its license.

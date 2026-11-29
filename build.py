@@ -33,10 +33,20 @@ def require_hex(value, length, label):
         fail(label, f"expected {length} uppercase hexadecimal characters")
 
 
+def require_source(value, source_ids, label):
+    sources = (value or "").split("|")
+    if len(sources) != len(set(sources)) or any(
+        source not in source_ids and not re.fullmatch(r"reporter-v1-[0-9a-f]{32}", source)
+        for source in sources
+    ):
+        fail(label, "data_source must contain distinct registered source IDs or reviewer-issued reporter aliases")
+
+
 def load_data(root):
     schema = json.loads((root / "schema.json").read_text(encoding="utf-8"))
     if schema["version"] != 2:
         fail("schema.json", "unsupported version")
+    source_ids = set(json.loads((root / "reference/data-sources.json").read_text(encoding="utf-8"))["sources"])
     tables, consumed = {}, set()
     for spec in schema["tables"]:
         rows, seen = [], set()
@@ -49,14 +59,15 @@ def load_data(root):
             with path.open(encoding="utf-8", newline="") as handle:
                 reader = csv.DictReader(handle, strict=True)
                 header = reader.fieldnames or []
-                if len(set(header)) != len(header) or not {"code", "name"}.issubset(header) or set(header) - set(spec["columns"]):
-                    fail(relative, "header must contain code,name and only documented columns")
+                if len(set(header)) != len(header) or not {"code", "name", "data_source"}.issubset(header) or set(header) - set(spec["columns"]):
+                    fail(relative, "header must contain code,name,data_source and only documented columns")
                 for source_row in reader:
                     label = f"{relative}:{reader.line_num}"
                     if None in source_row or None in source_row.values():
                         fail(label, "incorrect number of cells")
                     if any(value == "\\N" for value in source_row.values()):
                         fail(label, "use an empty cell for missing values")
+                    require_source(source_row["data_source"], source_ids, label)
                     row = {c: source_row.get(c, "") for c in spec["columns"]}
                     row["_group"] = path.stem
                     if spec["name"] == "terminals":
@@ -128,6 +139,8 @@ def load_data(root):
         mode = int(row["code"][8:], 16)
         if mode not in modes:
             fail("korean", f"code {row['code']} references missing mode {mode}")
+        if row["_group"] != f"mode-{mode:04d}":
+            fail("korean", f"code {row['code']} belongs in mode-{mode:04d}.csv")
     lines = {r["code"] for r in tables["u-money-lines"]}
     for row in tables["u-money"]:
         if row["line_code"] and set(row["line_code"].split("|")) - lines:
@@ -158,9 +171,10 @@ def load_data(root):
         consumed.add(path.relative_to(root).as_posix())
         with path.open(encoding="utf-8", newline="") as handle:
             reader = csv.DictReader(handle, strict=True)
-            if reader.fieldnames != ["line_code", "from_code", "to_code", "distance_km", "vertices"]:
+            if reader.fieldnames != ["line_code", "from_code", "to_code", "distance_km", "vertices", "data_source"]:
                 fail(path, "invalid edge header")
             for row in reader:
+                require_source(row["data_source"], source_ids, f"{path}:{reader.line_num}")
                 key = (family, row["line_code"], row["from_code"], row["to_code"])
                 if key in edge_keys or not all(key) or row["from_code"] == row["to_code"]:
                     fail(path, f"invalid or duplicate edge {key}")
@@ -190,9 +204,10 @@ def load_data(root):
         consumed.add(path.relative_to(root).as_posix())
         with path.open(encoding="utf-8", newline="") as handle:
             reader = csv.DictReader(handle, strict=True)
-            if reader.fieldnames != ["line_code", "code", "sequence"]:
+            if reader.fieldnames != ["line_code", "code", "sequence", "data_source"]:
                 fail(path, "invalid line-stop header")
             for row in reader:
+                require_source(row["data_source"], source_ids, f"{path}:{reader.line_num}")
                 try:
                     sequence = int(row["sequence"])
                     if sequence < 1:

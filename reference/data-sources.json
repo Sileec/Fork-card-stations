@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "cardbal-legacy": {
+      "detail": "The legacy catalog is the traceable origin when an original per-row source is unavailable.",
+      "label": "Existing CardBal catalog",
+      "url": "https://github.com/iebb/card-stations/tree/0c99cc4eedc08b160719f7a5ffe19f8e42f596e8/data"
+    },
+    "cardbal-report-legacy": {
+      "label": "CardBal report with unavailable submitter attribution",
+      "reference": [
+        "tunion-aliases.json",
+        "china-stations.json"
+      ],
+      "url": "https://cardbal.ieb.app/"
+    },
+    "korean-stations": {
+      "label": "Verified Korean station export",
+      "reference": [
+        "korean-stations.json"
+      ],
+      "url": "https://github.com/iebb/korean-stations/tree/5f9f9392e2c6e3312bba1dd6e445b2c5edbd4bf6"
+    },
+    "kotris": {
+      "label": "KORAIL KOTRIS mode inventory",
+      "reference": [
+        "korean-mode-metadata.json"
+      ],
+      "url": "https://www.data.go.kr/data/15121099/fileData.do"
+    },
+    "kotris-supplement": {
+      "label": "Supplementary Korean mode evidence",
+      "reference": [
+        "korean-mode-metadata.json"
+      ]
+    },
+    "molit-observations": {
+      "label": "MOLIT settlement inventory joined to observed Korean card keys",
+      "reference": [
+        "korean-stations.json"
+      ],
+      "url": "https://www.data.go.kr/data/15128614/fileData.do"
+    },
+    "station-database-routing": {
+      "label": "Rail geometry from station_database",
+      "reference": [
+        "japan-routing.json"
+      ],
+      "url": "https://github.com/Seo-4d696b75/station_database/tree/66ba36b937ab40fb53afafb4d0ec10ba652b876a"
+    },
+    "tripreader-apk": {
+      "label": "Reviewed Trip Reader 1.7.17 station codes or terminal links",
+      "reference": [
+        "tripreader-provenance.json"
+      ]
+    },
+    "tripreader-fork": {
+      "label": "Maintained Trip Reader data fork",
+      "reference": [
+        "tripreader-provenance.json"
+      ],
+      "url": "https://github.com/HaoTian22/tripreader-data"
+    },
+    "tripreader-public": {
+      "label": "Original public Trip Reader data",
+      "reference": [
+        "tripreader-provenance.json"
+      ],
+      "url": "https://github.com/domosekai/tripreader-data/tree/c5584d6b8d9a39d7162b7b9781134be52db66186"
+    },
+    "ub-smart-bus": {
+      "label": "UB Smart Bus service",
+      "url": "https://github.com/iebb/TransitICReader/blob/master/docs/data/ub-smart-bus.md"
+    }
+  }
+}

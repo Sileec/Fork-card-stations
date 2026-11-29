@@ -1,4 +1,4 @@
-code,name,name_en,latitude,longitude,osm_ref
-000007600334,천호역,,,,
-400035200334,신사동,Sinsa-dong,37.5176547419,127.0193598476,node/9322031303
-400173000334,인천공항1층입국장,,,,
+code,name,name_en,latitude,longitude,osm_ref,data_source
+000007600334,천호역,,,,,korean-stations
+400035200334,신사동,Sinsa-dong,37.5176547419,127.0193598476,node/9322031303,molit-observations
+400173000334,인천공항1층입국장,,,,,molit-observations

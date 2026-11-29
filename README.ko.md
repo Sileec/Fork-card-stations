@@ -13,18 +13,18 @@ Card Stations는 교통카드에 기록된 역 코드를 역 이름, 노선, 좌
 | --- | --- |
 | 일본 IC 카드 (Suica, PASMO, ICOCA 등) | `data/japanese-ic/stations/all.csv` |
 | 중국 T-Union | `data/t-union/stations/<도시-코드>.csv` |
-| 한국 교통카드 | `data/korean/stations/<회사-또는-수단>.csv` |
+| 한국 교통카드 | `data/korean/stations/mode-XXXX.csv` |
 | 몽골 U-money | `data/u-money/stations/ulaanbaatar.csv` |
 
 각 행은 카드 코드 하나에 대응합니다.
 
 ```csv
-code,name,line_code,line,latitude,longitude,osm_ref
-602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901
+code,name,line_code,line,latitude,longitude,osm_ref,data_source
+602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901,tripreader-public
 ```
 
 열 이름의 의미는 모든 카드 종류에서 같습니다. 빈 칸은 값을 모른다는 뜻입니다. 번역
-열은 출처에 번역명이 있을 때만 나타납니다. 도시나 회사는 파일 경로로 나타냅니다. 한국
+열은 출처에 번역명이 있을 때만 나타납니다. 도시나 한국 교통수단은 파일 경로로 나타냅니다. 한국
 코드는 마지막 16진수 네 자리가 교통수단을 나타내므로 교통수단 이름은
 [`data/korean/modes.csv`](data/korean/modes.csv)에 한 번만 저장합니다. 전체 형식은
 [SCHEMA.md](SCHEMA.md)를 참고하세요.

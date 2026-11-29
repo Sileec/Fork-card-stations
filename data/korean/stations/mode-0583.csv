@@ -1,4 +1,4 @@
-code,name
-410366300247,인덕원역2번출구
-410693400247,송탄시장
-410694500247,서정더샵아파트.힐스테이트평택더퍼스트
+code,name,data_source
+410366300247,인덕원역2번출구,molit-observations
+410693400247,송탄시장,molit-observations
+410694500247,서정더샵아파트.힐스테이트평택더퍼스트,molit-observations

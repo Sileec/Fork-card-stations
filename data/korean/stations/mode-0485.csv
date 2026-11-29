@@ -1,11 +1,11 @@
-code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref
-2800016001E5,고촌역,,,,,,,
-2800017001E5,고촌역,,,,,,,
-2800140001E5,약대사거리,,,,,,,
-2800843001E5,계산주공아파트,,,,,37.5428813,126.7334105,node/11379638346
-2802984001E5,인하대역(1번출구),,,,,37.4479904,126.6500086,node/11379634822
-2805046001E5,신논현역.우신빌딩,"Sinnonhyeon Station, Wooshin Building",,,,37.5020091,127.0254079,node/9322016186
-2805168001E5,동교동삼거리,,,,,,,
-2805648001E5,강남역도시에빛,"Gangnam Station, City Light",,,,37.4948142,127.0289126,node/3721274227
-2807486001E5,송도파크레인동일하이빌,,,,,37.4056542,126.657522,node/11379636109
-2807772001E5,신분당선.강남역4번출구,"DX Line, Gangnam Station (Exit 4)",シンブンダン線、カンナム駅4番出口,新盆唐线、江南站4号出口,新盆唐線、江南站4號出口,37.4945395934,127.0295651284,node/9320549483
+code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,data_source
+2800016001E5,고촌역,,,,,,,,korean-stations
+2800017001E5,고촌역,,,,,,,,korean-stations
+2800140001E5,약대사거리,,,,,,,,molit-observations
+2800843001E5,계산주공아파트,,,,,37.5428813,126.7334105,node/11379638346,molit-observations
+2802984001E5,인하대역(1번출구),,,,,37.4479904,126.6500086,node/11379634822,korean-stations
+2805046001E5,신논현역.우신빌딩,"Sinnonhyeon Station, Wooshin Building",,,,37.5020091,127.0254079,node/9322016186,molit-observations
+2805168001E5,동교동삼거리,,,,,,,,molit-observations
+2805648001E5,강남역도시에빛,"Gangnam Station, City Light",,,,37.4948142,127.0289126,node/3721274227,korean-stations
+2807486001E5,송도파크레인동일하이빌,,,,,37.4056542,126.657522,node/11379636109,korean-stations
+2807772001E5,신분당선.강남역4번출구,"DX Line, Gangnam Station (Exit 4)",シンブンダン線、カンナム駅4番出口,新盆唐线、江南站4号出口,新盆唐線、江南站4號出口,37.4945395934,127.0295651284,node/9320549483,korean-stations

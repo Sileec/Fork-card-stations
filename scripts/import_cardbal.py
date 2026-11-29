@@ -21,10 +21,11 @@ def write_csv(path, rows, columns=STATION_COLUMNS, required=("code", "name")):
     columns = [c for c in columns if c in required or any(r.get(c) not in (None, "") for r in rows)]
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=columns, lineterminator="\n", extrasaction="ignore")
+        writer = csv.DictWriter(handle, fieldnames=[*columns, "data_source"], lineterminator="\n", extrasaction="ignore")
         writer.writeheader()
         for row in rows:
-            writer.writerow({c: "" if row.get(c) is None else row.get(c, "") for c in columns})
+            writer.writerow({**{c: "" if row.get(c) is None else row.get(c, "") for c in columns},
+                             "data_source": "cardbal-legacy"})
 
 
 def load_table(path, table):
@@ -81,12 +82,12 @@ def migrate(resources: Path, portable: Path, destination: Path):
         for r in csv.DictReader(handle, delimiter="\t"):
             modes[r["transport_mode_code"]] = {"code": r["transport_mode_code"], "name": r["transport_mode_name_ko"],
                 **{f"name_{lang}": r[f"transport_mode_name_{lang}"] for lang in ("en", "ja", "hanja", "zh_hans", "zh_hant")}, "class": r["transport_class"]}
-            company = r["operator_name"].replace("/", "-") or f"mode-{int(r['transport_mode_code']):04d}"
-            grouped[company].append({"code": r["location_code"], "name": r["canonical_name_ko"],
+            mode = f"mode-{int(r['transport_mode_code']):04d}"
+            grouped[mode].append({"code": r["location_code"], "name": r["canonical_name_ko"], "operator_name": r["operator_name"],
                 **{f"name_{lang}": r[f"station_name_{lang}"] for lang in ("en", "ja", "hanja", "zh_hans", "zh_hant")},
                 "line": r["line_name"], "latitude": r["latitude"], "longitude": r["longitude"]})
-    for company, rows in grouped.items():
-        write_csv(destination / f"data/korean/stations/{company}.csv", rows)
+    for mode, rows in grouped.items():
+        write_csv(destination / f"data/korean/stations/{mode}.csv", rows, [*STATION_COLUMNS, "operator_name"])
     write_csv(destination / "data/korean/modes.csv", list(modes.values()), ["code", "name", "name_en", "name_ja", "name_hanja", "name_zh_hans", "name_zh_hant", "class"])
 
     mn_path = portable / "ulaanbaatar_transit.sqlite"

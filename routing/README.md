@@ -3,9 +3,9 @@
 Station rows stay compact. Routing uses separate common CSV tables:
 
 - `data/japanese-ic/edges.csv` and `data/t-union/edges/<city>.csv`:
-  `line_code,from_code,to_code,distance_km,vertices`.
+  `line_code,from_code,to_code,distance_km,vertices,data_source`.
 - `data/t-union/line-stops.csv` and `data/u-money/line-stops.csv`:
-  `line_code,code,sequence`. Only known positive sequences are included.
+  `line_code,code,sequence,data_source`. Only known positive sequences are included.
 
 Japanese `from_code`/`to_code` are physical station codes, not FeliCa codes.
 Chinese endpoints are complete city-prefixed card station keys. Connections are

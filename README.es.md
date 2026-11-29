@@ -14,20 +14,20 @@ los CSV y genera los archivos que cargan las aplicaciones.
 | --- | --- |
 | IC japonesas (Suica, PASMO, ICOCA, …) | `data/japanese-ic/stations/all.csv` |
 | T-Union (China) | `data/t-union/stations/<código-de-ciudad>.csv` |
-| Tarjetas de transporte coreanas | `data/korean/stations/<empresa-o-modo>.csv` |
+| Tarjetas de transporte coreanas | `data/korean/stations/mode-XXXX.csv` |
 | U-money (Mongolia) | `data/u-money/stations/ulaanbaatar.csv` |
 
 Cada fila identifica un código de tarjeta:
 
 ```csv
-code,name,line_code,line,latitude,longitude,osm_ref
-602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901
+code,name,line_code,line,latitude,longitude,osm_ref,data_source
+602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901,tripreader-public
 ```
 
 Los nombres de columna significan lo mismo en todas las familias de tarjetas.
 Una celda vacía indica que el valor se desconoce. Las columnas de traducción
 solo aparecen cuando una fuente las proporciona. La ruta del archivo indica la
-ciudad o la empresa. Los nombres de los modos coreanos se guardan una sola vez
+ciudad o el modo de transporte coreano. Los nombres de los modos coreanos se guardan una sola vez
 en [`data/korean/modes.csv`](data/korean/modes.csv), porque los cuatro últimos
 dígitos hexadecimales de cada código coreano identifican el modo.
 [SCHEMA.md](SCHEMA.md) es la referencia completa del formato.

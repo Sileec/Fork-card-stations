@@ -14,20 +14,20 @@ les CSV et génère les fichiers que chargent les applications.
 | --- | --- |
 | Cartes IC japonaises (Suica, PASMO, ICOCA, …) | `data/japanese-ic/stations/all.csv` |
 | T-Union (Chine) | `data/t-union/stations/<code-ville>.csv` |
-| Cartes de transport coréennes | `data/korean/stations/<société-ou-mode>.csv` |
+| Cartes de transport coréennes | `data/korean/stations/mode-XXXX.csv` |
 | U-money (Mongolie) | `data/u-money/stations/ulaanbaatar.csv` |
 
 Chaque ligne identifie un code de carte :
 
 ```csv
-code,name,line_code,line,latitude,longitude,osm_ref
-602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901
+code,name,line_code,line,latitude,longitude,osm_ref,data_source
+602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901,tripreader-public
 ```
 
 Les noms de colonnes ont le même sens dans toutes les familles de cartes. Une
 cellule vide signifie que la valeur est inconnue. Les colonnes de traduction
 n'apparaissent que lorsqu'une source les fournit. Le chemin du fichier indique
-la ville ou la société. Les noms des modes coréens sont stockés une seule fois
+la ville ou le mode de transport coréen. Les noms des modes coréens sont stockés une seule fois
 dans [`data/korean/modes.csv`](data/korean/modes.csv), car les quatre derniers
 chiffres hexadécimaux de chaque code coréen identifient le mode.
 [SCHEMA.md](SCHEMA.md) est la référence complète du format.

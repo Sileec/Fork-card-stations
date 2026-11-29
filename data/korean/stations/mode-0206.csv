@@ -1,0 +1,5 @@
+code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line,latitude,longitude,osm_ref,operator_name,data_source
+0000981000CE,운서,Unseo,雲西,云西,雲西,공항철도 1호선,37.492904,126.49379,node/3225282387,공항철도,korean-stations
+0000983000CE,인천공항1터미널,Incheon Int'l Airport Terminal 1,仁川国際空港 1ターミナル,仁川国际机场 1号航站楼,仁川國際機場1號航站樓,공항철도 1호선,37.447464,126.452508,node/5919544816,공항철도,korean-stations
+0000985000CE,인천공항2터미널,Incheon Int'l Airport Terminal 2,仁川国際空港 ２ターミナル,仁川国际机场 2号航站楼,仁川國際機場2號航站樓,공항철도 1호선,37.460699,126.441442,,공항철도,korean-stations
+0000987000CE,영종,Yeongjong,永宗,永宗,永宗,공항철도 1호선,37.51202,126.524254,node/4090063434,공항철도,korean-stations

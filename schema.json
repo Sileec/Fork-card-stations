@@ -17,7 +17,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -36,7 +37,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -55,7 +57,9 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "operator_name",
+        "data_source"
       ]
     },
     {
@@ -74,7 +78,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -93,7 +98,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -112,7 +118,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -131,7 +138,8 @@
         "line",
         "latitude",
         "longitude",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -145,7 +153,8 @@
         "name_hanja",
         "name_zh_hans",
         "name_zh_hant",
-        "class"
+        "class",
+        "data_source"
       ]
     },
     {
@@ -157,7 +166,8 @@
         "name_en",
         "name_ja",
         "name_zh_hant",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     },
     {
@@ -165,7 +175,8 @@
       "glob": "data/t-union/card-names.csv",
       "columns": [
         "code",
-        "name"
+        "name",
+        "data_source"
       ]
     },
     {
@@ -173,7 +184,8 @@
       "glob": "data/japanese-ic/bus-companies.csv",
       "columns": [
         "code",
-        "name"
+        "name",
+        "data_source"
       ]
     },
     {
@@ -183,7 +195,8 @@
         "code",
         "name",
         "name_en",
-        "osm_ref"
+        "osm_ref",
+        "data_source"
       ]
     }
   ]

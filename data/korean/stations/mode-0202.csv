@@ -1,0 +1,12 @@
+code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,line,latitude,longitude,osm_ref,operator_name,data_source
+0000128000CA,서울,Seoul,ソウル,,首尔,首爾,경부선,37.554337,126.971134,node/5772099311,한국철도공사,korean-stations
+0000129000CA,남영역,Namyeong,ナミョン(南営),南營,南营站,南營站,경부선,37.541021,126.9713,node/5899527454,한국철도공사,cardbal-legacy
+0000130000CA,용산역,Yongsan,龍山,龍山,龙山站,龍山站,경부선,37.529849,126.964561,node/5840686671,한국철도공사,cardbal-legacy
+0000131000CA,노량진역,Noryangjin,鷺梁津,鷺梁津,鹭梁津,鷺梁津,경부선,37.514149,126.94271,node/5840686670,한국철도공사,cardbal-legacy
+0000133000CA,영등포역,Yeongdeungpo,永登浦,永登浦,永登浦,永登浦,경부선,37.515504,126.907628,node/5835544502,한국철도공사,cardbal-legacy
+0000140000CA,왕십리역,Wangsimni,ワンシムニ(往十里),往十里,往十里,往十里,경원선,37.561827,127.038352,node/5225311374,한국철도공사,cardbal-legacy
+0000142000CA,회기,Hoegi,フェギ(回基),,回基站,回基站,중앙선,37.58946,127.057583,node/355172769,한국철도공사,korean-stations
+0000143000CA,외대앞역,Hankuk Univ. of Foreign Studies,ウェデアプ(外大前),外大앞,外大前站,外大前站,경원선,37.596073,127.063549,node/3831105360,한국철도공사,cardbal-legacy
+0000153000CA,구룡역,Guryong,クリョン(九龍),九龍,九龙站,九龍站,분당선,37.486839,127.058856,node/6312484231,한국철도공사,cardbal-legacy
+0000155000CA,대모산입구역,Daemosan,テモサンイック(大母山入口),大母山入口,大母山入口站,大母山入口站,분당선,37.491373,127.07272,node/6312484229,한국철도공사,cardbal-legacy
+0000156000CA,수서역,Suseo,スソ(水西),水西,水西站,水西站,분당선,37.487472,127.101422,node/7908597454,한국철도공사,cardbal-legacy

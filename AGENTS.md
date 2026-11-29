@@ -6,6 +6,11 @@ raw captures, credentials, or APK binaries. Document upstream sources and terms
 in DATA_SOURCES.md. Run `python3 build.py --check` and
 `python3 -m unittest discover -s tests -v` before committing data or compiler changes.
 
+Every row needs a `data_source` from `reference/data-sources.json` or a
+reviewer-issued alias for a station report. Korean station files use
+`mode-XXXX.csv`, with the decimal mode padded to four digits. Put known
+operators in `operator_name`.
+
 # Station evidence rules
 
 Follow these rules when adding OSM references, coordinates, names, or new codes.
@@ -101,3 +106,8 @@ exactly as decoded and an independent OSM station identity backs it. Keep the
 full observed string. Do not strip zeroes or shorten it. Report location pins
 are not coordinates. A name-only report creates no mapping, even when the
 catalog already has a station with that name.
+
+Use the CardBal review export to assign one `reporter-v1-` alias per reporting
+installation. When corroborating reports have different aliases, list them in
+`data_source` separated by `|`. Reserve `cardbal-report-legacy` for historical
+rows whose submitter cannot be verified.

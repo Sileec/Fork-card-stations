@@ -178,16 +178,19 @@ def main():
                     vertices += len(decode_path(encoded))
                 else:
                     length, encoded = old_distance, ''
-                output.append((line, start, end, length, encoded))
-        write_rows(args.output / 'data/japanese-ic/edges.csv', ['line_code','from_code','to_code','distance_km','vertices'], output)
+                output.append((line, start, end, length, encoded, 'station-database-routing' if encoded else 'cardbal-legacy'))
+        edge_columns = ['line_code', 'from_code', 'to_code', 'distance_km', 'vertices', 'data_source']
+        write_rows(args.output / 'data/japanese-ic/edges.csv', edge_columns, output)
         china = defaultdict(list)
         for row in db.execute("SELECT line_code,from_code,to_code,distance_km FROM connections WHERE family='t-union' ORDER BY line_code,from_code,to_code"):
-            china[row[1][:4]].append((*row, ''))
+            china[row[1][:4]].append((*row, '', 'cardbal-legacy'))
         for city, rows in china.items():
-            write_rows(args.output / f'data/t-union/edges/{city}.csv', ['line_code','from_code','to_code','distance_km','vertices'], rows)
+            write_rows(args.output / f'data/t-union/edges/{city}.csv', edge_columns, rows)
         for family in ('t-union', 'u-money'):
             rows = db.execute('SELECT line_code,code,sequence FROM line_stops WHERE family=? AND sequence>0 ORDER BY line_code,sequence,code', (family,)).fetchall()
-            write_rows(args.output / f'data/{family}/line-stops.csv', ['line_code','code','sequence'], rows)
+            source = 'ub-smart-bus' if family == 'u-money' else 'cardbal-legacy'
+            write_rows(args.output / f'data/{family}/line-stops.csv', ['line_code', 'code', 'sequence', 'data_source'],
+                       ((*row, source) for row in rows))
     revision = subprocess.run(['git','-C',str(args.station_db),'rev-parse','HEAD'], capture_output=True, text=True, check=True).stdout.strip()
     metadata = {'repository':'https://github.com/Seo-4d696b75/station_database','revision':revision,'dataset':'extra',
         'geometry':'station_database-published rail polylines; source-specific origins retained when provided',

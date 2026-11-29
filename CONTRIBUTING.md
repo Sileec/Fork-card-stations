@@ -1,15 +1,18 @@
 # Contributing
 
-Target `master`. Edit the appropriate CSV and cite the source in your pull request.
-New city/company files are discovered automatically through `schema.json`.
+Target `master`. Edit the appropriate CSV and put its source ID in `data_source`.
+New city and mode files are discovered through `schema.json`.
 
-- Keep only codes, names, lines, coordinates, and OSM references in station rows.
+- Use a registered dataset ID for upstream data and a reviewer-issued alias for
+  community reports. Keep the station evidence in `reference/`.
 - Use the shared names in [SCHEMA.md](SCHEMA.md). Do not add timestamps, scores,
   duplicated identifiers, JSON payloads, or importer bookkeeping.
 - Keep codes as text. Spreadsheet editors must preserve leading zeroes.
 - Use empty cells for unknown values. Never guess coordinates or OSM identities.
 - Do not duplicate a native name in a translation column.
 - Change Korean mode labels in `data/korean/modes.csv`, not individual stations.
+- File Korean stations under `mode-XXXX.csv` by padded decimal mode code. Put a
+  known operator in `operator_name`.
 - A linked terminal can inherit its station name; do not copy it into both rows.
 - Do not infer line order or connections from station-code order.
 - Do not include personal card numbers, histories, captures, credentials, or APKs.

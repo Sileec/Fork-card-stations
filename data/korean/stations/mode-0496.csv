@@ -1,4 +1,4 @@
-code,name,name_en,latitude,longitude,osm_ref
-2800107001F0,선바위역,,,,
-2802601001F0,송도더샵퍼스트월드(동문),,37.391897,126.649647,node/11379636156
-2803392001F0,강남역서초현대타워앞,"Gangnam Station, Seocho Hyundai Tower",37.496661,127.028028,node/9322016185
+code,name,name_en,latitude,longitude,osm_ref,data_source
+2800107001F0,선바위역,,,,,molit-observations
+2802601001F0,송도더샵퍼스트월드(동문),,37.391897,126.649647,node/11379636156,korean-stations
+2803392001F0,강남역서초현대타워앞,"Gangnam Station, Seocho Hyundai Tower",37.496661,127.028028,node/9322016185,korean-stations

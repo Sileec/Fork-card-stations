@@ -12,18 +12,18 @@ CSV，並產生應用程式載入的檔案。
 | --- | --- |
 | 日本 IC 卡（Suica、PASMO、ICOCA 等） | `data/japanese-ic/stations/all.csv` |
 | 中國交通聯合（T-Union） | `data/t-union/stations/<城市代碼>.csv` |
-| 韓國交通卡 | `data/korean/stations/<公司或運具>.csv` |
+| 韓國交通卡 | `data/korean/stations/mode-XXXX.csv` |
 | 蒙古 U-money | `data/u-money/stations/ulaanbaatar.csv` |
 
 每一列對應一個卡片代碼：
 
 ```csv
-code,name,line_code,line,latitude,longitude,osm_ref
-602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901
+code,name,line_code,line,latitude,longitude,osm_ref,data_source
+602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901,tripreader-public
 ```
 
 各票卡類型的欄位名稱意義一致。空白儲存格表示未知。只有來源提供譯名時才會出現翻譯欄位。
-城市或公司由檔案路徑表示。韓國代碼的最後四位十六進位數字代表運具，所以運具名稱只在
+城市或韓國運具由檔案路徑表示。韓國代碼的最後四位十六進位數字代表運具，所以運具名稱只在
 [`data/korean/modes.csv`](data/korean/modes.csv) 中儲存一次。完整格式說明請見
 [SCHEMA.md](SCHEMA.md)。
 

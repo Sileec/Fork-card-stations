@@ -1,0 +1,4 @@
+code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,line,latitude,longitude,osm_ref,operator_name,data_source
+0000654000D2,신사,Sinsa,シンサ,,新沙,新沙,신분당선,37.516334,127.020114,node/6033544395,네오트랜스,korean-stations
+0000655000D2,논현,Nonhyeon Station,論峴駅,論峴,论岘站,論峴站,신분당선,37.511093,127.021415,node/6048954785,네오트랜스,korean-stations
+0000656000D2,신논현,Sinnonhyeon,シンノンヒョン,,新论岘,新論峴,신분당선,37.504598,127.02506,node/3824606390,네오트랜스,korean-stations

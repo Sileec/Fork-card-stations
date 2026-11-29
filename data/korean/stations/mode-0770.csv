@@ -1,3 +1,3 @@
-code,name,latitude,longitude
-000000050302,4수원지,35.16183377,126.9618082
-0000006C0302,광천초교,35.159266,126.888679
+code,name,latitude,longitude,data_source
+000000050302,4수원지,35.16183377,126.9618082,korean-stations
+0000006C0302,광천초교,35.159266,126.888679,korean-stations

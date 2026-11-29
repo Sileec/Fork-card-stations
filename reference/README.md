@@ -11,6 +11,13 @@ Codes are strings with leading zeroes intact. `osm_ref` is an actual OSM
 historical names. Source-relative paths in checksum maps belong to the pinned
 upstream repository, rather than this repository.
 
+[`data-sources.json`](data-sources.json) resolves the named IDs in each row's
+`data_source` field. A `reporter-v1-` ID is a pseudonym issued by the CardBal
+[review export](https://github.com/iebb/TransitICReader/tree/master/services/station-reports#review-export)
+and represents one app installation. Historical records with unavailable
+submitter attribution use `cardbal-report-legacy`. Keep the evidence for accepted
+reports in the matching station or terminal reference below.
+
 ## Chinese stations
 
 | File | Format and contents |

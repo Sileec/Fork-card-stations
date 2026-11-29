@@ -13,18 +13,18 @@ OpenStreetMap 参照に対応付けるオープンなカタログです。元デ
 | --- | --- |
 | 日本の交通系 IC（Suica・PASMO・ICOCA など） | `data/japanese-ic/stations/all.csv` |
 | 中国 交通聯合（T-Union） | `data/t-union/stations/<都市コード>.csv` |
-| 韓国の交通カード | `data/korean/stations/<事業者またはモード>.csv` |
+| 韓国の交通カード | `data/korean/stations/mode-XXXX.csv` |
 | モンゴル U-money | `data/u-money/stations/ulaanbaatar.csv` |
 
 1 行が 1 つのカードコードに対応します。
 
 ```csv
-code,name,line_code,line,latitude,longitude,osm_ref
-602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901
+code,name,line_code,line,latitude,longitude,osm_ref,data_source
+602000020201,东莞火车站,60200002,2号线,23.0914394,113.8557158,node/7942711901,tripreader-public
 ```
 
 列名の意味はどのカードでも共通です。空欄は「不明」を表します。翻訳列は、出典に訳名が
-ある場合にだけ現れます。都市や事業者はファイルのパスで表します。韓国のコードは末尾
+ある場合にだけ現れます。都市や韓国の交通モードはファイルのパスで表します。韓国のコードは末尾
 4 桁の 16 進数が交通モードを表すため、モード名は
 [`data/korean/modes.csv`](data/korean/modes.csv) に一度だけ記録しています。形式の
 詳細は [SCHEMA.md](SCHEMA.md) を参照してください。

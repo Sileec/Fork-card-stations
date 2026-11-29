@@ -94,13 +94,12 @@ def export_assets(root, output, data):
     for r in data["korean"]:
         mode_code = int(r["code"][8:], 16)
         mode = modes[mode_code]
-        company = "" if r["_group"].startswith("mode-") else r["_group"]
         kr.append({"location_code": r["code"], "station_id": r["code"][:8], "transport_mode_code": str(mode_code),
             "transport_mode_name_ko": mode["name"],
             **{f"transport_mode_name_{lang}": mode[f"name_{lang}"] or mode["name"] for lang in ("en", "ja", "hanja", "zh_hans", "zh_hant")},
             "transport_class": mode["class"], "station_name_ko": r["name"], "canonical_name_ko": r["name"],
             **{f"station_name_{lang}": r[f"name_{lang}"] for lang in ("en", "ja", "hanja", "zh_hans", "zh_hant")},
-            "operator_name": company, "line_name": r["line"], "latitude": r["latitude"], "longitude": r["longitude"]})
+            "operator_name": r["operator_name"], "line_name": r["line"], "latitude": r["latitude"], "longitude": r["longitude"]})
     kr.sort(key=lambda r: (int(r["transport_mode_code"]), r["station_id"]))
     write_csv(output / "korean_stations.tsv", schema["korean_columns"], kr, "\t")
     write_csv(output / "JPStationCodes.csv", ["code", "name"], data["japanese-ic"], header=False)

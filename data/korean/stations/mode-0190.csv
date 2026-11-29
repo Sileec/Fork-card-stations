@@ -1,3 +1,3 @@
-code,name
-8503214000BE,옥수
-8503216000BE,잠실
+code,name,data_source
+8503214000BE,옥수,korean-stations
+8503216000BE,잠실,korean-stations

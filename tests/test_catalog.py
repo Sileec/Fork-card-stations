@@ -90,13 +90,13 @@ class CatalogTests(unittest.TestCase):
                 columns = next(csv.reader(handle))
             self.assertFalse(any(c.startswith("transport_mode") or c.endswith("_json") or c in ("city_id", "last_updated_at", "match_status", "source_code") for c in columns), path)
 
-    def test_duplicate_code_across_company_files_rejected(self):
+    def test_duplicate_code_across_mode_files_rejected(self):
         original = next((self.source / "data/korean/stations").glob("*.csv"))
         shutil.copyfile(original, original.with_name("duplicate.csv"))
         with self.assertRaisesRegex(build.ValidationError, "duplicate code"):
             build.build(self.source, self.target)
 
-    def test_nested_company_file_discovered(self):
+    def test_nested_mode_file_discovered(self):
         original = next((self.source / "data/korean/stations").glob("mode-*.csv"))
         nested = original.parent / "reviewed" / original.name
         nested.parent.mkdir()
@@ -104,6 +104,28 @@ class CatalogTests(unittest.TestCase):
         manifest = build.build(self.source, self.target)
         self.assertIn(nested.relative_to(self.source).as_posix(), manifest["inputs"])
         self.assertEqual(manifest["outputs"]["korean_stations.tsv"], self.manifest["outputs"]["korean_stations.tsv"])
+
+    def test_korean_filename_must_match_the_decimal_mode(self):
+        original = self.source / "data/korean/stations/mode-0201.csv"
+        original.rename(original.with_name("mode-00C9.csv"))
+        with self.assertRaisesRegex(build.ValidationError, r"belongs in mode-0201\.csv"):
+            build.load_data(self.source)
+
+    def test_korean_operator_survives_grouping_by_mode(self):
+        with (self.output / "korean_stations.tsv").open() as handle:
+            operators = {r["operator_name"] for r in csv.DictReader(handle, delimiter="\t")
+                         if r["transport_mode_code"] == "201"}
+        self.assertEqual(operators, {"서울교통공사", "서울교통공사(9호선 2~3단계)"})
+
+    def test_data_source_accepts_multiple_reviewer_aliases_and_rejects_unknown_ids(self):
+        aliases = "reporter-v1-" + "1" * 32 + "|reporter-v1-" + "2" * 32
+        self.edit("data/t-union/stations/1000.csv", lambda rows: rows[0].update(data_source=aliases))
+        build.load_data(self.source)
+        for invalid in ("", "missing-id", "tripreader-public|tripreader-public"):
+            with self.subTest(invalid=invalid):
+                self.edit("data/t-union/stations/1000.csv", lambda rows: rows[0].update(data_source=invalid))
+                with self.assertRaisesRegex(build.ValidationError, "data_source"):
+                    build.load_data(self.source)
 
     def test_lost_leading_zero_rejected(self):
         self.edit("data/korean/stations/mode-*.csv", lambda rows: rows[0].update(code="123"))

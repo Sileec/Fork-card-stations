@@ -1,0 +1,4 @@
+code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,line,latitude,longitude,osm_ref,operator_name,data_source
+000900100122,킨텍스,Kintex,キンテックス,,KINTEX站,KINTEX站,GTX-A,37.66532,126.74843,node/12455789580,서울교통공사,korean-stations
+000900400122,연신내,,,,,,GTX-A,37.61878,126.9213,,서울교통공사,korean-stations
+000900500122,서울,,,,,,GTX-A,37.55569,126.97296,,서울교통공사,korean-stations

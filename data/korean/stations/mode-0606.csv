@@ -1,2 +1,2 @@
-code,name,latitude,longitude
-0113BA0B025E,범곡교차로,35.140717975053,129.056322955492
+code,name,latitude,longitude,data_source
+0113BA0B025E,범곡교차로,35.140717975053,129.056322955492,korean-stations

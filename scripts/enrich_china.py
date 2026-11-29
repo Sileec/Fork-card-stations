@@ -18,7 +18,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 COLUMNS = ["code", "station_code", "name", "name_en", "name_ja", "name_hanja", "name_zh_hans",
-           "name_zh_hant", "line_code", "line", "latitude", "longitude", "osm_ref"]
+           "name_zh_hant", "line_code", "line", "latitude", "longitude", "osm_ref", "data_source"]
 LANGUAGES = {
     "name_en": ("name:en",),
     "name_ja": ("name:ja",),
