@@ -5,10 +5,10 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 301000010008,张府园,Zhangfuyuan,,,30100001,1号线,32.0329227,118.7786956,node/9164163249,tripreader-public
 301000010009,新街口,Xinjiekou,,,30100001,1号线,32.0435852,118.7789021,node/9164163247,tripreader-public
 30100001000A,珠江路,Zhujianglu,,,30100001,1号线,32.0530398,118.7790309,node/9164163246,tripreader-public
-30100001000B,鼓楼,,,鼓樓,30100001,1号线,32.0607794,118.778424,node/9164163244,tripreader-public
+30100001000B,鼓楼,Gulou,,鼓樓,30100001,1号线,32.0607794,118.778424,node/9164163244,tripreader-public
 30100001000C,玄武门,Xuanwumen,,玄武門,30100001,1号线,32.0724367,118.7790054,node/9164163243,tripreader-public
-30100001000D,新模范马路,,,,30100001,1号线,32.0819286,118.7785505,node/9164163242,tripreader-public
-30100001000E,南京站,,,,30100001,1号线,32.0891245,118.7922396,node/267225237,tripreader-public
+30100001000D,新模范马路,Xinmofanmalu,,,30100001,1号线,32.0819286,118.7785505,node/9164163242,tripreader-public
+30100001000E,南京站,Nanjing Railway Station,,,30100001,1号线,32.0891245,118.7922396,node/267225237,tripreader-public
 30100001000F,红山动物园,Hongshan Zoo,,,30100001,1号线,32.097955,118.796859,node/9164163239,tripreader-public
 301000010010,迈皋桥,Maigaoqiao,,,30100001,1号线,32.1049091,118.8044693,node/9163767699,tripreader-public
 3010000100B4,晓庄,Xiaozhuang,,,30100001,1号线,32.1194643,118.8135901,node/9163767700,tripreader-fork
@@ -18,7 +18,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 3010000100BE,八卦洲大桥南,Baguazhoudaqiaonan,,八卦洲大橋南,30100001,1号线,32.1476796,118.837368,node/10553755844,tripreader-fork
 301000020002,元通,Yuantong,,,30100002,2号线,31.9972712,118.7160735,node/4059246647,tripreader-public
 301000020009,新街口,Xinjiekou,,,30100002,2号线,32.0435852,118.7789021,node/9164163247,tripreader-public
-301000020011,油坊桥,,,油坊橋,30100002,2号线,31.9683987,118.716329,node/9164739516,tripreader-public
+301000020011,油坊桥,Youfangqiao,,油坊橋,30100002,2号线,31.9683987,118.716329,node/9164739516,tripreader-public
 301000020012,雨润大街,Yurundajie,,雨潤大街,30100002,2号线,31.9857207,118.7174141,node/9164739515,tripreader-public
 301000020013,奥体东,Olympic Stadium East,,奧體東,30100002,2号线,32.0066065,118.72384,node/9164739512,tripreader-public
 301000020014,兴隆大街,,,興隆大街,30100002,2号线,32.0173844,118.7308601,node/9164739511,tripreader-public
@@ -39,7 +39,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 301000020023,仙鹤门,,,,30100002,2号线,32.0872274,118.8999035,node/9164739493,tripreader-public
 301000020024,学则路,,,,30100002,2号线,32.0936278,118.9117845,node/9164739492,tripreader-public
 301000020025,仙林中心,,,,30100002,2号线,32.1009925,118.9253838,node/9164739491,tripreader-public
-301000020026,羊山公园,,,,30100002,2号线,32.1060865,118.9349953,node/9164739490,tripreader-public
+301000020026,羊山公园,YANGSHANGONGYUAN,,,30100002,2号线,32.1060865,118.9349953,node/9164739490,tripreader-public
 301000020027,南大仙林校区,,,,30100002,2号线,32.1109794,118.9544479,node/9164739489,tripreader-public
 301000020028,经天路,Jingtianlu,,,30100002,2号线,32.1183241,118.9714789,node/9164739488,tripreader-public
 3010000200A0,鱼嘴,Yuzui,,,30100002,2号线,31.9697647,118.6627227,node/4059246656,tripreader-public
@@ -103,7 +103,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 301000060058,金牛湖,Jinniuhu,,,30100006,S8线,32.4675115,118.9595048,node/9165153421,tripreader-public
 3010000600B0,长江大桥北,Changjiangdaqiaobei,,長江大橋北,30100006,S8线,32.1308294,118.724651,node/10064297534,tripreader-public
 3010000600B1,毛纺厂路,,,毛紡廠路,30100006,S8线,32.1366529,118.7214178,node/10064297533,tripreader-public
-30100007000E,南京站,,,,30100007,3号线,32.0891245,118.7922396,node/267225237,tripreader-public
+30100007000E,南京站,Nanjing Railway Station,,,30100007,3号线,32.0891245,118.7922396,node/267225237,tripreader-public
 30100007001A,大行宫,Daxinggong (Line 2),,大行宮,30100007,3号线,32.0431408,118.7896339,node/9164739504,tripreader-public
 30100007002C,南京南站,Nanjingnan,,,30100007,3号线,31.970797,118.7930516,node/2483530943,tripreader-public
 301000070049,泰冯路,Taifenglu (Line 3),,泰馮路,30100007,3号线,32.1558072,118.7132269,node/9164878198,tripreader-public
@@ -122,7 +122,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 301000070065,夫子庙,Fuzimiao,,夫子廟,30100007,3号线,32.0262978,118.7857444,node/9164878211,tripreader-public
 301000070066,武定门,Wudingmen,,武定門,30100007,3号线,32.0156328,118.7892959,node/9164878212,tripreader-public
 301000070067,雨花门,Yuhuamen,,雨花門,30100007,3号线,32.0057781,118.7873914,node/9164878213,tripreader-public
-301000070068,卡子门,,,卡子門,30100007,3号线,31.9974236,118.7902427,node/9164878214,tripreader-public
+301000070068,卡子门,Kazimen,,卡子門,30100007,3号线,31.9974236,118.7902427,node/9164878214,tripreader-public
 301000070069,大明路,Daminglu,,,30100007,3号线,31.9880821,118.7949269,node/9164878215,tripreader-public
 30100007006A,明发广场,Mingfaguangchang,,明發廣場,30100007,3号线,31.9792479,118.7954099,node/9164878216,tripreader-public
 30100007006B,宏运大道,Hongyundadao,,,30100007,3号线,31.9611195,118.7988447,node/9164898217,tripreader-public
@@ -132,7 +132,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 30100007006F,诚信大道,Chengxin­dadao,,,30100007,3号线,31.9101875,118.8247793,node/9164898222,tripreader-public
 301000070070,东大九龙湖校区,SEU Jiulonghu Campus,,,30100007,3号线,31.8979717,118.8252234,node/9164898223,tripreader-public
 301000070071,秣周东路,Mozhoudonglu,,,30100007,3号线,31.8710272,118.8260728,node/9164898224,tripreader-public
-30100008000B,鼓楼,,,鼓樓,30100008,4号线,32.0607794,118.778424,node/9164163244,tripreader-public
+30100008000B,鼓楼,Gulou,,鼓樓,30100008,4号线,32.0607794,118.778424,node/9164163244,tripreader-public
 301000080022,金马路,Jinmalu (LIne 4),,,30100008,4号线,32.0740855,118.901253,node/9164739494,tripreader-public
 301000080062,鸡鸣寺,Jimingsi,,雞鳴寺,30100008,4号线,32.0591776,118.7927528,node/9164878207,tripreader-public
 301000080072,龙江,Liongjiang,,,30100008,4号线,32.0601141,118.7343709,node/9164951623,tripreader-public
@@ -150,7 +150,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 30100008007E,孟北,Mengbei,,,30100008,4号线,32.0865768,118.9821624,node/9164951636,tripreader-public
 30100008007F,西岗桦墅,Xiganghuashu,,,30100008,4号线,32.1010647,118.9912473,node/9164951637,tripreader-public
 301000080080,仙林湖,Xianlinhu,,,30100008,4号线,32.127572,118.9873314,node/9164951638,tripreader-public
-301000090011,油坊桥,,,油坊橋,30100009,S3线,31.9683987,118.716329,node/9164739516,tripreader-public
+301000090011,油坊桥,Youfangqiao,,油坊橋,30100009,S3线,31.9683987,118.716329,node/9164739516,tripreader-public
 30100009002C,南京南站,Nanjingnan,,,30100009,S3线,31.970797,118.7930516,node/2483530943,tripreader-public
 301000090081,景明佳园,Jingmingjiayuan,,,30100009,S3线,31.9644295,118.7734592,node/9165048003,tripreader-public
 301000090082,铁心桥,Tiexinqiao,,鐵心橋,30100009,S3线,31.966511,118.7590457,node/9165048004,tripreader-public
@@ -207,7 +207,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 3010000D00B3,幕府山,Mufushan,,,3010000D,7号线,32.1165392,118.793453,node/9163767703,tripreader-fork
 3010000D00B4,晓庄,Xiaozhuang,,,3010000D,7号线,32.1194643,118.8135901,node/9163767700,tripreader-fork
 3010000D00B5,万寿,Wanshou,,,3010000D,7号线,32.1221186,118.829763,node/10566785140,tripreader-fork
-3010000D00B6,丁家庄,,,,3010000D,7号线,32.1137804,118.8420426,node/8263220926,tripreader-fork
+3010000D00B6,丁家庄,Dingjiazhuang,,,3010000D,7号线,32.1137804,118.8420426,node/8263220926,tripreader-fork
 3010000D00B7,丁家庄南,Dingjiazhuangnan,,,3010000D,7号线,32.1097738,118.8549628,node/10566785117,tripreader-fork
 3010000D00B8,尧化新村,Yaohuaxincun,,,3010000D,7号线,32.1175252,118.8706718,node/10566785109,tripreader-fork
 3010000D00B9,尧化门,,,,3010000D,7号线,32.1450561,118.8734731,node/8283601959,tripreader-fork
@@ -260,8 +260,8 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 3010001000FB,马鞍山经开区,Ma'anshanjingkaiqu,,,30100010,S2/宁马线,31.6282073,118.5179608,node/9680291512,tripreader-fork
 3010001000FC,阳湖,Yanghu,,,30100010,S2/宁马线,31.6522067,118.5184265,node/9680291513,tripreader-fork
 3010001000FD,雨山东路,Yushandonglu,,,30100010,S2/宁马线,31.6732847,118.5184212,node/9680291514,tripreader-fork
-3010001000FE,湖南路·安工大,,,,30100010,S2/宁马线,,,,tripreader-fork
-3010001000FF,湖北路·二中,,,,30100010,S2/宁马线,,,,tripreader-fork
+3010001000FE,湖南路·安工大,Hunanlu / Angongda,,,30100010,S2/宁马线,31.6839129,118.5184646,node/9680291516,tripreader-fork
+3010001000FF,湖北路·二中,Hubeilu / Erzhong,,,30100010,S2/宁马线,31.7019198,118.5184226,node/9680313118,tripreader-fork
 301000100100,慈湖高新区,Cihugaoxinqu,,,30100010,S2/宁马线,31.7534457,118.5177961,node/9792508218,tripreader-fork
 301000100101,铜井,Tongjing,,,30100010,S2/宁马线,31.8090326,118.5502020,node/13388500483,tripreader-fork
 301000100102,牧龙,Mulong,,,30100010,S2/宁马线,31.8422219,118.5733760,node/13388500484,tripreader-fork

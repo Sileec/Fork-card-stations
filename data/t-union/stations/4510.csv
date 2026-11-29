@@ -19,7 +19,7 @@ code,name,name_en,name_ja,name_zh_hans,line_code,line,latitude,longitude,osm_ref
 4510020007,益康路,Yikanglu,,,45100200,2号线,36.6733412,116.9671131,node/9197111457,tripreader-public
 4510020008,济南站北,Jinan Railway Station North,,,45100200,2号线,36.676785,116.979505,node/9197111455,tripreader-public
 4510020009,济泺路,Jiluolu,,,45100200,2号线,36.6842644,116.9883036,node/9197111447,tripreader-public
-4510020010,生产路,,,,45100200,2号线,36.6842323,117.0108335,node/9165274248,tripreader-public
+4510020010,生产路,Shengchanlu,,,45100200,2号线,36.6842323,117.0108335,node/9165274248,tripreader-public
 4510020011,北园,Beiyuan,,,45100200,2号线,36.6926612,116.9976413,node/2001416765,tripreader-public
 4510020012,历山路,Lishanlu,,,45100200,2号线,36.6885236,117.0360746,node/9178180905,tripreader-public
 4510020013,七里堡,Qilipu,,,45100200,2号线,36.6903374,117.0615921,way/596468270,tripreader-public

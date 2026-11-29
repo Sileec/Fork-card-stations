@@ -40,7 +40,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 22200211,虹锦路,Hongjin Road,,,,222002,2号线,38.9466624,121.5350927,node/10728836966,tripreader-public
 22200212,虹港路,Honggang Road,,,,222002,2号线,38.9546606,121.5382638,node/10728837033,tripreader-public
 22200213,机场,Airport,,,,222002,2号线,38.9607735,121.5347699,node/10731123685,tripreader-public
-22200214,辛寨子,,,,,222002,2号线,38.9696984,121.5096446,node/8670894861,tripreader-public
+22200214,辛寨子,Xinzhaizi,,,,222002,2号线,38.9696984,121.5096446,node/8670894861,tripreader-public
 22200215,前革,Qiange,,,,222002,2号线,38.9822005,121.5133666,node/8344439340,cardbal-legacy
 22200216,中革,Zhongge,,,,222002,2号线,38.9977636,121.5171731,node/8344439341,cardbal-legacy
 22200217,革镇堡,Gezhenpu,,,,222002,2号线,39.007121,121.5248685,node/6898666809,cardbal-legacy
@@ -50,7 +50,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 2220021B,南关岭,Nanguanling,,,,222002,2号线,39.006386,121.581963,node/1659133906,cardbal-legacy
 22200301,大连站,Dalian,大連,大连,,222003,3号线,38.9216608,121.6277343,node/7913022526,cardbal-legacy
 22200302,香炉礁,Xianglujiao,,,,222003,3号线,38.9278498,121.5986607,node/10758028161,tripreader-public
-22200303,金家街,,,,,222003,3号线,38.9663052,121.5972356,node/8670868687,tripreader-public
+22200303,金家街,Jinjia Street,,,,222003,3号线,38.9663052,121.5972356,node/8670868687,tripreader-public
 22200304,泉水,Quanshui,,,,222003,3号线,39.0005289,121.6118248,node/10757807731,tripreader-public
 22200305,后盐,Houyan,,,後鹽,222003,3号线,39.020501,121.632646,node/10740321255,tripreader-public
 22200306,大连湾,,,,,222003,3号线,39.0215602,121.7275664,node/8756066324,tripreader-public

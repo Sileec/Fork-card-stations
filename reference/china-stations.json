@@ -210,6 +210,31 @@
       ]
     },
     {
+      "code": "100004430001",
+      "city_code": "1000",
+      "name": "德茂庄",
+      "line": "快速公交1线",
+      "osm_ref": "node/2463036021",
+      "latitude": "39.7773135",
+      "longitude": "116.4266906",
+      "evidence": [
+        {
+          "reason": "Beijing Municipal Cultural Heritage Bureau publishes the bilingual stop name for Rapid Bus Line 1.",
+          "field_sources": {
+            "name_en": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/617726/index.html"
+          },
+          "english_label": {
+            "value": "Demaozhuang",
+            "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/617726/index.html"
+          },
+          "sources": [
+            "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/617726/index.html",
+            "https://www.openstreetmap.org/node/2463036021"
+          ]
+        }
+      ]
+    },
+    {
       "code": "1000060033",
       "city_code": "1000",
       "name": "十里堡",
@@ -384,6 +409,99 @@
           "sources": [
             "https://english.beijing.gov.cn/livinginbeijing/easyliving/202412/t20241225_3973428.html",
             "https://www.openstreetmap.org/node/7116372189"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1000550017",
+      "city_code": "1000",
+      "name": "北京西",
+      "line": "城市副中心线",
+      "osm_ref": "node/5463450278",
+      "latitude": "39.8935411",
+      "longitude": "116.3151056",
+      "evidence": [
+        {
+          "reason": "The national railway station itself supplies the Beijing West commuter-rail label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7780210950/9.json"
+          },
+          "english_label": {
+            "value": "Beijingxi",
+            "osm_ref": "node/7780210950",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            10603188,
+            11482969,
+            21993985,
+            21993986,
+            21993991,
+            21993992,
+            22001019,
+            22001021,
+            22010042,
+            22010043,
+            22245546,
+            22245547,
+            22245549,
+            22245550,
+            22245551,
+            22245552,
+            22245554,
+            22245555,
+            22263218,
+            22263219,
+            22271780,
+            22271781,
+            22271784,
+            22271785,
+            22273554,
+            22273555,
+            22273557,
+            22273558,
+            22273561,
+            22273562,
+            22283052,
+            22283053
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7780210950/9.json",
+            "https://www.openstreetmap.org/node/5463450278",
+            "https://www.openstreetmap.org/relation/10603188",
+            "https://www.openstreetmap.org/relation/11482969",
+            "https://www.openstreetmap.org/relation/21993985",
+            "https://www.openstreetmap.org/relation/21993986",
+            "https://www.openstreetmap.org/relation/21993991",
+            "https://www.openstreetmap.org/relation/21993992",
+            "https://www.openstreetmap.org/relation/22001019",
+            "https://www.openstreetmap.org/relation/22001021",
+            "https://www.openstreetmap.org/relation/22010042",
+            "https://www.openstreetmap.org/relation/22010043",
+            "https://www.openstreetmap.org/relation/22245546",
+            "https://www.openstreetmap.org/relation/22245547",
+            "https://www.openstreetmap.org/relation/22245549",
+            "https://www.openstreetmap.org/relation/22245550",
+            "https://www.openstreetmap.org/relation/22245551",
+            "https://www.openstreetmap.org/relation/22245552",
+            "https://www.openstreetmap.org/relation/22245554",
+            "https://www.openstreetmap.org/relation/22245555",
+            "https://www.openstreetmap.org/relation/22263218",
+            "https://www.openstreetmap.org/relation/22263219",
+            "https://www.openstreetmap.org/relation/22271780",
+            "https://www.openstreetmap.org/relation/22271781",
+            "https://www.openstreetmap.org/relation/22271784",
+            "https://www.openstreetmap.org/relation/22271785",
+            "https://www.openstreetmap.org/relation/22273554",
+            "https://www.openstreetmap.org/relation/22273555",
+            "https://www.openstreetmap.org/relation/22273557",
+            "https://www.openstreetmap.org/relation/22273558",
+            "https://www.openstreetmap.org/relation/22273561",
+            "https://www.openstreetmap.org/relation/22273562",
+            "https://www.openstreetmap.org/relation/22283052",
+            "https://www.openstreetmap.org/relation/22283053"
           ]
         }
       ]
@@ -2188,6 +2306,76 @@
       ]
     },
     {
+      "code": "22200214",
+      "city_code": "2220",
+      "name": "辛寨子",
+      "line": "2号线",
+      "osm_ref": "node/8670894861",
+      "latitude": "38.9696984",
+      "longitude": "121.5096446",
+      "evidence": [
+        {
+          "reason": "Matching Dalian Metro Line 2 station name and route.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10731139446/2.json"
+          },
+          "english_label": {
+            "value": "Xinzhaizi",
+            "osm_ref": "node/10731139446",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            5491623,
+            7890239
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10731139446/2.json",
+            "https://www.openstreetmap.org/node/8670894861",
+            "https://www.openstreetmap.org/relation/5491623",
+            "https://www.openstreetmap.org/relation/7890239"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "22200303",
+      "city_code": "2220",
+      "name": "金家街",
+      "line": "3号线",
+      "osm_ref": "node/8670868687",
+      "latitude": "38.9663052",
+      "longitude": "121.5972356",
+      "evidence": [
+        {
+          "reason": "Matching Dalian Metro Line 3 station name and route.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10757807733/2.json"
+          },
+          "english_label": {
+            "value": "Jinjia Street",
+            "osm_ref": "node/10757807733",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7908038,
+            7908043,
+            15635397,
+            15661164
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10757807733/2.json",
+            "https://www.openstreetmap.org/node/8670868687",
+            "https://www.openstreetmap.org/relation/15635397",
+            "https://www.openstreetmap.org/relation/15661164",
+            "https://www.openstreetmap.org/relation/7908038",
+            "https://www.openstreetmap.org/relation/7908043"
+          ]
+        }
+      ]
+    },
+    {
       "code": "261001FF12",
       "city_code": "2610",
       "name": "哈尔滨东站",
@@ -2708,6 +2896,146 @@
       ]
     },
     {
+      "code": "290000160033",
+      "city_code": "2900",
+      "name": "滴水湖",
+      "line": "16号线",
+      "osm_ref": "node/12500896206",
+      "latitude": "30.9124996",
+      "longitude": "121.9246638",
+      "evidence": [
+        {
+          "reason": "The Line 16 station in Dishui Lake, now also an interchange.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/610744619/3.json"
+          },
+          "english_label": {
+            "value": "Dishui Lake",
+            "osm_ref": "way/610744619",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            5178631,
+            6803856,
+            10241348,
+            10241349,
+            13618691,
+            13618692
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/610744619/3.json",
+            "https://www.openstreetmap.org/node/12500896206",
+            "https://www.openstreetmap.org/relation/10241348",
+            "https://www.openstreetmap.org/relation/10241349",
+            "https://www.openstreetmap.org/relation/13618691",
+            "https://www.openstreetmap.org/relation/13618692",
+            "https://www.openstreetmap.org/relation/5178631",
+            "https://www.openstreetmap.org/relation/6803856"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "290000220025",
+      "city_code": "2900",
+      "name": "车墩",
+      "line": "金山铁路",
+      "osm_ref": "node/7171343532",
+      "latitude": "31.0074204",
+      "longitude": "121.3161555",
+      "evidence": [
+        {
+          "reason": "Jinshan Railway stop area and exact station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/8019972/1.json"
+          },
+          "english_label": {
+            "value": "Chedun",
+            "osm_ref": "relation/8019972",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            8019732,
+            8019733
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/8019972/1.json",
+            "https://www.openstreetmap.org/node/7171343532",
+            "https://www.openstreetmap.org/relation/8019732",
+            "https://www.openstreetmap.org/relation/8019733"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "290000220026",
+      "city_code": "2900",
+      "name": "叶榭",
+      "line": "金山铁路",
+      "osm_ref": "node/7171384792",
+      "latitude": "30.9421696",
+      "longitude": "121.3249853",
+      "evidence": [
+        {
+          "reason": "Jinshan Railway stop area and exact station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/8019886/1.json"
+          },
+          "english_label": {
+            "value": "Yexie",
+            "osm_ref": "relation/8019886",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            8019732,
+            8019733
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/8019886/1.json",
+            "https://www.openstreetmap.org/node/7171384792",
+            "https://www.openstreetmap.org/relation/8019732",
+            "https://www.openstreetmap.org/relation/8019733"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "290000220027",
+      "city_code": "2900",
+      "name": "亭林",
+      "line": "金山铁路",
+      "osm_ref": "node/7171384790",
+      "latitude": "30.8971291",
+      "longitude": "121.3540551",
+      "evidence": [
+        {
+          "reason": "Jinshan Railway stop area and exact station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/8019829/1.json"
+          },
+          "english_label": {
+            "value": "Tinglin",
+            "osm_ref": "relation/8019829",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            8019732,
+            8019733
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/8019829/1.json",
+            "https://www.openstreetmap.org/node/7171384790",
+            "https://www.openstreetmap.org/relation/8019732",
+            "https://www.openstreetmap.org/relation/8019733"
+          ]
+        }
+      ]
+    },
+    {
       "code": "290000220029",
       "city_code": "2900",
       "name": "金山卫",
@@ -2734,6 +3062,94 @@
             "https://api.openstreetmap.org/api/0.6/node/5411480428/3.json",
             "https://www.openstreetmap.org/node/7171384791",
             "https://www.openstreetmap.org/relation/8019731"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900260101",
+      "city_code": "2900",
+      "name": "南桥汽车站",
+      "line": "BRT奉浦快线",
+      "osm_ref": "node/618439653",
+      "latitude": "30.9179644",
+      "longitude": "121.4750851",
+      "evidence": [
+        {
+          "reason": "The named bus terminal is the published terminal for the Fengpu BRT service.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/630826585/6.json"
+          },
+          "english_label": {
+            "value": "Nanqiao Bus Station",
+            "osm_ref": "way/630826585",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/630826585/6.json",
+            "https://www.openstreetmap.org/node/618439653"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900260214",
+      "city_code": "2900",
+      "name": "南桥汽车站",
+      "line": "BRT奉浦快线",
+      "osm_ref": "node/618439653",
+      "latitude": "30.9179644",
+      "longitude": "121.4750851",
+      "evidence": [
+        {
+          "reason": "The named bus terminal is the published terminal for the Fengpu BRT service.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/630826585/6.json"
+          },
+          "english_label": {
+            "value": "Nanqiao Bus Station",
+            "osm_ref": "way/630826585",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/630826585/6.json",
+            "https://www.openstreetmap.org/node/618439653"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261102",
+      "city_code": "2900",
+      "name": "仓华路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059550",
+      "latitude": "31.0183095",
+      "longitude": "121.1871292",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332458/12.json"
+          },
+          "english_label": {
+            "value": "Canghua Road",
+            "osm_ref": "node/4545332458",
+            "osm_version": 12,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332458/12.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059550",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
           ]
         }
       ]
@@ -2779,6 +3195,32 @@
             "longitude": "https://www.openstreetmap.org/relation/19059551",
             "osm_ref": "https://www.openstreetmap.org/relation/19059551"
           }
+        },
+        {
+          "reason": "The two directional card records use the same advertised Songjiang Tram station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json"
+          },
+          "english_label": {
+            "value": "North Sanxin Road",
+            "osm_ref": "node/7417885886",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059551"
+          ]
         }
       ]
     },
@@ -2823,6 +3265,260 @@
             "longitude": "https://www.openstreetmap.org/relation/19059551",
             "osm_ref": "https://www.openstreetmap.org/relation/19059551"
           }
+        },
+        {
+          "reason": "The two directional card records use the same advertised Songjiang Tram station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json"
+          },
+          "english_label": {
+            "value": "North Sanxin Road",
+            "osm_ref": "node/7417885886",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059551"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261105",
+      "city_code": "2900",
+      "name": "仓汇路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059549",
+      "latitude": "31.0183322",
+      "longitude": "121.1981423",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885894/6.json"
+          },
+          "english_label": {
+            "value": "Canghui Road",
+            "osm_ref": "node/7417885894",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885894/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059549",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261106",
+      "city_code": "2900",
+      "name": "玉树路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059552",
+      "latitude": "31.0183862",
+      "longitude": "121.2049834",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7113097252/7.json"
+          },
+          "english_label": {
+            "value": "Yushu Road",
+            "osm_ref": "node/7113097252",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7113097252/7.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059552",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261107",
+      "city_code": "2900",
+      "name": "荣乐路西林北路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "node/12798456749",
+      "latitude": "31.0189914",
+      "longitude": "121.2151891",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885904/10.json"
+          },
+          "english_label": {
+            "value": "Rongle Road North Xilin Road",
+            "osm_ref": "node/7417885904",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885904/10.json",
+            "https://www.openstreetmap.org/node/12798456749",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261108",
+      "city_code": "2900",
+      "name": "人民北路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059554",
+      "latitude": "31.0189454",
+      "longitude": "121.2216183",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885909/8.json"
+          },
+          "english_label": {
+            "value": "North Renmin Road",
+            "osm_ref": "node/7417885909",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885909/8.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059554",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261110",
+      "city_code": "2900",
+      "name": "谷阳北路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059556",
+      "latitude": "31.0191645",
+      "longitude": "121.2310613",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332463/10.json"
+          },
+          "english_label": {
+            "value": "North Guyang Road",
+            "osm_ref": "node/4545332463",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332463/10.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059556",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261112",
+      "city_code": "2900",
+      "name": "方塔北路",
+      "line": "松江有轨电车1号线",
+      "osm_ref": "relation/19059558",
+      "latitude": "31.0193885",
+      "longitude": "121.2430936",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332465/10.json"
+          },
+          "english_label": {
+            "value": "North Fangta Road",
+            "osm_ref": "node/4545332465",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332465/10.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059558",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -2865,6 +3561,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059548",
             "osm_ref": "https://www.openstreetmap.org/relation/19059548"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885970/7.json"
+          },
+          "english_label": {
+            "value": "Songdong Road",
+            "osm_ref": "node/7417885970",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885970/7.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059548",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -2907,6 +3630,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059559",
             "osm_ref": "https://www.openstreetmap.org/relation/19059559"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332467/11.json"
+          },
+          "english_label": {
+            "value": "Songwei Highway",
+            "osm_ref": "node/4545332467",
+            "osm_version": 11,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332467/11.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059559",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -2949,6 +3699,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059560",
             "osm_ref": "https://www.openstreetmap.org/relation/19059560"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885982/7.json"
+          },
+          "english_label": {
+            "value": "Baosheng Road",
+            "osm_ref": "node/7417885982",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885982/7.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059560",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -2991,6 +3768,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059561",
             "osm_ref": "https://www.openstreetmap.org/relation/19059561"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7113097298/8.json"
+          },
+          "english_label": {
+            "value": "Dongxing Road",
+            "osm_ref": "node/7113097298",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7113097298/8.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059561",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3033,6 +3837,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059562",
             "osm_ref": "https://www.openstreetmap.org/relation/19059562"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332474/11.json"
+          },
+          "english_label": {
+            "value": "Lianyang Road",
+            "osm_ref": "node/4545332474",
+            "osm_version": 11,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332474/11.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059562",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3077,6 +3908,32 @@
             "longitude": "https://www.openstreetmap.org/relation/19059563",
             "osm_ref": "https://www.openstreetmap.org/relation/19059563"
           }
+        },
+        {
+          "reason": "The two directional card records use the same advertised Songjiang Tram station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json"
+          },
+          "english_label": {
+            "value": "Jinxi Road",
+            "osm_ref": "node/4545333000",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059563"
+          ]
         }
       ]
     },
@@ -3121,6 +3978,32 @@
             "longitude": "https://www.openstreetmap.org/relation/19059563",
             "osm_ref": "https://www.openstreetmap.org/relation/19059563"
           }
+        },
+        {
+          "reason": "The two directional card records use the same advertised Songjiang Tram station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json"
+          },
+          "english_label": {
+            "value": "Jinxi Road",
+            "osm_ref": "node/4545333000",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059563"
+          ]
         }
       ]
     },
@@ -3159,6 +4042,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059547",
             "osm_ref": "https://www.openstreetmap.org/relation/19059547"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9817285927/7.json"
+          },
+          "english_label": {
+            "value": "Caonong Road",
+            "osm_ref": "node/9817285927",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9817285927/7.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059547",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3250,6 +4156,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059565",
             "osm_ref": "https://www.openstreetmap.org/relation/19059565"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9817285930/6.json"
+          },
+          "english_label": {
+            "value": "Caohe Road",
+            "osm_ref": "node/9817285930",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9817285930/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059565",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3288,6 +4217,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059566",
             "osm_ref": "https://www.openstreetmap.org/relation/19059566"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9817285932/6.json"
+          },
+          "english_label": {
+            "value": "Xinche Highway",
+            "osm_ref": "node/9817285932",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9817285932/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059566",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3326,6 +4278,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059567",
             "osm_ref": "https://www.openstreetmap.org/relation/19059567"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9817285934/6.json"
+          },
+          "english_label": {
+            "value": "Xinzhenjie",
+            "osm_ref": "node/9817285934",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9817285934/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059567",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3364,6 +4339,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059568",
             "osm_ref": "https://www.openstreetmap.org/relation/19059568"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332908/11.json"
+          },
+          "english_label": {
+            "value": "Xinzhan Road",
+            "osm_ref": "node/4545332908",
+            "osm_version": 11,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332908/11.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059568",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3455,6 +4453,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19059550",
             "osm_ref": "https://www.openstreetmap.org/relation/19059550"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332458/12.json"
+          },
+          "english_label": {
+            "value": "Canghua Road",
+            "osm_ref": "node/4545332458",
+            "osm_version": 12,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332458/12.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/19059550",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3499,6 +4520,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059551",
             "osm_ref": "https://www.openstreetmap.org/relation/19059551"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json"
+          },
+          "english_label": {
+            "value": "North Sanxin Road",
+            "osm_ref": "node/7417885886",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885886/6.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059551",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3537,6 +4585,301 @@
             "longitude": "https://www.openstreetmap.org/relation/19083810",
             "osm_ref": "https://www.openstreetmap.org/relation/19083810"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6767472962/7.json"
+          },
+          "english_label": {
+            "value": "Sixian Road",
+            "osm_ref": "node/6767472962",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6767472962/7.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083810",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261204",
+      "city_code": "2900",
+      "name": "文诚路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "relation/19083809",
+      "latitude": "31.0307528",
+      "longitude": "121.1897307",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332919/10.json"
+          },
+          "english_label": {
+            "value": "Wencheng Road",
+            "osm_ref": "node/4545332919",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332919/10.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083809",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261205",
+      "city_code": "2900",
+      "name": "泰晤士小镇西",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "node/12810948832",
+      "latitude": "31.0379188",
+      "longitude": "121.1860751",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6767472581/9.json"
+          },
+          "english_label": {
+            "value": "West Thames Town",
+            "osm_ref": "node/6767472581",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6767472581/9.json",
+            "https://www.openstreetmap.org/node/12810948832",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261206",
+      "city_code": "2900",
+      "name": "泰晤士小镇北",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "node/12810948828",
+      "latitude": "31.0407478",
+      "longitude": "121.1870152",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332929/10.json"
+          },
+          "english_label": {
+            "value": "North Thames Town",
+            "osm_ref": "node/4545332929",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332929/10.json",
+            "https://www.openstreetmap.org/node/12810948828",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261207",
+      "city_code": "2900",
+      "name": "龙源路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "relation/19083806",
+      "latitude": "31.0408374",
+      "longitude": "121.1964807",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885840/5.json"
+          },
+          "english_label": {
+            "value": "Longyuan Road",
+            "osm_ref": "node/7417885840",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885840/5.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083806",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261208",
+      "city_code": "2900",
+      "name": "江学路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "relation/19083805",
+      "latitude": "31.0408501",
+      "longitude": "121.2077067",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332934/9.json"
+          },
+          "english_label": {
+            "value": "Jiangxue Road",
+            "osm_ref": "node/4545332934",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332934/9.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083805",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261209",
+      "city_code": "2900",
+      "name": "新松江路西林北路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "node/12810948816",
+      "latitude": "31.0408122",
+      "longitude": "121.2136146",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332935/10.json"
+          },
+          "english_label": {
+            "value": "New Songjiang Rd. at North Xilin Road",
+            "osm_ref": "node/4545332935",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332935/10.json",
+            "https://www.openstreetmap.org/node/12810948816",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261210",
+      "city_code": "2900",
+      "name": "人民北路新松江路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "node/12810948812",
+      "latitude": "31.0415258",
+      "longitude": "121.2171873",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885823/9.json"
+          },
+          "english_label": {
+            "value": "Renmin North Road New Songjiang Road",
+            "osm_ref": "node/7417885823",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885823/9.json",
+            "https://www.openstreetmap.org/node/12810948812",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261211",
+      "city_code": "2900",
+      "name": "文汇路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "relation/19083802",
+      "latitude": "31.0509645",
+      "longitude": "121.2171745",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885820/6.json"
+          },
+          "english_label": {
+            "value": "Wenhui Road",
+            "osm_ref": "node/7417885820",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885820/6.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083802",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3575,6 +4918,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083801",
             "osm_ref": "https://www.openstreetmap.org/relation/19083801"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6426284284/8.json"
+          },
+          "english_label": {
+            "value": "Meijiabang Road",
+            "osm_ref": "node/6426284284",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6426284284/8.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083801",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3651,6 +5017,63 @@
             "longitude": "https://www.openstreetmap.org/relation/19083799",
             "osm_ref": "https://www.openstreetmap.org/relation/19083799"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417885807/7.json"
+          },
+          "english_label": {
+            "value": "Longma Road",
+            "osm_ref": "node/7417885807",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417885807/7.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083799",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900261215",
+      "city_code": "2900",
+      "name": "广富林路谷阳北路",
+      "line": "松江有轨电车2号线",
+      "osm_ref": "node/12810934889",
+      "latitude": "31.0598134",
+      "longitude": "121.2303516",
+      "evidence": [
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417886080/8.json"
+          },
+          "english_label": {
+            "value": "Guangfulin Road Guyang Road",
+            "osm_ref": "node/7417886080",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417886080/8.json",
+            "https://www.openstreetmap.org/node/12810934889",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3689,6 +5112,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083796",
             "osm_ref": "https://www.openstreetmap.org/relation/19083796"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417886076/5.json"
+          },
+          "english_label": {
+            "value": "Guangxin Road",
+            "osm_ref": "node/7417886076",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417886076/5.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083796",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3727,6 +5173,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083795",
             "osm_ref": "https://www.openstreetmap.org/relation/19083795"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417886042/8.json"
+          },
+          "english_label": {
+            "value": "Rongning Road",
+            "osm_ref": "node/7417886042",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417886042/8.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083795",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3765,6 +5234,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083794",
             "osm_ref": "https://www.openstreetmap.org/relation/19083794"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417886037/7.json"
+          },
+          "english_label": {
+            "value": "Ronghui Road",
+            "osm_ref": "node/7417886037",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417886037/7.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083794",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3841,6 +5333,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083792",
             "osm_ref": "https://www.openstreetmap.org/relation/19083792"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545332984/8.json"
+          },
+          "english_label": {
+            "value": "Xutang Road",
+            "osm_ref": "node/4545332984",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545332984/8.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083792",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3936,6 +5451,29 @@
             "longitude": "https://www.openstreetmap.org/relation/19083790",
             "osm_ref": "https://www.openstreetmap.org/relation/19083790"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7417886011/5.json"
+          },
+          "english_label": {
+            "value": "East Jiangtian Road",
+            "osm_ref": "node/7417886011",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7417886011/5.json",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19083790",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -3980,6 +5518,33 @@
             "longitude": "https://www.openstreetmap.org/relation/19059563",
             "osm_ref": "https://www.openstreetmap.org/relation/19059563"
           }
+        },
+        {
+          "reason": "The named Songjiang Tram station and the route stop area identify the same tram stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json"
+          },
+          "english_label": {
+            "value": "Jinxi Road",
+            "osm_ref": "node/4545333000",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            14251681,
+            14251884,
+            16159672,
+            16159673
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4545333000/10.json",
+            "https://www.openstreetmap.org/relation/14251681",
+            "https://www.openstreetmap.org/relation/14251884",
+            "https://www.openstreetmap.org/relation/16159672",
+            "https://www.openstreetmap.org/relation/16159673",
+            "https://www.openstreetmap.org/relation/19059563",
+            "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf"
+          ]
         }
       ]
     },
@@ -4077,6 +5642,39 @@
       ]
     },
     {
+      "code": "30100001000B",
+      "city_code": "3010",
+      "name": "鼓楼",
+      "line": "1号线",
+      "osm_ref": "node/9164163244",
+      "latitude": "32.0607794",
+      "longitude": "118.778424",
+      "evidence": [
+        {
+          "reason": "Matching Gulou interchange on Nanjing Metro Line 1.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7996694793/5.json"
+          },
+          "english_label": {
+            "value": "Gulou",
+            "osm_ref": "node/7996694793",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1533791,
+            11746005
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7996694793/5.json",
+            "https://www.openstreetmap.org/node/9164163244",
+            "https://www.openstreetmap.org/relation/11746005",
+            "https://www.openstreetmap.org/relation/1533791"
+          ]
+        }
+      ]
+    },
+    {
       "code": "30100001000C",
       "city_code": "3010",
       "name": "玄武门",
@@ -4103,6 +5701,105 @@
             "https://api.openstreetmap.org/api/0.6/node/7996694750/5.json",
             "https://www.openstreetmap.org/node/9164163243",
             "https://www.openstreetmap.org/relation/3398866"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100001000D",
+      "city_code": "3010",
+      "name": "新模范马路",
+      "line": "1号线",
+      "osm_ref": "node/9164163242",
+      "latitude": "32.0819286",
+      "longitude": "118.7785505",
+      "evidence": [
+        {
+          "reason": "Matching Nanjing Metro Line 1 platform with the full station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7996694649/3.json"
+          },
+          "english_label": {
+            "value": "Xinmofanmalu",
+            "osm_ref": "node/7996694649",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1533791,
+            11746005
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7996694649/3.json",
+            "https://www.openstreetmap.org/node/9164163242",
+            "https://www.openstreetmap.org/relation/11746005",
+            "https://www.openstreetmap.org/relation/1533791"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100001000E",
+      "city_code": "3010",
+      "name": "南京站",
+      "line": "1号线",
+      "osm_ref": "node/267225237",
+      "latitude": "32.0891245",
+      "longitude": "118.7922396",
+      "evidence": [
+        {
+          "reason": "Nanjing Metro Line 1 station name, distinct from the mainline railway station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7996694669/4.json"
+          },
+          "english_label": {
+            "value": "Nanjing Railway Station",
+            "osm_ref": "node/7996694669",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1533791,
+            11746005
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7996694669/4.json",
+            "https://www.openstreetmap.org/node/267225237",
+            "https://www.openstreetmap.org/relation/11746005",
+            "https://www.openstreetmap.org/relation/1533791"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020011",
+      "city_code": "3010",
+      "name": "油坊桥",
+      "line": "2号线",
+      "osm_ref": "node/9164739516",
+      "latitude": "31.9683987",
+      "longitude": "118.716329",
+      "evidence": [
+        {
+          "reason": "Exact label on the Nanjing Metro Line 2 side of the interchange.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/1236938075/14.json"
+          },
+          "english_label": {
+            "value": "Youfangqiao",
+            "osm_ref": "node/1236938075",
+            "osm_version": 14,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1529762,
+            3413088
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/1236938075/14.json",
+            "https://www.openstreetmap.org/node/9164739516",
+            "https://www.openstreetmap.org/relation/1529762",
+            "https://www.openstreetmap.org/relation/3413088"
           ]
         }
       ]
@@ -4382,6 +6079,31 @@
             "https://api.openstreetmap.org/api/0.6/relation/11805354/4.json",
             "https://www.openstreetmap.org/node/9164739494",
             "https://www.openstreetmap.org/relation/11805354"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020026",
+      "city_code": "3010",
+      "name": "羊山公园",
+      "line": "2号线",
+      "osm_ref": "node/9164739490",
+      "latitude": "32.1060865",
+      "longitude": "118.9349953",
+      "evidence": [
+        {
+          "reason": "Nanjing government explicitly publishes the operator label.",
+          "field_sources": {
+            "name_en": "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shizxta/202411/t20241120_5014119.html"
+          },
+          "english_label": {
+            "value": "YANGSHANGONGYUAN",
+            "url": "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shizxta/202411/t20241120_5014119.html"
+          },
+          "sources": [
+            "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shizxta/202411/t20241120_5014119.html",
+            "https://www.openstreetmap.org/node/9164739490"
           ]
         }
       ]
@@ -4784,6 +6506,39 @@
       ]
     },
     {
+      "code": "30100007000E",
+      "city_code": "3010",
+      "name": "南京站",
+      "line": "3号线",
+      "osm_ref": "node/267225237",
+      "latitude": "32.0891245",
+      "longitude": "118.7922396",
+      "evidence": [
+        {
+          "reason": "Current common interchange label for the same Nanjing Metro railway-station complex.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7996694669/4.json"
+          },
+          "english_label": {
+            "value": "Nanjing Railway Station",
+            "osm_ref": "node/7996694669",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1533791,
+            11746005
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7996694669/4.json",
+            "https://www.openstreetmap.org/node/267225237",
+            "https://www.openstreetmap.org/relation/11746005",
+            "https://www.openstreetmap.org/relation/1533791"
+          ]
+        }
+      ]
+    },
+    {
       "code": "30100007001A",
       "city_code": "3010",
       "name": "大行宫",
@@ -5153,6 +6908,39 @@
       ]
     },
     {
+      "code": "301000070068",
+      "city_code": "3010",
+      "name": "卡子门",
+      "line": "3号线",
+      "osm_ref": "node/9164878214",
+      "latitude": "31.9974236",
+      "longitude": "118.7902427",
+      "evidence": [
+        {
+          "reason": "Kazimen interchange name shared by Nanjing Metro Lines 3 and 10.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13387721998/2.json"
+          },
+          "english_label": {
+            "value": "Kazimen",
+            "osm_ref": "node/13387721998",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1529760,
+            3400215
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13387721998/2.json",
+            "https://www.openstreetmap.org/node/9164878214",
+            "https://www.openstreetmap.org/relation/1529760",
+            "https://www.openstreetmap.org/relation/3400215"
+          ]
+        }
+      ]
+    },
+    {
       "code": "301000070069",
       "city_code": "3010",
       "name": "大明路",
@@ -5396,6 +7184,39 @@
             "https://api.openstreetmap.org/api/0.6/relation/11748790/4.json",
             "https://www.openstreetmap.org/node/9164898224",
             "https://www.openstreetmap.org/relation/11748790"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100008000B",
+      "city_code": "3010",
+      "name": "鼓楼",
+      "line": "4号线",
+      "osm_ref": "node/9164163244",
+      "latitude": "32.0607794",
+      "longitude": "118.778424",
+      "evidence": [
+        {
+          "reason": "The English designation is shared by both sides of the Gulou interchange.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7996694793/5.json"
+          },
+          "english_label": {
+            "value": "Gulou",
+            "osm_ref": "node/7996694793",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            1533791,
+            11746005
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7996694793/5.json",
+            "https://www.openstreetmap.org/node/9164163244",
+            "https://www.openstreetmap.org/relation/11746005",
+            "https://www.openstreetmap.org/relation/1533791"
           ]
         }
       ]
@@ -5649,6 +7470,39 @@
       ]
     },
     {
+      "code": "301000090011",
+      "city_code": "3010",
+      "name": "油坊桥",
+      "line": "S3线",
+      "osm_ref": "node/9164739516",
+      "latitude": "31.9683987",
+      "longitude": "118.716329",
+      "evidence": [
+        {
+          "reason": "Exact label on the Nanjing Metro S3 side of the interchange.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13397732270/1.json"
+          },
+          "english_label": {
+            "value": "Youfangqiao",
+            "osm_ref": "node/13397732270",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7913253,
+            7913264
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13397732270/1.json",
+            "https://www.openstreetmap.org/node/9164739516",
+            "https://www.openstreetmap.org/relation/7913253",
+            "https://www.openstreetmap.org/relation/7913264"
+          ]
+        }
+      ]
+    },
+    {
       "code": "30100009002C",
       "city_code": "3010",
       "name": "南京南站",
@@ -5859,6 +7713,39 @@
             "longitude": "https://www.openstreetmap.org/node/9165103279",
             "osm_ref": "https://www.openstreetmap.org/node/9165103279"
           }
+        }
+      ]
+    },
+    {
+      "code": "3010000D00B6",
+      "city_code": "3010",
+      "name": "丁家庄",
+      "line": "7号线",
+      "osm_ref": "node/8263220926",
+      "latitude": "32.1137804",
+      "longitude": "118.8420426",
+      "evidence": [
+        {
+          "reason": "Matching Nanjing Metro Line 7 station name.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10566785128/3.json"
+          },
+          "english_label": {
+            "value": "Dingjiazhuang",
+            "osm_ref": "node/10566785128",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            15336345,
+            15336347
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10566785128/3.json",
+            "https://www.openstreetmap.org/node/8263220926",
+            "https://www.openstreetmap.org/relation/15336345",
+            "https://www.openstreetmap.org/relation/15336347"
+          ]
         }
       ]
     },
@@ -6957,6 +8844,74 @@
             "https://www.openstreetmap.org/node/9680291514",
             "https://www.openstreetmap.org/relation/19979191",
             "https://www.openstreetmap.org/relation/20629971"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010001000FE",
+      "city_code": "3010",
+      "name": "湖南路·安工大",
+      "line": "S2/宁马线",
+      "osm_ref": "node/9680291516",
+      "latitude": "31.6839129",
+      "longitude": "118.5184646",
+      "evidence": [
+        {
+          "reason": "Exact S2 station in Ma’anshan. The middle-dot glyph differs between the catalog and OSM.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9680291516",
+            "osm_version": 8
+          },
+          "english_label": {
+            "value": "Hunanlu / Angongda",
+            "osm_ref": "node/9680291516",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json",
+            "https://www.nanjing.gov.cn/hdjl/dwzsk/jtcx_76722/202606/t20260615_5859651.html"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010001000FF",
+      "city_code": "3010",
+      "name": "湖北路·二中",
+      "line": "S2/宁马线",
+      "osm_ref": "node/9680313118",
+      "latitude": "31.7019198",
+      "longitude": "118.5184226",
+      "evidence": [
+        {
+          "reason": "Exact S2 station in Ma’anshan. The middle-dot glyph differs between the catalog and OSM.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9680313118",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Hubeilu / Erzhong",
+            "osm_ref": "node/9680313118",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json",
+            "https://www.nanjing.gov.cn/hdjl/dwzsk/jtcx_76722/202606/t20260615_5859651.html"
           ]
         }
       ]
@@ -8707,6 +10662,39 @@
       ]
     },
     {
+      "code": "305000020045",
+      "city_code": "3050",
+      "name": "阳澄湖中路",
+      "line": "2号线",
+      "osm_ref": "node/7099206588",
+      "latitude": "31.3688016",
+      "longitude": "120.6227032",
+      "evidence": [
+        {
+          "reason": "Exact label in the Suzhou Metro Line 2 transfer complex.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13394829161/1.json"
+          },
+          "english_label": {
+            "value": "Yangchenghu Zhonglu",
+            "osm_ref": "node/13394829161",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            5454538,
+            8439252
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13394829161/1.json",
+            "https://www.openstreetmap.org/node/7099206588",
+            "https://www.openstreetmap.org/relation/5454538",
+            "https://www.openstreetmap.org/relation/8439252"
+          ]
+        }
+      ]
+    },
+    {
       "code": "305000050022",
       "city_code": "3050",
       "name": "花墩",
@@ -8973,6 +10961,39 @@
             "https://api.openstreetmap.org/api/0.6/node/12167319031/3.json",
             "https://www.openstreetmap.org/node/7099206589",
             "https://www.openstreetmap.org/relation/18026567"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000080030",
+      "city_code": "3050",
+      "name": "阳澄湖中路",
+      "line": "8号线",
+      "osm_ref": "node/7099206588",
+      "latitude": "31.3688016",
+      "longitude": "120.6227032",
+      "evidence": [
+        {
+          "reason": "Exact label in the Suzhou Metro Line 8 transfer complex.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12167319183/3.json"
+          },
+          "english_label": {
+            "value": "Yangchenghuzhonglu",
+            "osm_ref": "node/12167319183",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            18026575,
+            18026576
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12167319183/3.json",
+            "https://www.openstreetmap.org/node/7099206588",
+            "https://www.openstreetmap.org/relation/18026575",
+            "https://www.openstreetmap.org/relation/18026576"
           ]
         }
       ]
@@ -15439,6 +17460,39 @@
       ]
     },
     {
+      "code": "338000010019",
+      "city_code": "3380",
+      "name": "综保区",
+      "line": "",
+      "osm_ref": "node/13595801220",
+      "latitude": "29.1855277",
+      "longitude": "119.8487665",
+      "evidence": [
+        {
+          "reason": "Exact name on the Jinhua–Yiwu–Dongyang rail route.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/996326928/3.json"
+          },
+          "english_label": {
+            "value": "Comprehensive Bonded Zone",
+            "osm_ref": "way/996326928",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            13675604,
+            14489038
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/996326928/3.json",
+            "https://www.openstreetmap.org/node/13595801220",
+            "https://www.openstreetmap.org/relation/13675604",
+            "https://www.openstreetmap.org/relation/14489038"
+          ]
+        }
+      ]
+    },
+    {
       "code": "338000010038",
       "city_code": "3380",
       "name": "春晗",
@@ -15548,6 +17602,122 @@
             "https://www.openstreetmap.org/relation/11289867",
             "https://www.openstreetmap.org/relation/14489039",
             "https://www.openstreetmap.org/relation/15062140"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "345001001A",
+      "city_code": "3450",
+      "name": "恩泽医院",
+      "line": "S1号线",
+      "osm_ref": "way/1137444279",
+      "latitude": "28.5900552",
+      "longitude": "121.3327319",
+      "evidence": [
+        {
+          "reason": "The station way and S1 stop area represent the same Enze Hospital stop.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/15429112/1.json"
+          },
+          "english_label": {
+            "value": "Enze Hospital",
+            "osm_ref": "relation/15429112",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11930603,
+            11930605
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/15429112/1.json",
+            "https://www.openstreetmap.org/relation/11930603",
+            "https://www.openstreetmap.org/relation/11930605",
+            "https://www.openstreetmap.org/way/1137444279"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "34503113",
+      "city_code": "3450",
+      "name": "仙居南",
+      "line": "",
+      "osm_ref": "node/8541577162",
+      "latitude": "28.8228813",
+      "longitude": "120.7479591",
+      "evidence": [
+        {
+          "reason": "China Railway English booking station index for the same railway station (XNU).",
+          "field_sources": {
+            "name_en": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "english_label": {
+            "value": "Xianjunan",
+            "url": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "sources": [
+            "https://www.12306.cn/en/js/core/framework/station_name.js",
+            "https://www.openstreetmap.org/node/8541577162"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "34503116",
+      "city_code": "3450",
+      "name": "临海南",
+      "line": "",
+      "osm_ref": "node/8566213144",
+      "latitude": "28.8111669",
+      "longitude": "121.128814",
+      "evidence": [
+        {
+          "reason": "China Railway English booking station index for the same railway station (LHU).",
+          "field_sources": {
+            "name_en": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "english_label": {
+            "value": "Linhainan",
+            "url": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "sources": [
+            "https://www.12306.cn/en/js/core/framework/station_name.js",
+            "https://www.openstreetmap.org/node/8566213144"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "361000010111",
+      "city_code": "3610",
+      "name": "合肥南站",
+      "line": "1号线",
+      "osm_ref": "node/7197518162",
+      "latitude": "31.8002988",
+      "longitude": "117.2848751",
+      "evidence": [
+        {
+          "reason": "Hefei Metro Line 1 station designation on the platform.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8478652625/3.json"
+          },
+          "english_label": {
+            "value": "Hefeinan Railway Station",
+            "osm_ref": "node/8478652625",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            5964920,
+            7949046
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8478652625/3.json",
+            "https://www.openstreetmap.org/node/7197518162",
+            "https://www.openstreetmap.org/relation/5964920",
+            "https://www.openstreetmap.org/relation/7949046"
           ]
         }
       ]
@@ -16340,6 +18510,66 @@
       ]
     },
     {
+      "code": "421000020228",
+      "city_code": "4210",
+      "name": "南昌西站",
+      "line": "2号线",
+      "osm_ref": "node/2266601966",
+      "latitude": "28.6257294",
+      "longitude": "115.7877114",
+      "evidence": [
+        {
+          "reason": "Nanchang Metro Line 2 station designation, distinct from the mainline station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/2375668088/16.json"
+          },
+          "english_label": {
+            "value": "Nanchang West Railway Station",
+            "osm_ref": "node/2375668088",
+            "osm_version": 16,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            3067723,
+            13502831
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/2375668088/16.json",
+            "https://www.openstreetmap.org/node/2266601966",
+            "https://www.openstreetmap.org/relation/13502831",
+            "https://www.openstreetmap.org/relation/3067723"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4510020010",
+      "city_code": "4510",
+      "name": "生产路",
+      "line": "2号线",
+      "osm_ref": "node/9165274248",
+      "latitude": "36.6842323",
+      "longitude": "117.0108335",
+      "evidence": [
+        {
+          "reason": "Exact name on the Jinan Metro station structure.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/956585199/4.json"
+          },
+          "english_label": {
+            "value": "Shengchanlu",
+            "osm_ref": "way/956585199",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/956585199/4.json",
+            "https://www.openstreetmap.org/node/9165274248"
+          ]
+        }
+      ]
+    },
+    {
       "code": "4510020017",
       "city_code": "4510",
       "name": "凤凰路",
@@ -16863,6 +19093,39 @@
       ]
     },
     {
+      "code": "4520010037",
+      "city_code": "4520",
+      "name": "观象山（市立医院）",
+      "line": "1号线",
+      "osm_ref": "node/9374930815",
+      "latitude": "36.0724256",
+      "longitude": "120.3240483",
+      "evidence": [
+        {
+          "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9374930815",
+            "osm_version": 9
+          },
+          "english_label": {
+            "value": "Guanxiangshan",
+            "osm_ref": "node/9374930815",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json"
+          ]
+        }
+      ]
+    },
+    {
       "code": "4520010038",
       "city_code": "4520",
       "name": "广饶路",
@@ -16951,6 +19214,28 @@
             "https://www.openstreetmap.org/relation/13619166",
             "https://www.openstreetmap.org/relation/21324393",
             "https://www.openstreetmap.org/relation/21324394"
+          ]
+        },
+        {
+          "reason": "The published bilingual interchange designation is shared with Qingdao Metro Line 4.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10288287922/1.json"
+          },
+          "english_label": {
+            "value": "Haipo Bridge (Hiser Hospital)",
+            "osm_ref": "node/10288287922",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            15051204,
+            15051219
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10288287922/1.json",
+            "https://www.openstreetmap.org/relation/13619166",
+            "https://www.openstreetmap.org/relation/15051204",
+            "https://www.openstreetmap.org/relation/15051219"
           ]
         }
       ]
@@ -17063,6 +19348,39 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/9374938956/6.json",
             "https://www.openstreetmap.org/node/9374938956"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520010045",
+      "city_code": "4520",
+      "name": "胜利桥（纺织谷）",
+      "line": "1号线",
+      "osm_ref": "node/9374938961",
+      "latitude": "36.1480989",
+      "longitude": "120.3769598",
+      "evidence": [
+        {
+          "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9374938961",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Shengli Bridge",
+            "osm_ref": "node/9374938961",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json"
           ]
         }
       ]
@@ -17292,6 +19610,39 @@
       ]
     },
     {
+      "code": "4520010054",
+      "city_code": "4520",
+      "name": "仙家寨（汽车北站）",
+      "line": "1号线",
+      "osm_ref": "node/8989474491",
+      "latitude": "36.2396923",
+      "longitude": "120.3874963",
+      "evidence": [
+        {
+          "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8989474491",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Xianjiazhai",
+            "osm_ref": "node/8989474491",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json"
+          ]
+        }
+      ]
+    },
+    {
       "code": "4520010055",
       "city_code": "4520",
       "name": "流亭",
@@ -17483,6 +19834,39 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/8232789837/3.json",
             "https://www.openstreetmap.org/node/8232789837"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520020018",
+      "city_code": "4520",
+      "name": "四川路（轮渡）",
+      "line": "2号线",
+      "osm_ref": "node/12438001725",
+      "latitude": "36.0672689",
+      "longitude": "120.2986374",
+      "evidence": [
+        {
+          "reason": "The OSM station label uses the base name at the same Line 2 station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12438001725/6.json"
+          },
+          "english_label": {
+            "value": "Sichuan Road",
+            "osm_ref": "node/12438001725",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7839800,
+            7844334
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12438001725/6.json",
+            "https://www.openstreetmap.org/node/12438001725",
+            "https://www.openstreetmap.org/relation/7839800",
+            "https://www.openstreetmap.org/relation/7844334"
           ]
         }
       ]
@@ -18267,6 +20651,33 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/13653803220/3.json",
             "https://www.openstreetmap.org/node/13653803220"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520020047",
+      "city_code": "4520",
+      "name": "李家上流（八医东院区）",
+      "line": "2号线",
+      "osm_ref": "node/14057694813",
+      "latitude": "36.1783576",
+      "longitude": "120.4767041",
+      "evidence": [
+        {
+          "reason": "The OSM station label uses the base name at the same Line 2 station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14057694813/1.json"
+          },
+          "english_label": {
+            "value": "Lijiashangliu",
+            "osm_ref": "node/14057694813",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14057694813/1.json",
+            "https://www.openstreetmap.org/node/14057694813"
           ]
         }
       ]
@@ -20542,6 +22953,39 @@
       ]
     },
     {
+      "code": "4520080030",
+      "city_code": "4520",
+      "name": "红岛科技馆（方特）",
+      "line": "8号线",
+      "osm_ref": "node/8253269142",
+      "latitude": "36.2002769",
+      "longitude": "120.2679607",
+      "evidence": [
+        {
+          "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8253269142",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Hongdao Science and Technology Museum",
+            "osm_ref": "node/8253269142",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json"
+          ]
+        }
+      ]
+    },
+    {
       "code": "4520080031",
       "city_code": "4520",
       "name": "观涛",
@@ -22093,6 +24537,28 @@
           ],
           "sources": [
             "https://api.openstreetmap.org/api/0.6/way/203425490/15.json",
+            "https://www.openstreetmap.org/relation/5454751",
+            "https://www.openstreetmap.org/relation/9592189",
+            "https://www.openstreetmap.org/way/203425490"
+          ]
+        },
+        {
+          "reason": "Matching Wuhan Metro Line 2 stop area, with station suffix.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/7716018/8.json"
+          },
+          "english_label": {
+            "value": "Guangbutun",
+            "osm_ref": "relation/7716018",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            5454751,
+            9592189
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/7716018/8.json",
             "https://www.openstreetmap.org/relation/5454751",
             "https://www.openstreetmap.org/relation/9592189",
             "https://www.openstreetmap.org/way/203425490"
@@ -24275,6 +26741,45 @@
       ]
     },
     {
+      "code": "581000050030",
+      "city_code": "5810",
+      "name": "黄埔新港",
+      "line": "5号线",
+      "osm_ref": "node/11462695575",
+      "latitude": "23.0551078",
+      "longitude": "113.5195136",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11462695575/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11462695575/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11462695575/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11462695575/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11462695575",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Huangpu New Port",
+            "osm_ref": "node/11462695575",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7483883,
+            7483884
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11462695575/4.json",
+            "https://www.openstreetmap.org/relation/7483883",
+            "https://www.openstreetmap.org/relation/7483884"
+          ]
+        }
+      ]
+    },
+    {
       "code": "581000070010",
       "city_code": "5810",
       "name": "深井",
@@ -24310,6 +26815,82 @@
             "https://www.openstreetmap.org/node/11462702419",
             "https://www.openstreetmap.org/relation/7520751",
             "https://www.openstreetmap.org/relation/7520752"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000070011",
+      "city_code": "5810",
+      "name": "长洲",
+      "line": "7号线",
+      "osm_ref": "node/11464477038",
+      "latitude": "23.0783619",
+      "longitude": "113.4234956",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11464477038/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11464477038/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11464477038/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11464477038/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11464477038",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Changzhou",
+            "osm_ref": "node/11464477038",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7520751,
+            7520752
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11464477038/7.json",
+            "https://ghzyj.gz.gov.cn/attachment/7/7950/7950918/10613558.pdf",
+            "https://www.openstreetmap.org/relation/7520751",
+            "https://www.openstreetmap.org/relation/7520752"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000070012",
+      "city_code": "5810",
+      "name": "洪圣沙",
+      "line": "7号线",
+      "osm_ref": "way/1239319794",
+      "latitude": "23.0850721",
+      "longitude": "113.4381786",
+      "evidence": [
+        {
+          "reason": "The municipal plan identifies the Line 7 underground station on Hongshengsha island. The OSM feature is the reserved station structure.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "way/1239319794",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Hongshengsha",
+            "osm_ref": "way/1239319794",
+            "osm_version": 2,
+            "tag": "name:en",
+            "source_value": "Hongshengsha(Under Construction)",
+            "note": "Construction status is separate from the station name."
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json",
+            "https://ghzyj.gz.gov.cn/attachment/7/7950/7950918/10613558.pdf"
           ]
         }
       ]
@@ -26438,6 +29019,20 @@
             "https://zh.wikipedia.org/wiki/清城站"
           ],
           "coordinate_source": "live primary OSM station node"
+        },
+        {
+          "reason": "English designation published in the regional intercity timetable.",
+          "field_sources": {
+            "name_en": "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html"
+          },
+          "english_label": {
+            "value": "Qingcheng",
+            "url": "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html"
+          },
+          "sources": [
+            "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html",
+            "https://www.openstreetmap.org/node/9198249301"
+          ]
         }
       ]
     },
@@ -26482,6 +29077,28 @@
             "https://zh.wikipedia.org/wiki/银盏站"
           ],
           "coordinate_source": "live primary OSM station node"
+        },
+        {
+          "reason": "OSM English tag on the Guangqing Intercity stop area for the existing intercity station, distinct from the nearby maglev.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/relation/11948856/3.json"
+          },
+          "english_label": {
+            "value": "Yinzhan",
+            "osm_ref": "relation/11948856",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            7348708,
+            7348709
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/11948856/3.json",
+            "https://www.openstreetmap.org/node/9198249303",
+            "https://www.openstreetmap.org/relation/7348708",
+            "https://www.openstreetmap.org/relation/7348709"
+          ]
         }
       ]
     },
@@ -26525,6 +29142,23 @@
             "https://www.openstreetmap.org/node/9330198476",
             "https://www.openstreetmap.org/relation/7348708",
             "https://www.openstreetmap.org/relation/7348709"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000700008",
+      "city_code": "5810",
+      "name": "飞霞山",
+      "line": "广清城际",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "The Guangqing North Extension project documents Feixia Mountain as a separate reserved station from Feixia.",
+          "sources": [
+            "https://www.gdebidding.com/zbxxgg/134022.jhtml"
           ]
         }
       ]
@@ -26772,6 +29406,31 @@
       ]
     },
     {
+      "code": "581000710003",
+      "city_code": "5810",
+      "name": "白云机场北",
+      "line": "广州东环城际",
+      "osm_ref": "node/9198249305",
+      "latitude": "23.3975564",
+      "longitude": "113.300523",
+      "evidence": [
+        {
+          "reason": "English designation published in the regional intercity timetable.",
+          "field_sources": {
+            "name_en": "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html"
+          },
+          "english_label": {
+            "value": "Baiyun Airport North",
+            "url": "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html"
+          },
+          "sources": [
+            "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html",
+            "https://www.openstreetmap.org/node/9198249305"
+          ]
+        }
+      ]
+    },
+    {
       "code": "581000720001",
       "city_code": "5810",
       "name": "肇庆",
@@ -26809,6 +29468,80 @@
             "https://www.dg.gov.cn/jjdz/dzyw/content/post_4208080.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
             "https://www.openstreetmap.org/node/7453106321"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000720002",
+      "city_code": "5810",
+      "name": "端州",
+      "line": "广肇城际",
+      "osm_ref": "node/5652369240",
+      "latitude": "23.1133832",
+      "longitude": "112.5083491",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/5652369240/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/5652369240/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/5652369240/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/5652369240/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/5652369240",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Duanzhou",
+            "osm_ref": "node/5652369240",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            20107347,
+            20107348
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/5652369240/5.json",
+            "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html",
+            "https://www.openstreetmap.org/relation/20107347",
+            "https://www.openstreetmap.org/relation/20107348"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000720003",
+      "city_code": "5810",
+      "name": "鼎湖山",
+      "line": "广肇城际",
+      "osm_ref": "node/6961702890",
+      "latitude": "23.1766514",
+      "longitude": "112.5819817",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/6961702890/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/6961702890/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/6961702890/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6961702890/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/6961702890",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Dinghushan",
+            "osm_ref": "node/6961702890",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6961702890/5.json",
+            "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html"
           ]
         }
       ]
@@ -26940,6 +29673,40 @@
       ]
     },
     {
+      "code": "581000720007",
+      "city_code": "5810",
+      "name": "云东海",
+      "line": "广肇城际",
+      "osm_ref": "node/5652318543",
+      "latitude": "23.2205097",
+      "longitude": "112.8405188",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/5652318543/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/5652318543/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/5652318543/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/5652318543/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/5652318543",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Yundonghai",
+            "osm_ref": "node/5652318543",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/5652318543/4.json",
+            "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html"
+          ]
+        }
+      ]
+    },
+    {
       "code": "581000720008",
       "city_code": "5810",
       "name": "三水北",
@@ -26977,6 +29744,74 @@
             "https://www.dg.gov.cn/jjdz/dzyw/content/post_4208080.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
             "https://www.openstreetmap.org/node/9195330012"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000720009",
+      "city_code": "5810",
+      "name": "狮山北",
+      "line": "广肇城际",
+      "osm_ref": "node/6169134981",
+      "latitude": "23.1563568",
+      "longitude": "112.9660265",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/6169134981/6.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/6169134981/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/6169134981/6.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6169134981/6.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/6169134981",
+            "osm_version": 6
+          },
+          "english_label": {
+            "value": "Shishanbei",
+            "osm_ref": "node/6169134981",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6169134981/6.json",
+            "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000720010",
+      "city_code": "5810",
+      "name": "狮山",
+      "line": "广肇城际",
+      "osm_ref": "node/9195330013",
+      "latitude": "23.1252848",
+      "longitude": "112.9787683",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9195330013/3.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9195330013/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9195330013/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9195330013/3.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9195330013",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Shishan",
+            "osm_ref": "node/9195330013",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9195330013/3.json",
+            "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html"
           ]
         }
       ]
@@ -27055,6 +29890,20 @@
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
             "https://www.openstreetmap.org/node/11932116427"
           ]
+        },
+        {
+          "reason": "English designation published in the regional intercity timetable.",
+          "field_sources": {
+            "name_en": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "english_label": {
+            "value": "Zhangcha",
+            "url": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "sources": [
+            "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html",
+            "https://www.openstreetmap.org/node/11932116427"
+          ]
         }
       ]
     },
@@ -27088,6 +29937,20 @@
             "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html",
             "https://www.dg.gov.cn/jjdz/dzyw/content/post_4208080.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
+            "https://www.openstreetmap.org/node/11932116428"
+          ]
+        },
+        {
+          "reason": "English designation published in the regional intercity timetable.",
+          "field_sources": {
+            "name_en": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "english_label": {
+            "value": "Shunde North",
+            "url": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "sources": [
+            "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html",
             "https://www.openstreetmap.org/node/11932116428"
           ]
         }
@@ -27165,6 +30028,20 @@
             "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html",
             "https://www.dg.gov.cn/jjdz/dzyw/content/post_4208080.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
+            "https://www.openstreetmap.org/node/11932116431"
+          ]
+        },
+        {
+          "reason": "English designation published in the regional intercity timetable.",
+          "field_sources": {
+            "name_en": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "english_label": {
+            "value": "Chencun",
+            "url": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html"
+          },
+          "sources": [
+            "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html",
             "https://www.openstreetmap.org/node/11932116431"
           ]
         }
@@ -27389,6 +30266,47 @@
       ]
     },
     {
+      "code": "581000730006",
+      "city_code": "5810",
+      "name": "东莞西",
+      "line": "广惠城际",
+      "osm_ref": "node/7056577695",
+      "latitude": "23.0115755",
+      "longitude": "113.6207538",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7056577695/10.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7056577695/10.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7056577695/10.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7056577695/10.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7056577695",
+            "osm_version": 10
+          },
+          "english_label": {
+            "value": "Dongguanxi",
+            "osm_ref": "node/7056577695",
+            "osm_version": 10,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            17638483,
+            17638484
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7056577695/10.json",
+            "https://www.dg.gov.cn/zmt/ywdt/zcxw/content/post_4210259.html",
+            "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html",
+            "https://www.openstreetmap.org/relation/17638483",
+            "https://www.openstreetmap.org/relation/17638484"
+          ]
+        }
+      ]
+    },
+    {
       "code": "581000730007",
       "city_code": "5810",
       "name": "道滘",
@@ -27418,6 +30336,20 @@
             "https://hmo.sz.gov.cn/zx/gqdt/content/post_1149258.html",
             "https://www.dg.gov.cn/zmt/ywdt/zcxw/content/post_4210259.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
+            "https://www.openstreetmap.org/node/9196767922"
+          ]
+        },
+        {
+          "reason": "China Railway English booking station index for the same railway station (RRQ).",
+          "field_sources": {
+            "name_en": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "english_label": {
+            "value": "Daojiao",
+            "url": "https://www.12306.cn/en/js/core/framework/station_name.js"
+          },
+          "sources": [
+            "https://www.12306.cn/en/js/core/framework/station_name.js",
             "https://www.openstreetmap.org/node/9196767922"
           ]
         }
@@ -27821,6 +30753,46 @@
             "https://www.dg.gov.cn/zmt/ywdt/zcxw/content/post_4210259.html",
             "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf",
             "https://www.openstreetmap.org/node/6164592089"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000730017",
+      "city_code": "5810",
+      "name": "沥林北",
+      "line": "广惠城际",
+      "osm_ref": "node/6164244049",
+      "latitude": "22.9817700",
+      "longitude": "114.2248548",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/6164244049/9.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/6164244049/9.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/6164244049/9.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6164244049/9.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/6164244049",
+            "osm_version": 9
+          },
+          "english_label": {
+            "value": "Lilinbei",
+            "osm_ref": "node/6164244049",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            17638483,
+            17638484
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6164244049/9.json",
+            "https://www.dg.gov.cn/zmt/ywdt/zcxw/content/post_4210259.html",
+            "https://www.openstreetmap.org/relation/17638483",
+            "https://www.openstreetmap.org/relation/17638484"
           ]
         }
       ]
@@ -28938,6 +31910,108 @@
       ]
     },
     {
+      "code": "581000780004",
+      "city_code": "5810",
+      "name": "洪梅",
+      "line": "穗深城际",
+      "osm_ref": "node/7063140880",
+      "latitude": "22.9831774",
+      "longitude": "113.6126862",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063140880/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063140880/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063140880/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063140880/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063140880",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Hongmei",
+            "osm_ref": "node/7063140880",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063140880/7.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780005",
+      "city_code": "5810",
+      "name": "东莞港",
+      "line": "穗深城际",
+      "osm_ref": "node/9195330004",
+      "latitude": "22.9105960",
+      "longitude": "113.6061830",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9195330004/9.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9195330004/9.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9195330004/9.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9195330004/9.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9195330004",
+            "osm_version": 9
+          },
+          "english_label": {
+            "value": "Dongguan Port",
+            "osm_ref": "node/9195330004",
+            "osm_version": 9,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9195330004/9.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780006",
+      "city_code": "5810",
+      "name": "厚街",
+      "line": "穗深城际",
+      "osm_ref": "node/7063140902",
+      "latitude": "22.9002372",
+      "longitude": "113.6466044",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063140902/6.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063140902/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063140902/6.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063140902/6.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063140902",
+            "osm_version": 6
+          },
+          "english_label": {
+            "value": "Houjie",
+            "osm_ref": "node/7063140902",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063140902/6.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
+          ]
+        }
+      ]
+    },
+    {
       "code": "581000780007",
       "city_code": "5810",
       "name": "虎门北",
@@ -28979,6 +32053,108 @@
             "https://www.openstreetmap.org/node/7063140905",
             "https://www.openstreetmap.org/relation/21171640",
             "https://www.openstreetmap.org/relation/21171641"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780008",
+      "city_code": "5810",
+      "name": "虎门东",
+      "line": "穗深城际",
+      "osm_ref": "node/7063140906",
+      "latitude": "22.8313929",
+      "longitude": "113.6883564",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063140906/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063140906/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063140906/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063140906/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063140906",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Humendong",
+            "osm_ref": "node/7063140906",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063140906/4.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780009",
+      "city_code": "5810",
+      "name": "长安西",
+      "line": "穗深城际",
+      "osm_ref": "node/7063140911",
+      "latitude": "22.7882437",
+      "longitude": "113.7240765",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063140911/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063140911/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063140911/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063140911/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063140911",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Chang'anxi",
+            "osm_ref": "node/7063140911",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063140911/5.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780010",
+      "city_code": "5810",
+      "name": "长安",
+      "line": "穗深城际",
+      "osm_ref": "node/7063140961",
+      "latitude": "22.7817966",
+      "longitude": "113.7588925",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063140961/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063140961/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063140961/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063140961/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063140961",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Chang'an",
+            "osm_ref": "node/7063140961",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063140961/5.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml"
           ]
         }
       ]
@@ -29069,6 +32245,46 @@
             "https://jtys.sz.gov.cn/jtzx/wycx/hccx/hczfb/content/post_9979879.html",
             "https://ka.sz.gov.cn/ztzl/kntgcx/tszs/content/post_6757275.html",
             "https://www.openstreetmap.org/node/7063140991",
+            "https://www.openstreetmap.org/relation/21171640",
+            "https://www.openstreetmap.org/relation/21171641"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "581000780013",
+      "city_code": "5810",
+      "name": "深圳机场北",
+      "line": "穗深城际",
+      "osm_ref": "node/7063253906",
+      "latitude": "22.6538130",
+      "longitude": "113.7926164",
+      "evidence": [
+        {
+          "reason": "Exact station node for the documented metro or intercity route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7063253906/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7063253906/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7063253906/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7063253906/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/7063253906",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Shenzhen Airport North",
+            "osm_ref": "node/7063253906",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            21171640,
+            21171641
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7063253906/7.json",
+            "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml",
             "https://www.openstreetmap.org/relation/21171640",
             "https://www.openstreetmap.org/relation/21171641"
           ]
@@ -30536,6 +33752,49 @@
       ]
     },
     {
+      "code": "5880430029",
+      "city_code": "5880",
+      "name": "佛山",
+      "line": "3号线",
+      "osm_ref": "node/12860999882",
+      "latitude": "23.0521333",
+      "longitude": "113.0921348",
+      "evidence": [
+        {
+          "reason": "The station node is on Foshan Metro Line 3. The separate mainline railway station is excluded.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/12860999882",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Foshan Railway Station",
+            "osm_ref": "node/12860999882",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            15054264,
+            15054271,
+            20996095,
+            20996096
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json",
+            "https://www.openstreetmap.org/relation/15054264",
+            "https://www.openstreetmap.org/relation/15054271",
+            "https://www.openstreetmap.org/relation/20996095",
+            "https://www.openstreetmap.org/relation/20996096"
+          ]
+        }
+      ]
+    },
+    {
       "code": "5880430030",
       "city_code": "5880",
       "name": "联和",
@@ -31192,6 +34451,162 @@
       ]
     },
     {
+      "code": "5880610012",
+      "city_code": "5880",
+      "name": "三山新城南",
+      "line": "南海有轨电车1号线",
+      "osm_ref": "node/9032316970",
+      "latitude": "23.0108188",
+      "longitude": "113.2289499",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9032316970/8.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9032316970/8.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9032316970/8.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9032316970/8.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9032316970",
+            "osm_version": 8
+          },
+          "english_label": {
+            "value": "Sanshanxinchengnan",
+            "osm_ref": "node/9032316970",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            13103097,
+            13103098
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9032316970/8.json",
+            "https://www.openstreetmap.org/relation/13103097",
+            "https://www.openstreetmap.org/relation/13103098"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5880610013",
+      "city_code": "5880",
+      "name": "林岳北",
+      "line": "南海有轨电车1号线",
+      "osm_ref": "node/9032316978",
+      "latitude": "23.0063072",
+      "longitude": "113.2283366",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9032316978/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9032316978/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9032316978/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9032316978/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9032316978",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Linyuebei",
+            "osm_ref": "node/9032316978",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            13103097,
+            13103098
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9032316978/7.json",
+            "https://www.openstreetmap.org/relation/13103097",
+            "https://www.openstreetmap.org/relation/13103098"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5880610014",
+      "city_code": "5880",
+      "name": "林岳西",
+      "line": "南海有轨电车1号线",
+      "osm_ref": "node/9372157612",
+      "latitude": "22.9964566",
+      "longitude": "113.2317730",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9372157612/5.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9372157612/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9372157612/5.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9372157612/5.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9372157612",
+            "osm_version": 5
+          },
+          "english_label": {
+            "value": "Linyue Xi",
+            "osm_ref": "node/9372157612",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            13103097,
+            13103098
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9372157612/5.json",
+            "https://www.openstreetmap.org/relation/13103097",
+            "https://www.openstreetmap.org/relation/13103098"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5880610015",
+      "city_code": "5880",
+      "name": "林岳东",
+      "line": "南海有轨电车1号线",
+      "osm_ref": "node/9032316983",
+      "latitude": "22.9968992",
+      "longitude": "113.2420806",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9032316983/6.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9032316983/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9032316983/6.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9032316983/6.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/9032316983",
+            "osm_version": 6
+          },
+          "english_label": {
+            "value": "Linyuedong",
+            "osm_ref": "node/9032316983",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            13103097,
+            13103098
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9032316983/6.json",
+            "https://www.openstreetmap.org/relation/13103097",
+            "https://www.openstreetmap.org/relation/13103098"
+          ]
+        }
+      ]
+    },
+    {
       "code": "602000020208",
       "city_code": "6020",
       "name": "市民中心",
@@ -31210,6 +34625,46 @@
             "https://zh.wikipedia.org/wiki/市民中心站_(东莞市)"
           ],
           "coordinate_source": "live primary OSM station node"
+        }
+      ]
+    },
+    {
+      "code": "6020010015",
+      "city_code": "6020",
+      "name": "东莞西",
+      "line": "1号线",
+      "osm_ref": "node/12290352338",
+      "latitude": "23.0124566",
+      "longitude": "113.6225022",
+      "evidence": [
+        {
+          "reason": "Dongguan Line 1 metro station, distinct from the intercity station at the transfer hub.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/12290352338",
+            "osm_version": 8
+          },
+          "english_label": {
+            "value": "Dongguanxi Railway Station",
+            "osm_ref": "node/12290352338",
+            "osm_version": 8,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            19902978,
+            19902979
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json",
+            "https://gdjt.dg.gov.cn/xwzx/tpxw/content/mpost_4472271.html",
+            "https://www.openstreetmap.org/relation/19902978",
+            "https://www.openstreetmap.org/relation/19902979"
+          ]
         }
       ]
     },
@@ -31568,6 +35023,46 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/12290352376/6.json",
             "https://www.openstreetmap.org/node/12290352376",
+            "https://www.openstreetmap.org/relation/19902978",
+            "https://www.openstreetmap.org/relation/19902979"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "602001001F",
+      "city_code": "6020",
+      "name": "东城南",
+      "line": "1号线",
+      "osm_ref": "node/12290352422",
+      "latitude": "22.9893128",
+      "longitude": "113.7702028",
+      "evidence": [
+        {
+          "reason": "Dongguan Line 1 metro station, distinct from the intercity station at the transfer hub.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/12290352422",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Dongchengnan Railway Station",
+            "osm_ref": "node/12290352422",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            19902978,
+            19902979
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json",
+            "https://gdjt.dg.gov.cn/xwzx/tpxw/content/mpost_4472271.html",
             "https://www.openstreetmap.org/relation/19902978",
             "https://www.openstreetmap.org/relation/19902979"
           ]
@@ -41631,6 +45126,45 @@
       ]
     },
     {
+      "code": "6510131329",
+      "city_code": "6510",
+      "name": "九眼桥",
+      "line": "13号线",
+      "osm_ref": "node/13386314407",
+      "latitude": "30.6419202",
+      "longitude": "104.0856619",
+      "evidence": [
+        {
+          "reason": "The corresponding station with the station suffix is explicitly on Chengdu Metro Line 13.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/13386314407",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Jiuyan Bridge",
+            "osm_ref": "node/13386314407",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11528274,
+            19975015
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json",
+            "https://www.openstreetmap.org/relation/11528274",
+            "https://www.openstreetmap.org/relation/19975015"
+          ]
+        }
+      ]
+    },
+    {
       "code": "6510131330",
       "city_code": "6510",
       "name": "新南门",
@@ -42123,6 +45657,270 @@
       ]
     },
     {
+      "code": "6510171721",
+      "city_code": "6510",
+      "name": "金星",
+      "line": "17号线",
+      "osm_ref": "way/966514099",
+      "latitude": "30.7586777",
+      "longitude": "103.7918476",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/way/966514099/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/way/966514099/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/way/966514099/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/966514099/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "way/966514099",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Jinxing",
+            "osm_ref": "way/966514099",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/966514099/2.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171722",
+      "city_code": "6510",
+      "name": "黄石",
+      "line": "17号线",
+      "osm_ref": "way/966515816",
+      "latitude": "30.7242548",
+      "longitude": "103.8117950",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/way/966515816/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/way/966515816/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/way/966515816/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/966515816/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "way/966515816",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Huangshi",
+            "osm_ref": "way/966515816",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/966515816/2.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171723",
+      "city_code": "6510",
+      "name": "市五医院",
+      "line": "17号线",
+      "osm_ref": "node/8261614646",
+      "latitude": "30.7019529",
+      "longitude": "103.8269906",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8261614646/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8261614646/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8261614646/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8261614646/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8261614646",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Chengdu Fifth People's Hospital",
+            "osm_ref": "node/8261614646",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8261614646/4.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171724",
+      "city_code": "6510",
+      "name": "凤溪河",
+      "line": "17号线",
+      "osm_ref": "node/8261614647",
+      "latitude": "30.6893466",
+      "longitude": "103.8419054",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8261614647/3.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8261614647/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8261614647/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8261614647/3.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8261614647",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Fengxihe",
+            "osm_ref": "node/8261614647",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8261614647/3.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171725",
+      "city_code": "6510",
+      "name": "温泉大道",
+      "line": "17号线",
+      "osm_ref": "node/8261614649",
+      "latitude": "30.6751951",
+      "longitude": "103.8534168",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8261614649/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8261614649/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8261614649/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8261614649/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8261614649",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Wenquan Avenue",
+            "osm_ref": "node/8261614649",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8261614649/4.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171726",
+      "city_code": "6510",
+      "name": "明光",
+      "line": "17号线",
+      "osm_ref": "node/8261614650",
+      "latitude": "30.6612522",
+      "longitude": "103.8662776",
+      "evidence": [
+        {
+          "reason": "The six stations were transferred from Line 17 to Line 19 in September 2023. The historical card key still identifies the same station.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8261614650/3.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8261614650/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8261614650/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8261614650/3.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/8261614650",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Mingguang",
+            "osm_ref": "node/8261614650",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            16494768,
+            16494854,
+            16764492,
+            16764493
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8261614650/3.json",
+            "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+            "https://www.openstreetmap.org/relation/16494768",
+            "https://www.openstreetmap.org/relation/16494854",
+            "https://www.openstreetmap.org/relation/16764492",
+            "https://www.openstreetmap.org/relation/16764493"
+          ]
+        }
+      ]
+    },
+    {
       "code": "6510171727",
       "city_code": "6510",
       "name": "九江北",
@@ -42530,6 +46328,32 @@
       ]
     },
     {
+      "code": "6510181831",
+      "city_code": "6510",
+      "name": "天府机场3号4号航站楼",
+      "line": "18号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Exact OSM bilingual label on the track stop for the reserved airport station. A track stop supplies only the label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          },
+          "english_label": {
+            "value": "Terminal 3 & 4 of Tianfu International Airport",
+            "osm_ref": "node/6669929054",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          ]
+        }
+      ]
+    },
+    {
       "code": "6510181832",
       "city_code": "6510",
       "name": "天府机场1号2号航站楼",
@@ -42581,6 +46405,32 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/8547899003/6.json",
             "https://www.openstreetmap.org/node/8547899003"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "65101831",
+      "city_code": "6510",
+      "name": "天府机场3号4号航站楼",
+      "line": "18号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Exact OSM bilingual label on the track stop for the reserved airport station. A track stop supplies only the label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          },
+          "english_label": {
+            "value": "Terminal 3 & 4 of Tianfu International Airport",
+            "osm_ref": "node/6669929054",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
           ]
         }
       ]
@@ -43146,6 +46996,32 @@
       ]
     },
     {
+      "code": "6510191941",
+      "city_code": "6510",
+      "name": "天府机场3号4号航站楼",
+      "line": "19号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Exact OSM bilingual label on the track stop for the reserved airport station. A track stop supplies only the label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          },
+          "english_label": {
+            "value": "Terminal 3 & 4 of Tianfu International Airport",
+            "osm_ref": "node/6669929054",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          ]
+        }
+      ]
+    },
+    {
       "code": "6510191942",
       "city_code": "6510",
       "name": "天府机场1号2号航站楼",
@@ -43197,6 +47073,32 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/8547899003/6.json",
             "https://www.openstreetmap.org/node/8547899003"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "65101941",
+      "city_code": "6510",
+      "name": "天府机场3号4号航站楼",
+      "line": "19号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Exact OSM bilingual label on the track stop for the reserved airport station. A track stop supplies only the label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
+          },
+          "english_label": {
+            "value": "Terminal 3 & 4 of Tianfu International Airport",
+            "osm_ref": "node/6669929054",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6669929054/7.json"
           ]
         }
       ]
@@ -44878,6 +48780,201 @@
       ]
     },
     {
+      "code": "6510737323",
+      "city_code": "6510",
+      "name": "资阳临空",
+      "line": "S3线",
+      "osm_ref": "node/12222515232",
+      "latitude": "30.1757272",
+      "longitude": "104.5825576",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12222515232/4.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12222515232/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12222515232/4.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12222515232/4.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/12222515232",
+            "osm_version": 4
+          },
+          "english_label": {
+            "value": "Ziyang Airport Economic Zone",
+            "osm_ref": "node/12222515232",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11516374,
+            18168582
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12222515232/4.json",
+            "https://www.openstreetmap.org/relation/11516374",
+            "https://www.openstreetmap.org/relation/18168582"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510737324",
+      "city_code": "6510",
+      "name": "幸福大道",
+      "line": "S3线",
+      "osm_ref": "node/11942182952",
+      "latitude": "30.1300104",
+      "longitude": "104.6191823",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11942182952/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11942182952/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11942182952/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11942182952/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11942182952",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Xingfu Avenue",
+            "osm_ref": "node/11942182952",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11516374,
+            18168582
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11942182952/2.json",
+            "https://www.openstreetmap.org/relation/11516374",
+            "https://www.openstreetmap.org/relation/18168582"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510737325",
+      "city_code": "6510",
+      "name": "苌弘广场",
+      "line": "S3线",
+      "osm_ref": "node/11942182954",
+      "latitude": "30.1118866",
+      "longitude": "104.6482352",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11942182954/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11942182954/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11942182954/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11942182954/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11942182954",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Changhong Square",
+            "osm_ref": "node/11942182954",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11516374,
+            18168582
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11942182954/2.json",
+            "https://www.openstreetmap.org/relation/11516374",
+            "https://www.openstreetmap.org/relation/18168582"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510737326",
+      "city_code": "6510",
+      "name": "宝台",
+      "line": "S3线",
+      "osm_ref": "node/11942182955",
+      "latitude": "30.1167403",
+      "longitude": "104.6713209",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11942182955/3.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11942182955/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11942182955/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11942182955/3.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11942182955",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Baotai",
+            "osm_ref": "node/11942182955",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11516374,
+            18168582
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11942182955/3.json",
+            "https://www.openstreetmap.org/relation/11516374",
+            "https://www.openstreetmap.org/relation/18168582"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510737327",
+      "city_code": "6510",
+      "name": "资阳北站",
+      "line": "S3线",
+      "osm_ref": "node/11942182956",
+      "latitude": "30.1294726",
+      "longitude": "104.6785718",
+      "evidence": [
+        {
+          "reason": "Exact station on the catalogued light rail or cross-boundary metro route.",
+          "field_sources": {
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11942182956/2.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11942182956/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11942182956/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11942182956/2.json"
+          },
+          "station_identity": {
+            "osm_ref": "node/11942182956",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Ziyang North Railway Station",
+            "osm_ref": "node/11942182956",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            11516374,
+            18168582
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11942182956/2.json",
+            "https://www.openstreetmap.org/relation/11516374",
+            "https://www.openstreetmap.org/relation/18168582"
+          ]
+        }
+      ]
+    },
+    {
       "code": "69000901",
       "city_code": "6900",
       "name": "新桥",
@@ -44923,6 +49020,39 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/7165568413/18.json",
             "https://www.openstreetmap.org/node/7165568413"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "69001806",
+      "city_code": "6900",
+      "name": "茄子溪",
+      "line": "18号线",
+      "osm_ref": "node/8162951989",
+      "latitude": "29.4285245",
+      "longitude": "106.5002046",
+      "evidence": [
+        {
+          "reason": "Matching Chongqing Rail Transit Line 18 station and label.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10828329819/7.json"
+          },
+          "english_label": {
+            "value": "Qiezixi",
+            "osm_ref": "node/10828329819",
+            "osm_version": 7,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            15749312,
+            15749313
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10828329819/7.json",
+            "https://www.openstreetmap.org/node/8162951989",
+            "https://www.openstreetmap.org/relation/15749312",
+            "https://www.openstreetmap.org/relation/15749313"
           ]
         }
       ]
@@ -45555,6 +49685,28 @@
           ],
           "coordinate_source": "live primary OSM station node",
           "translation_note": "Defective, stale, or malformed source English label omitted."
+        },
+        {
+          "reason": "The documented Line 9 station has the full campus-qualified form in OSM.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9556103756/5.json"
+          },
+          "english_label": {
+            "value": "XPU·XUST Lingtong Campus",
+            "osm_ref": "node/9556103756",
+            "osm_version": 5,
+            "tag": "name:en"
+          },
+          "route_relations": [
+            10608559,
+            13042239
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9556103756/5.json",
+            "https://www.openstreetmap.org/node/9556103756",
+            "https://www.openstreetmap.org/relation/10608559",
+            "https://www.openstreetmap.org/relation/13042239"
+          ]
         }
       ]
     },

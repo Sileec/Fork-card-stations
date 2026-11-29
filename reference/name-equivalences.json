@@ -158,6 +158,200 @@
       "reason": "The full-name station article and line-history article corroborate the short label 兰州城市学院 for the same Line 1 station. This is a short/full-name equivalence, not a claim that the shorter label was an official former name. Preserve the existing native lookup label.",
       "preserve_name": true,
       "preserve_code": true
+    },
+    {
+      "city_code": "3010",
+      "code": "3010001000FE",
+      "native_name": "湖南路·安工大",
+      "osm_ref": "node/9680291516",
+      "current_osm_name": "湖南路・安工大",
+      "line": "S2/宁马线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/9680291516/8.json",
+        "https://www.nanjing.gov.cn/hdjl/dwzsk/jtcx_76722/202606/t20260615_5859651.html"
+      ],
+      "reason": "Exact S2 station in Ma’anshan. The middle-dot glyph differs between the catalog and OSM.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "3010",
+      "code": "3010001000FF",
+      "native_name": "湖北路·二中",
+      "osm_ref": "node/9680313118",
+      "current_osm_name": "湖北路・二中",
+      "line": "S2/宁马线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/9680313118/7.json",
+        "https://www.nanjing.gov.cn/hdjl/dwzsk/jtcx_76722/202606/t20260615_5859651.html"
+      ],
+      "reason": "Exact S2 station in Ma’anshan. The middle-dot glyph differs between the catalog and OSM.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "4520",
+      "code": "4520010037",
+      "native_name": "观象山（市立医院）",
+      "osm_ref": "node/9374930815",
+      "current_osm_name": "观象山",
+      "line": "1号线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/9374930815/9.json"
+      ],
+      "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "4520",
+      "code": "4520010045",
+      "native_name": "胜利桥（纺织谷）",
+      "osm_ref": "node/9374938961",
+      "current_osm_name": "胜利桥",
+      "line": "1号线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/9374938961/5.json"
+      ],
+      "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "4520",
+      "code": "4520010054",
+      "native_name": "仙家寨（汽车北站）",
+      "osm_ref": "node/8989474491",
+      "current_osm_name": "仙家寨",
+      "line": "1号线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/8989474491/4.json"
+      ],
+      "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "4520",
+      "code": "4520080030",
+      "native_name": "红岛科技馆（方特）",
+      "osm_ref": "node/8253269142",
+      "current_osm_name": "红岛科技馆",
+      "line": "8号线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/8253269142/7.json"
+      ],
+      "reason": "The Qingdao Metro station object records the base name and the exact parenthetical qualifier as a name tag.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "5810",
+      "code": "581000070012",
+      "native_name": "洪圣沙",
+      "osm_ref": "way/1239319794",
+      "current_osm_name": "洪圣沙(未开通)",
+      "line": "7号线",
+      "route_ids": [],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/way/1239319794/2.json",
+        "https://ghzyj.gz.gov.cn/attachment/7/7950/7950918/10613558.pdf"
+      ],
+      "reason": "The municipal plan identifies the Line 7 underground station on Hongshengsha island. The OSM feature is the reserved station structure.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "5880",
+      "code": "5880430029",
+      "native_name": "佛山",
+      "osm_ref": "node/12860999882",
+      "current_osm_name": "佛山站",
+      "line": "3号线",
+      "route_ids": [
+        15054264,
+        15054271,
+        20996095,
+        20996096
+      ],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/12860999882/7.json",
+        "https://www.openstreetmap.org/relation/15054264",
+        "https://www.openstreetmap.org/relation/15054271",
+        "https://www.openstreetmap.org/relation/20996095",
+        "https://www.openstreetmap.org/relation/20996096"
+      ],
+      "reason": "The station node is on Foshan Metro Line 3. The separate mainline railway station is excluded.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "6020",
+      "code": "6020010015",
+      "native_name": "东莞西",
+      "osm_ref": "node/12290352338",
+      "current_osm_name": "东莞西站",
+      "line": "1号线",
+      "route_ids": [
+        19902978,
+        19902979
+      ],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/12290352338/8.json",
+        "https://gdjt.dg.gov.cn/xwzx/tpxw/content/mpost_4472271.html",
+        "https://www.openstreetmap.org/relation/19902978",
+        "https://www.openstreetmap.org/relation/19902979"
+      ],
+      "reason": "Dongguan Line 1 metro station, distinct from the intercity station at the transfer hub.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "6020",
+      "code": "602001001F",
+      "native_name": "东城南",
+      "osm_ref": "node/12290352422",
+      "current_osm_name": "东城南站",
+      "line": "1号线",
+      "route_ids": [
+        19902978,
+        19902979
+      ],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/12290352422/7.json",
+        "https://gdjt.dg.gov.cn/xwzx/tpxw/content/mpost_4472271.html",
+        "https://www.openstreetmap.org/relation/19902978",
+        "https://www.openstreetmap.org/relation/19902979"
+      ],
+      "reason": "Dongguan Line 1 metro station, distinct from the intercity station at the transfer hub.",
+      "preserve_name": true,
+      "preserve_code": true
+    },
+    {
+      "city_code": "6510",
+      "code": "6510131329",
+      "native_name": "九眼桥",
+      "osm_ref": "node/13386314407",
+      "current_osm_name": "九眼桥站",
+      "line": "13号线",
+      "route_ids": [
+        11528274,
+        19975015
+      ],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/13386314407/3.json",
+        "https://www.openstreetmap.org/relation/11528274",
+        "https://www.openstreetmap.org/relation/19975015"
+      ],
+      "reason": "The corresponding station with the station suffix is explicitly on Chengdu Metro Line 13.",
+      "preserve_name": true,
+      "preserve_code": true
     }
   ]
 }

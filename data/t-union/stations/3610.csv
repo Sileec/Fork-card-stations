@@ -9,7 +9,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 361000010108,秋浦河路,Qiupuhelu,,36100001,1号线,31.8253703,117.2966346,node/2987302599,tripreader-public
 361000010109,葛大店,Gedadian,,36100001,1号线,31.816469,117.2980393,node/2987302597,tripreader-public
 361000010110,望湖城,Wanghucheng,,36100001,1号线,31.8075499,117.2868337,node/2987302590,tripreader-public
-361000010111,合肥南站,,,36100001,1号线,31.8002988,117.2848751,node/7197518162,tripreader-public
+361000010111,合肥南站,Hefeinan Railway Station,,36100001,1号线,31.8002988,117.2848751,node/7197518162,tripreader-public
 361000010112,南站南广场,Hefei South Station South Square,,36100001,1号线,31.7945458,117.2859514,node/2987302583,tripreader-public
 361000010113,骆岗,Luogang,,36100001,1号线,31.7850886,117.2860048,node/2987302581,tripreader-public
 361000010114,高王,Gaowang,,36100001,1号线,31.7749324,117.2858507,node/2987302580,tripreader-public

@@ -15,15 +15,15 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520010034,西镇,Xizhen,,,,452001,1号线,36.0610599,120.3015643,node/9374930812,tripreader-fork
 4520010035,青岛站,Qingdao Railway Station,,,,452001,1号线,36.0637059,120.3093945,node/5303810113,tripreader-fork
 4520010036,中山路,Zhongshan Road,,,,452001,1号线,36.0720179,120.3164438,node/9374930814,tripreader-fork
-4520010037,观象山（市立医院）,,,,,452001,1号线,,,,tripreader-fork
+4520010037,观象山（市立医院）,Guanxiangshan,,,,452001,1号线,36.0724256,120.3240483,node/9374930815,tripreader-fork
 4520010038,广饶路,Guangrao Road,,,,452001,1号线,36.0751473,120.3369532,node/9374930816,tripreader-fork
 4520010039,台东,Taidong,,,,452001,1号线,36.0819939,120.3490219,node/7060206636,tripreader-fork
-4520010040,海泊桥（海慈医疗）,,,,,452001,1号线,36.0941691,120.3561547,relation/13619166,tripreader-fork
+4520010040,海泊桥（海慈医疗）,Haipo Bridge (Hiser Hospital),,,,452001,1号线,36.0941691,120.3561547,relation/13619166,tripreader-fork
 4520010041,小村庄,Xiaocunzhuang,,,,452001,1号线,36.1052785,120.3558971,node/9374938955,tripreader-fork
 4520010042,北岭,Beiling,,,,452001,1号线,36.1161657,120.3563318,node/9374938959,tripreader-fork
 4520010043,水清沟,Shuiqinggou,,,,452001,1号线,36.1276323,120.3655596,node/9374938957,tripreader-fork
 4520010044,中心医院,Qingdao Central Hospital,,,,452001,1号线,36.1411502,120.3704865,node/9374938956,tripreader-fork
-4520010045,胜利桥（纺织谷）,,,,,452001,1号线,,,,tripreader-fork
+4520010045,胜利桥（纺织谷）,Shengli Bridge,,,,452001,1号线,36.1480989,120.3769598,node/9374938961,tripreader-fork
 4520010046,安顺路,Anshun Road,,,,452001,1号线,36.1589078,120.3709262,node/9374938958,tripreader-fork
 4520010047,青岛北站,Qingdao North Railway Station,,,,452001,1号线,36.1694796,120.3719797,node/5303810100,tripreader-fork
 4520010048,沧安路,Cang'an Road,,,,452001,1号线,36.1797324,120.3767481,node/8220998454,tripreader-fork
@@ -32,7 +32,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520010051,南岭,Nanling,,,,452001,1号线,36.2011645,120.3944672,node/8989474502,tripreader-fork
 4520010052,遵义路,Zunyi Road,,,,452001,1号线,36.214135,120.3920615,node/8989474501,tripreader-fork
 4520010053,瑞金路,Ruijin Road,,,,452001,1号线,36.2268317,120.3896711,node/8221018112,tripreader-fork
-4520010054,仙家寨（汽车北站）,,,,,452001,1号线,,,,tripreader-fork
+4520010054,仙家寨（汽车北站）,Xianjiazhai,,,,452001,1号线,36.2396923,120.3874963,node/8989474491,tripreader-fork
 4520010055,流亭,Liuting,,,,452001,1号线,36.2675479,120.3842821,node/8989474475,tripreader-fork
 4520010056,凤岗路,Fenggang Road,,,,452001,1号线,36.2855731,120.3810648,node/8989474461,tripreader-fork
 4520010057,小寨子,Xiaozhaizi,,,,452001,1号线,36.2966842,120.3851822,node/8232772975,tripreader-fork
@@ -81,7 +81,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 45200159,农业大学,Qingdao Agricultural University,,,,452001,1号线,36.3155445,120.3858105,node/8232789836,tripreader-public
 45200160,沟岔,Goucha,,,,452001,1号线,36.3262816,120.3942109,node/8989474427,tripreader-public
 45200161,东郭庄,Dongguozhuang,,,,452001,1号线,36.3345243,120.4067498,node/8232789837,tripreader-public
-4520020018,四川路（轮渡）,,,,,452002,2号线,36.0672689,120.2986374,node/12438001725,tripreader-fork
+4520020018,四川路（轮渡）,Sichuan Road,,,,452002,2号线,36.0672689,120.2986374,node/12438001725,tripreader-fork
 4520020019,小港,Xiaogang,,,,452002,2号线,36.0775802,120.3138927,node/12438001724,tripreader-fork
 4520020020,国际邮轮港,Qingdao International Cruise Terminal,,,,452002,2号线,36.0848259,120.3176529,node/12438001723,tripreader-fork
 4520020021,泰山路,Taishan Road,,,,452002,2号线,36.0826506,120.3282838,node/7060206635,tripreader-fork
@@ -110,7 +110,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520020044,佛耳崖,Fo'erya,,,,452002,2号线,36.1772662,120.4432791,node/13653803214,tripreader-fork
 4520020045,长涧,Changjian,,,,452002,2号线,36.1787432,120.45585,node/13653803219,tripreader-fork
 4520020046,上臧,Shangzang,,,,452002,2号线,36.178573,120.4652029,node/13653803220,tripreader-fork
-4520020047,李家上流（八医东院区）,,,,,452002,2号线,36.1783576,120.4767041,node/14057694813,tripreader-fork
+4520020047,李家上流（八医东院区）,Lijiashangliu,,,,452002,2号线,36.1783576,120.4767041,node/14057694813,tripreader-fork
 4520020048,南王家上流,Nanwangjiashangliu,,,,452002,2号线,36.1858946,120.4841207,node/13653803256,tripreader-fork
 4520020049,毕家上流,Bijiashangliu,,,,452002,2号线,36.1893137,120.4942276,node/13653803262,tripreader-fork
 4520020050,世博园,International Horticultural Expo Park,,,,452002,2号线,36.1853941,120.5066532,node/13627019967,tripreader-fork
@@ -285,7 +285,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 45200641,横云山路,Hengyunshan Road,,,,452006,6号线,36.0665757,120.091399,node/11849627975,tripreader-fork
 4520080028,青岛北站,Qingdao North Railway Station,,,,452008,8号线,36.1694796,120.3719797,node/5303810100,tripreader-fork
 4520080029,大洋,Dayang,,,,452008,8号线,36.1930304,120.2845673,node/8253269144,tripreader-fork
-4520080030,红岛科技馆（方特）,,,,,452008,8号线,,,,tripreader-fork
+4520080030,红岛科技馆（方特）,Hongdao Science and Technology Museum,,,,452008,8号线,36.2002769,120.2679607,node/8253269142,tripreader-fork
 4520080031,观涛,Guantao,,,,452008,8号线,36.2081005,120.238549,node/8253269140,tripreader-fork
 4520080032,健身中心（红岛会展）,,,,,452008,8号线,36.2338224,120.2101247,relation/13068397,tripreader-fork
 4520080033,健康中心,Health Center,,,,452008,8号线,36.2306421,120.1948954,node/8253269146,tripreader-fork

@@ -660,7 +660,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510131326,四川师大,Sichuan Normal University,,,65101313,13号线,30.6118915,104.1139202,node/10773561924,tripreader-fork
 6510131327,净居寺,Jingjusi,,,65101313,13号线,30.6248708,104.1018408,node/8256421504,tripreader-fork
 6510131328,三官堂,Sanguantang,,,65101313,13号线,30.6308008,104.0920676,node/8242639365,tripreader-fork
-6510131329,九眼桥,,,,65101313,13号线,,,,tripreader-fork
+6510131329,九眼桥,Jiuyan Bridge,,,65101313,13号线,30.6419202,104.0856619,node/13386314407,tripreader-fork
 6510131330,新南门,Xinnanmen,,,65101313,13号线,30.6465969,104.0725706,node/4079221412,tripreader-fork
 6510131331,华西坝,Huaxiba,,,65101313,13号线,30.6468912,104.0618710,node/13386314406,tripreader-fork
 6510131332,文翁石室,Wenweng Shishi,,,65101313,13号线,30.6514612,104.0547819,node/13386314405,tripreader-fork
@@ -673,12 +673,12 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510131339,培风,Peifeng,,,65101313,13号线,30.6631890,103.9749167,node/8260922903,tripreader-fork
 6510131340,万家湾,Wanjiawan,,,65101313,13号线,30.6657468,103.9609274,node/13386314424,tripreader-fork
 6510131341,瓦窑滩,Wayaotan,,,65101313,13号线,30.6647282,103.9461183,node/13386314419,tripreader-fork
-6510171721,金星,,,,65101717,17号线,,,,tripreader-fork
-6510171722,黄石,,,,65101717,17号线,,,,tripreader-fork
-6510171723,市五医院,,,,65101717,17号线,,,,tripreader-fork
-6510171724,凤溪河,,,,65101717,17号线,,,,tripreader-fork
-6510171725,温泉大道,,,,65101717,17号线,,,,tripreader-fork
-6510171726,明光,,,,65101717,17号线,,,,tripreader-fork
+6510171721,金星,Jinxing,,,65101717,17号线,30.7586777,103.7918476,way/966514099,tripreader-fork
+6510171722,黄石,Huangshi,,,65101717,17号线,30.7242548,103.8117950,way/966515816,tripreader-fork
+6510171723,市五医院,Chengdu Fifth People's Hospital,,,65101717,17号线,30.7019529,103.8269906,node/8261614646,tripreader-fork
+6510171724,凤溪河,Fengxihe,,,65101717,17号线,30.6893466,103.8419054,node/8261614647,tripreader-fork
+6510171725,温泉大道,Wenquan Avenue,,,65101717,17号线,30.6751951,103.8534168,node/8261614649,tripreader-fork
+6510171726,明光,Mingguang,,,65101717,17号线,30.6612522,103.8662776,node/8261614650,tripreader-fork
 6510171727,九江北,Jiujiang North,,,65101717,17号线,30.6373006,103.9195084,node/8261614651,tripreader-fork
 6510171728,白佛桥,Baifoqiao,,,65101717,17号线,30.6439854,103.9619095,node/8261614652,tripreader-fork
 6510171729,机投桥,Jitouqiao,,,65101717,17号线,30.6475347,103.9758959,node/8260978344,tripreader-fork
@@ -701,7 +701,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510181828,天府站,Tianfu Station,,,651018,18号线,30.3927933,104.1486092,node/9025152913,tripreader-fork
 6510181829,三岔,Sancha,,,651018,18号线,30.3139132,104.3148098,node/10106353072,tripreader-fork
 6510181830,福田,Futian,,,651018,18号线,30.2807626,104.3848478,node/11942182951,tripreader-fork
-6510181831,天府机场3号4号航站楼,,,,651018,18号线,,,,tripreader-fork
+6510181831,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,651018,18号线,,,,tripreader-fork
 6510181832,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,,651018,18号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
 6510181833,天府机场北,Tianfu International Airport North,,,651018,18号线,30.3369744,104.452572,node/8547899003,tripreader-fork
 65101821,火车南站,South Railway Station,,火車南站,651018,18号线,30.6077036,104.0641514,node/7213434057,cardbal-legacy
@@ -714,7 +714,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 65101828,天府站,Tianfu Station,,,651018,18号线,30.3927933,104.1486092,node/9025152913,cardbal-legacy
 65101829,三岔,Sancha,,,651018,18号线,30.3139132,104.3148098,node/10106353072,cardbal-legacy
 65101830,福田,Futian,,,651018,18号线,30.2807626,104.3848478,node/11942182951,cardbal-legacy
-65101831,天府机场3号4号航站楼,,,,651018,18号线,,,,cardbal-legacy
+65101831,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,651018,18号线,,,,cardbal-legacy
 65101832,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,天府機場1號2號航廈,651018,18号线,30.3154099,104.4424203,node/8849562184,cardbal-legacy
 65101833,天府机场北,Tianfu International Airport North,,,651018,18号线,30.3369744,104.452572,node/8547899003,cardbal-legacy
 6510191921,金星,Jinxing,,,65101919,19号线,30.7586777,103.7918476,way/966514099,tripreader-fork
@@ -737,7 +737,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510191938,天府站,Tianfu Station,,,65101919,19号线,30.3927933,104.1486092,node/9025152913,tripreader-fork
 6510191939,三岔,Sancha,,,65101919,19号线,30.3139132,104.3148098,node/10106353072,tripreader-fork
 6510191940,福田,Futian,,,65101919,19号线,30.2807626,104.3848478,node/11942182951,tripreader-fork
-6510191941,天府机场3号4号航站楼,,,,65101919,19号线,,,,tripreader-fork
+6510191941,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,65101919,19号线,,,,tripreader-fork
 6510191942,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,,65101919,19号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
 6510191943,天府机场北,Tianfu International Airport North,,,65101919,19号线,30.3369744,104.452572,node/8547899003,tripreader-fork
 65101921,金星,Jinxing,,,651019,19号线,30.7586777,103.7918476,way/966514099,cardbal-legacy
@@ -760,7 +760,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 65101938,天府站,Tianfu Station,,,651019,19号线,30.3927933,104.1486092,node/9025152913,cardbal-legacy
 65101939,三岔,Sancha,,,651019,19号线,30.3139132,104.3148098,node/10106353072,cardbal-legacy
 65101940,福田,Futian,,,651019,19号线,30.2807626,104.3848478,node/11942182951,cardbal-legacy
-65101941,天府机场3号4号航站楼,,,,651019,19号线,,,,cardbal-legacy
+65101941,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,651019,19号线,,,,cardbal-legacy
 65101942,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,天府機場1號2號航廈,651019,19号线,30.3154099,104.4424203,node/8849562184,cardbal-legacy
 65101943,天府机场北,Tianfu International Airport North,,,651019,19号线,30.3369744,104.452572,node/8547899003,cardbal-legacy
 65102721,石佛,Shifo,,,651027,27号线,30.8275278,104.1092041,node/12430686965,cardbal-legacy
@@ -842,8 +842,8 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 65107327,资阳北站,Ziyangbei,资阳北,,651073,S3号线,30.1283758,104.6800962,node/3500460600,cardbal-legacy
 6510737321,福田,Futian,,,65107373,S3线,30.2807626,104.3848478,node/11942182951,tripreader-fork
 6510737322,卢葭,,,,65107373,S3线,,,,tripreader-fork
-6510737323,资阳临空,,,,65107373,S3线,,,,tripreader-fork
-6510737324,幸福大道,,,,65107373,S3线,,,,tripreader-fork
-6510737325,苌弘广场,,,,65107373,S3线,,,,tripreader-fork
-6510737326,宝台,,,,65107373,S3线,,,,tripreader-fork
-6510737327,资阳北站,,,,65107373,S3线,,,,tripreader-fork
+6510737323,资阳临空,Ziyang Airport Economic Zone,,,65107373,S3线,30.1757272,104.5825576,node/12222515232,tripreader-fork
+6510737324,幸福大道,Xingfu Avenue,,,65107373,S3线,30.1300104,104.6191823,node/11942182952,tripreader-fork
+6510737325,苌弘广场,Changhong Square,,,65107373,S3线,30.1118866,104.6482352,node/11942182954,tripreader-fork
+6510737326,宝台,Baotai,,,65107373,S3线,30.1167403,104.6713209,node/11942182955,tripreader-fork
+6510737327,资阳北站,Ziyang North Railway Station,,,65107373,S3线,30.1294726,104.6785718,node/11942182956,tripreader-fork

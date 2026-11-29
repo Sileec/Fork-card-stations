@@ -196,7 +196,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 791000090021,凤凰池,Fenghuangchi,,79100009,9号线,34.3454656,109.1444446,node/9556118102,tripreader-public
 791000090023,鹦鹉寺公园,Yingwusi Park,,79100009,9号线,34.3560114,109.1615537,node/9556123940,tripreader-public
 791000090025,芷阳广场,Zhiyangguangchang,,79100009,9号线,34.3666336,109.1733186,node/9556123926,tripreader-public
-791000090027,西工程大·西科大,,,79100009,9号线,34.3716213,109.1840467,node/9556103756,cardbal-legacy
+791000090027,西工程大·西科大,XPU·XUST Lingtong Campus,,79100009,9号线,34.3716213,109.1840467,node/9556103756,cardbal-legacy
 791000090029,西花园,Xihuayuan,,79100009,9号线,34.3717798,109.1957348,node/9556103746,tripreader-public
 79100009002B,华清池,Huaqing Pool,,79100009,9号线,34.3677734,109.2075934,node/9556103728,tripreader-public
 79100009002D,东三岔,Dongsancha,,79100009,9号线,34.3782707,109.2164788,node/9462758681,tripreader-public

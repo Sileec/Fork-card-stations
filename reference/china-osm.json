@@ -1353,11 +1353,39 @@
       "shanghai-songjiang-tram": {
         "url": "https://english.songjiang.gov.cn/news/1751.shtml",
         "sha256": "ea7f940ad373e66edb5842a2ad2c50b03a78a8077bfd1b08bd2cdbea54dc7c06"
+      },
+      "gz-timetable": {
+        "url": "https://www.eguangzhou.gov.cn/gzlatest/content/post_41421.html",
+        "sha256": "ba71e49a82e6f477af68051856dd4f24de299108f2840d11e0a9fb48b3d73049"
+      },
+      "gba-timetable": {
+        "url": "https://www.cnbayarea.org.cn/english/Specials/businessenvironment/content/post_1256353.html",
+        "sha256": "50a6c102958c53551d7f398df63432daf7a687c34309fe3adee3f1f15ed27578"
+      },
+      "railway-en": {
+        "url": "https://www.12306.cn/en/js/core/framework/station_name.js",
+        "sha256": "df760194314a7e250e39cdca4ad1490dcb0d5645e20ee9fc791b022e1544bcd5",
+        "label_field": "Official English booking station index, romanized name column. Display case follows catalog convention."
+      },
+      "nanjing-naming": {
+        "url": "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shizxta/202411/t20241120_5014119.html",
+        "sha256": "503bcfd968a31fc3c3b1542f458105b6a7449b5415f6f635b96933ace8f8e666"
+      },
+      "bj-brt1": {
+        "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/617726/index.html",
+        "sha256": "bfb9ef7e9379e600064d5012319b43a74ddd9bb42b23624999f42bcae3cae495"
       }
     },
     "published_route_sources": [
       {
         "url": "https://dgsx.dg.gov.cn/sxgk/sxfq/zzsx/content/post_4160351.html"
+      },
+      {
+        "url": "https://gdjt.dg.gov.cn/xwzx/tpxw/content/mpost_4472271.html"
+      },
+      {
+        "url": "https://ghzyj.gz.gov.cn/attachment/7/7950/7950918/10613558.pdf",
+        "sha256": "19c73e36c5b3c722417d54220e9de96ad7b4099db4723604e446b301b41f42e8"
       },
       {
         "url": "https://hmo.sz.gov.cn/zx/gqdt/content/post_1149258.html"
@@ -1375,10 +1403,22 @@
         "sha256": "1b0576bbdbfd7aac2f9d160d7350de1526a68cf21ca3d3f155778b145e640627"
       },
       {
+        "url": "https://news.cnr.cn/native/city/20190706/t20190706_524681821.shtml",
+        "sha256": "b4ef44da29e836e712267eb39e3813df7882cc0fdbc39e54311cff996f4c7d86"
+      },
+      {
+        "url": "https://support.domosekai.com/bugs/view.php?id=581&nbn=2",
+        "sha256": "2e6d9b5fe5cbfe0d164bf5889416cb7e8ca4652a73d685d03bfe0b2edaf3086e"
+      },
+      {
         "url": "https://www.dg.gov.cn/jjdz/dzyw/content/post_4208080.html"
       },
       {
         "url": "https://www.dg.gov.cn/zmt/ywdt/zcxw/content/post_4210259.html"
+      },
+      {
+        "url": "https://www.gdebidding.com/zbxxgg/134022.jhtml",
+        "sha256": "3a03c7e882ef6b3d3205b489516915768ff744fa096e996379fb47e2be579c25"
       },
       {
         "url": "https://www.nanjing.gov.cn/hdjl/dwzsk/jtcx_76722/202606/t20260615_5859651.html",
@@ -1386,6 +1426,18 @@
       },
       {
         "url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202601/P020260126573417383157.pdf"
+      },
+      {
+        "url": "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf",
+        "sha256": "d1cfedce7915d4af403c6a30e08c17847f0a66fcc4e3f36ef278a43b9ca173f1"
+      }
+    ],
+    "versioned_geometry": [
+      {
+        "osm_ref": "way/1239319794",
+        "osm_version": 2,
+        "url": "https://api.openstreetmap.org/api/0.6/way/1239319794/full.json",
+        "sha256": "2e62dec5be04c39a1f5a374fc762132f499de120f8ad81c5f0d59dc57709b468"
       }
     ]
   }

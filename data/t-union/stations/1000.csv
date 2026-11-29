@@ -76,7 +76,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 100004003F,马家堡,Majiapu,,,,10000400,4号线,39.8516352,116.365207,node/7861046856,tripreader-public
 1000040041,角门西,Jiaomen West,,,,10000400,4号线,39.8444824,116.3647807,node/5430507192,tripreader-public
 1000040043,公益西桥,Gongyixiqiao,,,,10000400,4号线,39.8352632,116.3646715,node/5430444271,tripreader-public
-100004430001,德茂庄,,,,,10000443,快速公交1线,39.7773135,116.4266906,node/2463036021,tripreader-public
+100004430001,德茂庄,Demaozhuang,,,,10000443,快速公交1线,39.7773135,116.4266906,node/2463036021,tripreader-public
 100004430002,东营房,,,,,10000443,快速公交1线,39.7892309,116.4140006,node/2463036097,tripreader-public
 100004430003,六营门,,,,,10000443,快速公交1线,39.7960815,116.4127389,node/2463036108,tripreader-public
 100004430004,东高地,Donggao Di,,,,10000443,快速公交1线,39.8037787,116.4030681,node/6172173705,tripreader-public
@@ -446,7 +446,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 100054001F,古北口,Gubeikou,,,,10005400,怀密线,40.6905789,117.1352823,node/7805039069,tripreader-public
 1000550013,良乡,Liangxiang,,,,10005500,城市副中心线,39.7398213,116.1506449,node/8313484663,tripreader-public
 1000550015,衙门口,Yamenkou,,,,10005500,城市副中心线,39.8989702,116.1975372,node/1296102366,tripreader-public
-1000550017,北京西,,,,,10005500,城市副中心线,39.8935411,116.3151056,node/5463450278,tripreader-public
+1000550017,北京西,Beijingxi,,,,10005500,城市副中心线,39.8935411,116.3151056,node/5463450278,tripreader-public
 1000550019,北京,Beijing,,,,10005500,城市副中心线,39.9011168,116.4210134,node/269996666,tripreader-public
 100055001B,北京东,Beijingdong,,,,10005500,城市副中心线,39.901096,116.478656,node/7907338281,tripreader-public
 100055001D,通州,Zhongcang,,,,10005500,城市副中心线,39.8960646,116.657085,node/4883415766,tripreader-public

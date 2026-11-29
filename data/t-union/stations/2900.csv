@@ -475,7 +475,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 290000160030,惠南东,East Huinan,,,,29000016,16号线,31.0286244,121.7895151,way/460584075,tripreader-public
 290000160031,书院,Shuyuan,,,,29000016,16号线,30.9615776,121.846355,way/460584077,tripreader-public
 290000160032,临港大道,Lingang Avenue,,,,29000016,16号线,30.925954,121.9065641,node/4562133847,tripreader-public
-290000160033,滴水湖,,,,,29000016,16号线,30.9124996,121.9246638,node/12500896206,tripreader-public
+290000160033,滴水湖,Dishui Lake,,,,29000016,16号线,30.9124996,121.9246638,node/12500896206,tripreader-public
 290000170021,虹桥火车站,Hongqiao Railway Station,,,虹橋火車站,29000017,17号线,31.1959975,121.3137324,node/4460193672,tripreader-public
 290000170022,国家会展中心,National Exhibition and Convention Center,,,,29000017,17号线,31.1911622,121.2965478,node/13208864391,cardbal-legacy
 290000170023,蟠龙路,Panlong Road,,,,29000017,17号线,31.1884239,121.2742138,node/5308116329,tripreader-public
@@ -519,9 +519,9 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 290000220022,莘庄,Xinzhuang,,,,29000022,金山铁路,31.1130124,121.3808599,node/5313309157,tripreader-public
 290000220023,春申,Chunshen,,,,29000022,金山铁路,31.0813561,121.3496831,node/7168518929,tripreader-public
 290000220024,新桥,Xinqiao,,,,29000022,金山铁路,31.0614034,121.3191462,node/7742242697,tripreader-public
-290000220025,车墩,,,,,29000022,金山铁路,31.0074204,121.3161555,node/7171343532,tripreader-public
-290000220026,叶榭,,,,,29000022,金山铁路,30.9421696,121.3249853,node/7171384792,tripreader-public
-290000220027,亭林,,,,,29000022,金山铁路,30.8971291,121.3540551,node/7171384790,tripreader-public
+290000220025,车墩,Chedun,,,,29000022,金山铁路,31.0074204,121.3161555,node/7171343532,tripreader-public
+290000220026,叶榭,Yexie,,,,29000022,金山铁路,30.9421696,121.3249853,node/7171384792,tripreader-public
+290000220027,亭林,Tinglin,,,,29000022,金山铁路,30.8971291,121.3540551,node/7171384790,tripreader-public
 290000220028,金山园区,Jinshanyuanqu,,,,29000022,金山铁路,30.8321923,121.3635716,node/7161813537,tripreader-public
 290000220029,金山卫,Jinshanwei,,,,29000022,金山铁路,30.7301085,121.3580596,node/7171384791,tripreader-public
 290000510031,虹桥2号航站楼,Hongqiao Airport Terminal 2,,,虹橋2號航站樓,29000051,,31.1964723,121.3216102,node/605019372,cardbal-legacy
@@ -533,7 +533,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 290000510037,浦东1号2号航站楼,Pudong Airport Terminal 1&2,,,,29000051,,31.1522997,121.8012679,node/12042988431,cardbal-legacy
 290000900001,浦东1号2号航站楼,Pudong Airport Terminal 1&2,,,,29000090,磁浮线,31.1522997,121.8012679,node/12042988431,cardbal-legacy
 290000900002,龙阳路,Longyang Road,,,,29000090,磁浮线,31.2046984,121.5535315,node/9008134438,tripreader-public
-2900260101,南桥汽车站,,,,,29002601,BRT奉浦快线,30.9179644,121.4750851,node/618439653,tripreader-public
+2900260101,南桥汽车站,Nanqiao Bus Station,,,,29002601,BRT奉浦快线,30.9179644,121.4750851,node/618439653,tripreader-public
 2900260102,望园路,Wangyuan Road,,,望園路,29002601,BRT奉浦快线,30.9344565,121.4792452,node/6174743750,tripreader-public
 2900260103,金海公路,,,,,29002601,BRT奉浦快线,30.9213755,121.4917074,node/10926401274,tripreader-public
 2900260104,定康路,,,,,29002601,BRT奉浦快线,30.9219381,121.5017651,node/10926401273,tripreader-public
@@ -560,54 +560,54 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 2900260211,定康路,,,,,29002602,BRT奉浦快线,30.9219381,121.5017651,node/10926401273,tripreader-public
 2900260212,金海公路,,,,,29002602,BRT奉浦快线,30.9213755,121.4917074,node/10926401274,tripreader-public
 2900260213,望园路,Wangyuan Road,,,望園路,29002602,BRT奉浦快线,30.9344565,121.4792452,node/6174743750,tripreader-public
-2900260214,南桥汽车站,,,,,29002602,BRT奉浦快线,30.9179644,121.4750851,node/618439653,tripreader-public
+2900260214,南桥汽车站,Nanqiao Bus Station,,,,29002602,BRT奉浦快线,30.9179644,121.4750851,node/618439653,tripreader-public
 2900261101,辰塔路,,,,,29002611,松江有轨电车1号线,31.0219845,121.1820451,,tripreader-public
-2900261102,仓华路,,,,,29002611,松江有轨电车1号线,31.0183095,121.1871292,relation/19059550,tripreader-public
-2900261103,三新北路 (东),,,,,29002611,松江有轨电车1号线,31.0186661,121.1913359,relation/19059551,tripreader-public
-2900261104,三新北路 (西),,,,,29002611,松江有轨电车1号线,31.0186661,121.1913359,relation/19059551,tripreader-public
-2900261105,仓汇路,,,,,29002611,松江有轨电车1号线,31.0183322,121.1981423,relation/19059549,tripreader-public
-2900261106,玉树路,,,,,29002611,松江有轨电车1号线,31.0183862,121.2049834,relation/19059552,tripreader-public
-2900261107,荣乐路西林北路,,,,,29002611,松江有轨电车1号线,31.0189914,121.2151891,node/12798456749,tripreader-public
-2900261108,人民北路,,,,,29002611,松江有轨电车1号线,31.0189454,121.2216183,relation/19059554,tripreader-public
+2900261102,仓华路,Canghua Road,,,,29002611,松江有轨电车1号线,31.0183095,121.1871292,relation/19059550,tripreader-public
+2900261103,三新北路 (东),North Sanxin Road,,,,29002611,松江有轨电车1号线,31.0186661,121.1913359,relation/19059551,tripreader-public
+2900261104,三新北路 (西),North Sanxin Road,,,,29002611,松江有轨电车1号线,31.0186661,121.1913359,relation/19059551,tripreader-public
+2900261105,仓汇路,Canghui Road,,,,29002611,松江有轨电车1号线,31.0183322,121.1981423,relation/19059549,tripreader-public
+2900261106,玉树路,Yushu Road,,,,29002611,松江有轨电车1号线,31.0183862,121.2049834,relation/19059552,tripreader-public
+2900261107,荣乐路西林北路,Rongle Road North Xilin Road,,,,29002611,松江有轨电车1号线,31.0189914,121.2151891,node/12798456749,tripreader-public
+2900261108,人民北路,North Renmin Road,,,,29002611,松江有轨电车1号线,31.0189454,121.2216183,relation/19059554,tripreader-public
 2900261109,松江体育中心,Songjiang Sports Center,,,,29002611,松江有轨电车1号线,31.0179937,121.2262371,node/5306402941,tripreader-public
-2900261110,谷阳北路,,,,,29002611,松江有轨电车1号线,31.0191645,121.2310613,relation/19059556,tripreader-public
+2900261110,谷阳北路,North Guyang Road,,,,29002611,松江有轨电车1号线,31.0191645,121.2310613,relation/19059556,tripreader-public
 2900261111,荣乐路通波塘,,,,,29002611,松江有轨电车1号线,31.0192821,121.2349959,node/12798456764,tripreader-public
-2900261112,方塔北路,,,,,29002611,松江有轨电车1号线,31.0193885,121.2430936,relation/19059558,tripreader-public
-2900261113,松东路,,,,,29002611,松江有轨电车1号线,31.0195258,121.251112,relation/19059548,tripreader-public
-2900261114,松卫公路,,,,,29002611,松江有轨电车1号线,31.0196511,121.2581407,relation/19059559,tripreader-public
-2900261115,宝胜路,,,,,29002611,松江有轨电车1号线,31.0226451,121.2646021,relation/19059560,tripreader-public
-2900261116,东兴路,,,,,29002611,松江有轨电车1号线,31.0268206,121.2682257,relation/19059561,tripreader-public
-2900261117,联阳路,,,,,29002611,松江有轨电车1号线,31.0318574,121.2726474,relation/19059562,tripreader-public
-2900261118,锦昔路 (西),,,,,29002611,松江有轨电车1号线,31.0364816,121.2766015,relation/19059563,tripreader-public
-2900261119,锦昔路 (东),,,,,29002611,松江有轨电车1号线,31.0364816,121.2766015,relation/19059563,tripreader-public
-2900261120,曹农路,,,,,29002611,松江有轨电车1号线,31.0411147,121.2807728,relation/19059547,tripreader-public
+2900261112,方塔北路,North Fangta Road,,,,29002611,松江有轨电车1号线,31.0193885,121.2430936,relation/19059558,tripreader-public
+2900261113,松东路,Songdong Road,,,,29002611,松江有轨电车1号线,31.0195258,121.251112,relation/19059548,tripreader-public
+2900261114,松卫公路,Songwei Highway,,,,29002611,松江有轨电车1号线,31.0196511,121.2581407,relation/19059559,tripreader-public
+2900261115,宝胜路,Baosheng Road,,,,29002611,松江有轨电车1号线,31.0226451,121.2646021,relation/19059560,tripreader-public
+2900261116,东兴路,Dongxing Road,,,,29002611,松江有轨电车1号线,31.0268206,121.2682257,relation/19059561,tripreader-public
+2900261117,联阳路,Lianyang Road,,,,29002611,松江有轨电车1号线,31.0318574,121.2726474,relation/19059562,tripreader-public
+2900261118,锦昔路 (西),Jinxi Road,,,,29002611,松江有轨电车1号线,31.0364816,121.2766015,relation/19059563,tripreader-public
+2900261119,锦昔路 (东),Jinxi Road,,,,29002611,松江有轨电车1号线,31.0364816,121.2766015,relation/19059563,tripreader-public
+2900261120,曹农路,Caonong Road,,,,29002611,松江有轨电车1号线,31.0411147,121.2807728,relation/19059547,tripreader-public
 2900261121,新庙三路,Xinmiaosan Road,,,,29002611,松江有轨电车1号线,31.0468288,121.2872394,relation/19059564,tripreader-public
-2900261122,漕河路,,,,,29002611,松江有轨电车1号线,31.0502232,121.2932766,relation/19059565,tripreader-public
-2900261123,新车公路,,,,,29002611,松江有轨电车1号线,31.0542174,121.301506,relation/19059566,tripreader-public
-2900261124,新镇街,,,,,29002611,松江有轨电车1号线,31.0558729,121.3084421,relation/19059567,tripreader-public
-2900261125,新站路,,,,,29002611,松江有轨电车1号线,31.0600308,121.3099596,relation/19059568,tripreader-public
+2900261122,漕河路,Caohe Road,,,,29002611,松江有轨电车1号线,31.0502232,121.2932766,relation/19059565,tripreader-public
+2900261123,新车公路,Xinche Highway,,,,29002611,松江有轨电车1号线,31.0542174,121.301506,relation/19059566,tripreader-public
+2900261124,新镇街,Xinzhenjie,,,,29002611,松江有轨电车1号线,31.0558729,121.3084421,relation/19059567,tripreader-public
+2900261125,新站路,Xinzhan Road,,,,29002611,松江有轨电车1号线,31.0600308,121.3099596,relation/19059568,tripreader-public
 2900261126,新桥火车站,Xinqiao Railway Station,,,,29002611,松江有轨电车1号线,31.0619899,121.3189765,relation/18515717,tripreader-public
-2900261201,仓华路,,,,,29002612,松江有轨电车2号线,31.0183095,121.1871292,relation/19059550,tripreader-public
-2900261202,三新北路,,,,,29002612,松江有轨电车2号线,31.0186661,121.1913359,relation/19059551,tripreader-public
-2900261203,思贤路,,,,,29002612,松江有轨电车2号线,31.0264961,121.190439,relation/19083810,tripreader-public
-2900261204,文诚路,,,,,29002612,松江有轨电车2号线,31.0307528,121.1897307,relation/19083809,tripreader-public
-2900261205,泰晤士小镇西,,,,,29002612,松江有轨电车2号线,31.0379188,121.1860751,node/12810948832,tripreader-public
-2900261206,泰晤士小镇北,,,,,29002612,松江有轨电车2号线,31.0407478,121.1870152,node/12810948828,tripreader-public
-2900261207,龙源路,,,,,29002612,松江有轨电车2号线,31.0408374,121.1964807,relation/19083806,tripreader-public
-2900261208,江学路,,,,,29002612,松江有轨电车2号线,31.0408501,121.2077067,relation/19083805,tripreader-public
-2900261209,新松江路西林北路,,,,,29002612,松江有轨电车2号线,31.0408122,121.2136146,node/12810948816,tripreader-public
-2900261210,人民北路新松江路,,,,,29002612,松江有轨电车2号线,31.0415258,121.2171873,node/12810948812,tripreader-public
-2900261211,文汇路,,,,,29002612,松江有轨电车2号线,31.0509645,121.2171745,relation/19083802,tripreader-public
-2900261212,梅家浜路,,,,,29002612,松江有轨电车2号线,31.0564352,121.2171551,relation/19083801,tripreader-public
+2900261201,仓华路,Canghua Road,,,,29002612,松江有轨电车2号线,31.0183095,121.1871292,relation/19059550,tripreader-public
+2900261202,三新北路,North Sanxin Road,,,,29002612,松江有轨电车2号线,31.0186661,121.1913359,relation/19059551,tripreader-public
+2900261203,思贤路,Sixian Road,,,,29002612,松江有轨电车2号线,31.0264961,121.190439,relation/19083810,tripreader-public
+2900261204,文诚路,Wencheng Road,,,,29002612,松江有轨电车2号线,31.0307528,121.1897307,relation/19083809,tripreader-public
+2900261205,泰晤士小镇西,West Thames Town,,,,29002612,松江有轨电车2号线,31.0379188,121.1860751,node/12810948832,tripreader-public
+2900261206,泰晤士小镇北,North Thames Town,,,,29002612,松江有轨电车2号线,31.0407478,121.1870152,node/12810948828,tripreader-public
+2900261207,龙源路,Longyuan Road,,,,29002612,松江有轨电车2号线,31.0408374,121.1964807,relation/19083806,tripreader-public
+2900261208,江学路,Jiangxue Road,,,,29002612,松江有轨电车2号线,31.0408501,121.2077067,relation/19083805,tripreader-public
+2900261209,新松江路西林北路,New Songjiang Rd. at North Xilin Road,,,,29002612,松江有轨电车2号线,31.0408122,121.2136146,node/12810948816,tripreader-public
+2900261210,人民北路新松江路,Renmin North Road New Songjiang Road,,,,29002612,松江有轨电车2号线,31.0415258,121.2171873,node/12810948812,tripreader-public
+2900261211,文汇路,Wenhui Road,,,,29002612,松江有轨电车2号线,31.0509645,121.2171745,relation/19083802,tripreader-public
+2900261212,梅家浜路,Meijiabang Road,,,,29002612,松江有轨电车2号线,31.0564352,121.2171551,relation/19083801,tripreader-public
 2900261213,广富林路 (东华大学),,,,,29002612,松江有轨电车2号线,31.0610283,121.2171471,relation/19083800,tripreader-public
-2900261214,龙马路,,,,,29002612,松江有轨电车2号线,31.0610226,121.2222903,relation/19083799,tripreader-public
-2900261215,广富林路谷阳北路,,,,,29002612,松江有轨电车2号线,31.0598134,121.2303516,node/12810934889,tripreader-public
-2900261216,光星路,,,,,29002612,松江有轨电车2号线,31.058915,121.2375556,relation/19083796,tripreader-public
-2900261217,茸宁路,,,,,29002612,松江有轨电车2号线,31.0578371,121.2450478,relation/19083795,tripreader-public
-2900261218,茸惠路,,,,,29002612,松江有轨电车2号线,31.0568293,121.2518334,relation/19083794,tripreader-public
+2900261214,龙马路,Longma Road,,,,29002612,松江有轨电车2号线,31.0610226,121.2222903,relation/19083799,tripreader-public
+2900261215,广富林路谷阳北路,Guangfulin Road Guyang Road,,,,29002612,松江有轨电车2号线,31.0598134,121.2303516,node/12810934889,tripreader-public
+2900261216,光星路,Guangxin Road,,,,29002612,松江有轨电车2号线,31.058915,121.2375556,relation/19083796,tripreader-public
+2900261217,茸宁路,Rongning Road,,,,29002612,松江有轨电车2号线,31.0578371,121.2450478,relation/19083795,tripreader-public
+2900261218,茸惠路,Ronghui Road,,,,29002612,松江有轨电车2号线,31.0568293,121.2518334,relation/19083794,tripreader-public
 2900261219,中辰路,,,,,29002612,松江有轨电车2号线,31.0539951,121.2659651,relation/19083793,tripreader-public
-2900261220,徐塘路,,,,,29002612,松江有轨电车2号线,31.0489747,121.2694844,relation/19083792,tripreader-public
+2900261220,徐塘路,Xutang Road,,,,29002612,松江有轨电车2号线,31.0489747,121.2694844,relation/19083792,tripreader-public
 2900261221,明南路,Mingnan Road,,,,29002612,松江有轨电车2号线,31.0457961,121.268665,relation/19083791,tripreader-public
-2900261222,江田东路,,,,,29002612,松江有轨电车2号线,31.0398188,121.2736216,relation/19083790,tripreader-public
+2900261222,江田东路,East Jiangtian Road,,,,29002612,松江有轨电车2号线,31.0398188,121.2736216,relation/19083790,tripreader-public
 2900261223,松江大学城,Songjiang University Town,,,,29002612,松江有轨电车2号线,31.0561736,121.2281724,way/107039362,tripreader-public
-2900261224,锦昔路,,,,,29002612,松江有轨电车2号线,31.0364816,121.2766015,relation/19059563,tripreader-public
+2900261224,锦昔路,Jinxi Road,,,,29002612,松江有轨电车2号线,31.0364816,121.2766015,relation/19059563,tripreader-public

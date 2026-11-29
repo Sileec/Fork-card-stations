@@ -4,7 +4,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 3450010017,国博中心,International Expo Center,34500100,S1号线,28.6241277,121.395164,node/10606359287,cardbal-legacy
 3450010018,汇丰路,Huifeng Lu,34500100,S1号线,28.6134128,121.3842471,node/10605088081,cardbal-legacy
 3450010019,锦泰,Jintai,34500100,S1号线,28.6015005,121.3642804,node/10605088082,cardbal-legacy
-345001001A,恩泽医院,,34500100,S1号线,28.5900552,121.3327319,way/1137444279,cardbal-legacy
+345001001A,恩泽医院,Enze Hospital,34500100,S1号线,28.5900552,121.3327319,way/1137444279,cardbal-legacy
 345001001B,台州汽车南站,Taizhou South Bus Station,34500100,S1号线,28.5721331,121.3246803,node/5155007133,cardbal-legacy
 345001001C,泽国,Zeguo,34500100,S1号线,28.4993409,121.3334072,node/9894368700,cardbal-legacy
 345001001D,温岭火车站,Wenling Railway Station,34500100,S1号线,28.481971,121.3223666,node/9894368699,cardbal-legacy
@@ -14,6 +14,6 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 3450010021,万昌路,Wanchang Road,34500100,S1号线,28.3806113,121.3720544,node/10120263993,cardbal-legacy
 3450010022,南屏,Nanping,34500100,S1号线,28.3669535,121.3819207,node/7394442385,cardbal-legacy
 3450010023,城南,Chengnan,34500100,S1号线,28.3179007,121.4107208,node/10292121195,cardbal-legacy
-34503113,仙居南,,345031,,28.8228813,120.7479591,node/8541577162,tripreader-apk
-34503116,临海南,,345031,,28.8111669,121.128814,node/8566213144,tripreader-apk
+34503113,仙居南,Xianjunan,345031,,28.8228813,120.7479591,node/8541577162,tripreader-apk
+34503116,临海南,Linhainan,345031,,28.8111669,121.128814,node/8566213144,tripreader-apk
 34503119,台州西,Taizhouxi,345031,,28.6891529,121.286474,node/7714110156,tripreader-apk

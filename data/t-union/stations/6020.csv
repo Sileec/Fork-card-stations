@@ -14,7 +14,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 602000020213,珊美,Shanmei,60200002,2号线,22.929467,113.6598046,node/9433838624,tripreader-public
 602000020214,展览中心,Exhibition Center,60200002,2号线,22.9048732,113.656527,node/5305510175,tripreader-public
 602000020215,虎门火车站,Humen Railway Station,60200002,2号线,22.8622601,113.6665681,node/7942711900,tripreader-public
-6020010015,东莞西,,60200100,1号线,,,,tripreader-fork
+6020010015,东莞西,Dongguanxi Railway Station,60200100,1号线,23.0124566,113.6225022,node/12290352338,tripreader-fork
 6020010016,厚德,Houde,60200100,1号线,23.0122966,113.6562517,node/12290352334,tripreader-fork
 6020010017,昌平,Changping,60200100,1号线,23.0196032,113.6824669,node/12290352332,tripreader-fork
 6020010018,人民医院,People's Hospital,60200100,1号线,23.0290517,113.6936122,node/12290352333,tripreader-fork
@@ -24,7 +24,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 602001001C,中心广场,Central Square,60200100,1号线,23.0173285,113.7479067,node/12290352350,tripreader-fork
 602001001D,市民中心,Civic Center,60200100,1号线,23.0143497,113.7549604,node/12791162944,tripreader-fork
 602001001E,立新,Lixin,60200100,1号线,23.0065594,113.7676078,node/12290352376,tripreader-fork
-602001001F,东城南,,60200100,1号线,,,,tripreader-fork
+602001001F,东城南,Dongchengnan Railway Station,60200100,1号线,22.9893128,113.7702028,node/12290352422,tripreader-fork
 6020010020,同沙公园,Tongsha Park,60200100,1号线,22.9734526,113.7697248,node/12290352445,tripreader-fork
 6020010021,牛山,Niushan,60200100,1号线,22.9629410,113.7707602,node/12290352454,tripreader-fork
 6020010022,连平,Lianping,60200100,1号线,22.9317804,113.8010498,node/3471195267,tripreader-fork

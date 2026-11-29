@@ -7,7 +7,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 421000020225,鹰潭街,Yingtan Street,42100002,2号线,28.602385,115.7940236,node/2651436600,tripreader-public
 421000020226,国博,International Expo Center,42100002,2号线,28.6115639,115.7904214,node/2651436599,tripreader-public
 421000020227,西站南广场,South Square of West Railway Station,42100002,2号线,28.6217851,115.7854593,node/2375668091,tripreader-public
-421000020228,南昌西站,,42100002,2号线,28.6257294,115.7877114,node/2266601966,tripreader-public
+421000020228,南昌西站,Nanchang West Railway Station,42100002,2号线,28.6257294,115.7877114,node/2266601966,tripreader-public
 421000020229,龙岗,Longgang,42100002,2号线,28.6266163,115.797776,node/2375668092,tripreader-public
 421000020230,国体中心,International Sports Center,42100002,2号线,28.6256369,115.8117341,node/2375668109,tripreader-public
 421000020231,卧龙山,Wolongshan,42100002,2号线,28.6349079,115.8173293,node/2375668110,tripreader-public
