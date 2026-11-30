@@ -17,6 +17,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4101609001FF,북인천IC(가상),,,,,,molit-observations
 4101821001FF,현대C&S.(주)서진하이테크,,,,,,molit-observations
 4102478001FF,화곡역6번출구,,,,,,molit-observations
+4102517001FF,신내능마을,,,,,,molit-observations
 4102923001FF,향남부영7.롯데씨네마,,,,,,molit-observations
 4102976001FF,포천시청앞,,,,,,molit-observations
 4102977001FF,포천시청앞,,,,,,molit-observations
@@ -65,6 +66,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4170971001FF,센트럴파크뷰아파트(중),,,,,,molit-observations
 4173735001FF,e편한세상11단지.옥정중심상가,,,,,,molit-observations
 4176419001FF,천리입구.메종포레스트,,,,,,molit-observations
+4177328001FF,범데미.갈매더샵,,,,,,molit-observations
 4178868001FF,심곡고가사거리,,,37.4840308,126.775167,node/7467128032,molit-observations
 4196537001FF,까치울역3번출구,,,37.5066045,126.8097445,node/12161484720,molit-observations
 4197007001FF,오정휴먼시아3단지,,,,,,molit-observations

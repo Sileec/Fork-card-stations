@@ -137,12 +137,14 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4105801001F4,우미내검문소.고구려대장간마을,,,,,,,,,molit-observations
 4105811001F4,KT파주지사.보훈회관,,,,,,,,,molit-observations
 4105815001F4,금촌통일시장,,,,,,,,,molit-observations
+4105823001F4,순복음평화교회,,,,,,,,,molit-observations
 4105909001F4,수유역(중),,,,,,,,,molit-observations
 4105930001F4,도봉산역(중),,,,,,,,,korean-stations
 4106029001F4,삼숭교차로,,,,,,,,,molit-observations
 4106043001F4,e편한세상11단지.경기교통공사,,,,,,,,,molit-observations
 4106112001F4,덕정역,Deokjeong Station,徳亭 駅,,,,37.8434333,127.0620833,node/357859111,korean-stations
 4106174001F4,덕정역,Deokjeong Station,,,,,37.8439167,127.0623333,node/357823461,korean-stations
+4106182001F4,한국아파트입구,,,,,,,,,molit-observations
 4106283001F4,가업1리마을회관,,,,,,37.7858667,126.9748167,,korean-stations
 4106605001F4,의정부역센트럴자이.위브캐슬아파트,,,,,,,,,korean-stations
 4106662001F4,안말_병무청_호원예비군훈련장앞,,,,,,37.7138167,127.0473667,,korean-stations
@@ -201,6 +203,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4108192001F4,롯데백화점.범계역,,,,,,,,,molit-observations
 4108256001F4,망우역.망우지구대(중),,,,,,,,,molit-observations
 4108285001F4,서부트럭터미널.신정동일하이빌아파트,,,,,,,,,molit-observations
+4108287001F4,강신중학교,,,,,,,,,molit-observations
 4108423001F4,숭례문,,,,,,,,,molit-observations
 4108430001F4,시청역8번출구,,,,,,,,,molit-observations
 4108486001F4,경찰청.동북아역사재단(중),,,,,,,,,molit-observations
@@ -288,10 +291,12 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4115247001F4,천등고개,,,,,,,,,molit-observations
 4115260001F4,김포본동행정복지센터.중봉도서관,,,,,,,,,molit-observations
 4115313001F4,효병원.국민은행.축협,,,,,,,,,molit-observations
+4115411001F4,통진중고등학교,,,,,,,,,molit-observations
 4115415001F4,마송,,,,,,,,,molit-observations
 4115416001F4,안녕4통입구,,,,,,,,,molit-observations
 4115427001F4,새터마을,,,,,,37.6995167,126.5732333,node/11178246016,korean-stations
 4115462001F4,KBS스포츠월드(중),,,,,,,,,molit-observations
+4115467001F4,공항중학교.마곡엠밸리9.10단지(중),,,,,,,,,molit-observations
 4115472001F4,개화역1번출구.개화검문소,,,,,,,,,molit-observations
 4115473001F4,개화역1번출구.개화검문소,,,,,,,,,molit-observations
 4115506001F4,동산동능모퉁이.한국지역난방공사,Korea District Heating Corporation,,,,,37.6473839,126.9048751,node/357844918,molit-observations
@@ -307,6 +312,8 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4115732001F4,두포리,,,,,,,,,molit-observations
 4115752001F4,주내삼거리,,,,,,,,,molit-observations
 4115782001F4,광탄삼거리,,,,,,,,,molit-observations
+4115801001F4,등원1리,,,,,,,,,molit-observations
+4115802001F4,등원1리,,,,,,,,,molit-observations
 4115813001F4,금촌농협,,,,,,,,,molit-observations
 4115814001F4,금촌역,,,,,,,,,molit-observations
 4115841001F4,금촌역,,,,,,,,,molit-observations
@@ -368,6 +375,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4119100001F4,용인터미널,,,,,,,,,molit-observations
 4119369001F4,동화휴먼시아1단지.새말입구,,,,,,,,,molit-observations
 4120001001F4,화서문로터리,,,,,,37.2843232,127.0072121,node/9362949548,molit-observations
+4120008001F4,예비군훈련장,,,,,,,,,molit-observations
 4120069001F4,덕계역_현대윤중아파트,,,,,,37.8197667,127.0568,,korean-stations
 4120126001F4,장거리한양수자인1단지,,,,,,,,,molit-observations
 4120191001F4,송우초교,,,,,,,,,molit-observations
@@ -506,6 +514,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4171002001F4,계향2리,,,,,,,,,molit-observations
 4171003001F4,계향2리,,,,,,,,,molit-observations
 4171164001F4,새터마을,,,,,,37.6992833,126.57315,node/11178246015,korean-stations
+4171299001F4,솔터마을입구.화성파크드림,,,,,,,,,molit-observations
 4171317001F4,월곶해안로,,,,,,,,,molit-observations
 4171340001F4,배곧중심상가,,,,,,,,,molit-observations
 4171367001F4,한라비발디3차,,,,,,,,,molit-observations
@@ -525,6 +534,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4173533001F4,내1리,,,,,,37.7857667,127.2273333,,korean-stations
 4173534001F4,내촌삼거리,,,,,,37.7859667,127.22725,,korean-stations
 4173578001F4,옥정마을16단지.e편한세상18단지,,,,,,,,,molit-observations
+4173585001F4,덕정주공4단지앞,,,,,,,,,molit-observations
 4173735001F4,e편한세상11단지.옥정중심상가,,,,,,,,,molit-observations
 4173743001F4,양주역,,,,,,,,,molit-observations
 4173923001F4,광주크리닉센터,,,,,,,,,molit-observations

@@ -424,7 +424,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 10004F002B,瑞合庄,Ruihe Zhuang,,,,10004F00,亦庄T1线,39.7285436,116.4974872,node/8252163800,tripreader-public
 10004F002D,融兴街,Rongxing Jie,,,,10004F00,亦庄T1线,39.7214185,116.4992938,node/8252163799,tripreader-public
 10004F002F,屈庄,Qu Zhuang,,,,10004F00,亦庄T1线,39.7144937,116.5009919,node/8252163798,tripreader-public
-10004F0031,老观里,,,,,10004F00,亦庄T1线,,,,tripreader-public
+10004F0031,老观里,Laoguanli,,,,10004F00,亦庄T1线,,,,tripreader-public
 1000520015,密云北,Miyunbei,,,,10005200,通密线,40.3957527,116.8565898,node/7805109679,tripreader-public
 1000520017,怀柔,Huairou,,,,10005200,通密线,40.3160162,116.6431284,node/7805118844,tripreader-public
 1000520019,牛栏山,Niulanshan,,,,10005200,通密线,40.2021674,116.64244,node/7805088031,tripreader-public

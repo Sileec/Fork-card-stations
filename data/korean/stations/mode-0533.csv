@@ -54,6 +54,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410805200215,수원시청역8번출구_씨네파크_헌혈의집,,,37.2638,127.0324167,node/9359969026,korean-stations
 410810600215,선일초등학교,,,,,,molit-observations
 410824100215,시조사삼거리(중),,,,,,korean-stations
+410831500215,합정역(중),,,,,,molit-observations
 410831700215,종로2가사거리(중),,,,,,molit-observations
 410838200215,동대문역.흥인지문(중),,,,,,molit-observations
 410841800215,서울역버스환승센터(6번승강장)(중),,,,,,molit-observations
@@ -98,6 +99,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411232900215,오포2동행정복지센터,,,,,,molit-observations
 411303500215,신동아3차아파트,,,,,,molit-observations
 411303700215,성호아파트,,,,,,molit-observations
+411330900215,송정역(중),,,,,,molit-observations
 411345500215,강동자이.프라자아파트(중),,,,,,molit-observations
 411360200215,신논현역.유화빌딩,,,,,,korean-stations
 411360400215,신논현역.주류성빌딩,,,,,,molit-observations
@@ -109,6 +111,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411489900215,도봉산역광역환승센터,,,,,,korean-stations
 411496200215,야탑역사거리.농협(마),,,,,,molit-observations
 411541000215,통진중고등학교,,,,,,molit-observations
+411541100215,통진중고등학교,,,,,,molit-observations
 411546300215,마곡역(중),,,,,,molit-observations
 411552100215,서울시립승화원,Seoul Public Cemetery and Crematorium,,37.6786185,126.8875398,node/357940259,molit-observations
 411553900215,고골입구,,,,,,molit-observations
@@ -215,6 +218,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 417054300215,발안만세시장,,,37.1333,126.9094167,node/11538300301,molit-observations
 417063700215,발안만세시장,,,37.1326551,126.9084991,node/13732284752,molit-observations
 417113800215,한강로사거리,,,,,,molit-observations
+417129900215,솔터마을입구.화성파크드림,,,,,,molit-observations
 417136400215,하늘휴게소,,,,,,molit-observations
 417136700215,한라비발디3차,,,,,,molit-observations
 417176300215,청심평화월드센터,,,,,,molit-observations

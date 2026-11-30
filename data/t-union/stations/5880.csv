@@ -114,7 +114,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 5880610008,玉器街,Yuqijie,,58800061,南海有轨电车1号线,23.0243852,113.2044024,node/9016809529,tripreader-fork
 5880610009,中区,Zhongqu,,58800061,南海有轨电车1号线,23.0283574,113.2205363,node/9016809532,tripreader-fork
 5880610010,三山新城北,Sanshanxinchengbei,,58800061,南海有轨电车1号线,23.02579,113.2294087,node/9016809537,tripreader-fork
-5880610011,文翰湖公园,,,58800061,南海有轨电车1号线,,,,tripreader-fork
+5880610011,文翰湖公园,Wenhanhu Park (Ji Hua Laboratory),,58800061,南海有轨电车1号线,23.0215663,113.2304897,node/9032316973,tripreader-fork
 5880610012,三山新城南,Sanshanxinchengnan,,58800061,南海有轨电车1号线,23.0108188,113.2289499,node/9032316970,tripreader-fork
 5880610013,林岳北,Linyuebei,,58800061,南海有轨电车1号线,23.0063072,113.2283366,node/9032316978,tripreader-fork
 5880610014,林岳西,Linyue Xi,,58800061,南海有轨电车1号线,22.9964566,113.2317730,node/9372157612,tripreader-fork

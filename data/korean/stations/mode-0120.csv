@@ -124,6 +124,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850139600078,강남구보건소,Gangnam-gu Community Health Center,カンナム区保健所,江南区保健所,江南區保健所,37.5154775223,127.0417754477,,molit-observations
 850147700078,굽은다리역구민회관.강동홈플러스,"Gubeundari station community center, Gangdong Home Plus",クブンダリ駅、カンドン区民会館、カンドン・ホームプラス,曲桥站区民会馆·江东Homeplus,曲橋站區民會館·江東Homeplus,37.545612,127.143063,,molit-observations
 850153000078,홍제역4번출구,Hongje station exit 4,ホンジェ駅4番出口,弘济站4号出口,弘濟站4號出口,37.5893732847,126.943082762,,molit-observations
+850160700078,신내역4번출구,,,,,,,,molit-observations
 850162600078,언주역6번출구.창병원,,,,,,,,molit-observations
 850162700078,코스모타워.서울신용보증재단성동지점,"KOSMO Tower, Seoul Credit Guarantee Foundation Seongdong Branch",コスモタワー、ソウル信用保証財団・ソンドン支店,KOSMO大厦、首尔信用保证财团城东分公司,KOSMO大廈、首爾信用保證財團城東分公司,37.5629822568,127.032902865,node/357869002,molit-observations
 850162900078,여의도순복음교회,,,,,,,,molit-observations
@@ -253,6 +254,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900462000078,동교로사거리,Donggyo-ro Sageori,トンギョロ十字路,东桥路十字路口,東橋路十字路口,37.5558462446,126.9209476216,,molit-observations
 900493800078,신촌역8번출구,,,,,37.555637521,126.9347610004,,molit-observations
 900517500078,개화역1번출구.개화검문소,"Gaehwa Station (Exit 1), Gaehwa Checkpoint",ケファ駅1番出口、ケファ検問所,开花站1号出口、开花检查站,開花站1號出口、開花檢查站,37.5784942626,126.7997884498,,korean-stations
+900526500078,신내지하차도,,,,,,,,molit-observations
 900554500078,몽촌토성역.한성백제역,"Mongchontoseong Station, Hanseong Baekje Station",モンチョントソン駅、ハンソンベクチェ駅,梦村土城站、汉城百济站,夢村土城站、漢城百濟站,37.5170403874,127.1136027575,node/357834713,molit-observations
 900634000078,래미안아파트.파이낸셜뉴스(중),"Raemian Apartments, Financial News",,,,37.4916983,127.0305927,node/357960686,molit-observations
 900643500078,한티역3번출구.서울강남고용노동지청,"Hanti station exit 3, Ministry of Employment and Labor (Gangnam branch)",ハンティ駅3番出口、ソウル地方雇用労働庁・カンナム支庁,汉提站3号出口·首尔地方雇佣劳动厅江南分厅,漢提站3號出口·首爾地方僱傭勞動廳江南分廳,37.4964463596,127.0541425059,node/357890894,molit-observations

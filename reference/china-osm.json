@@ -1374,6 +1374,34 @@
       "bj-brt1": {
         "url": "https://wwj.beijing.gov.cn/bjww/362679/362680/482911/617726/index.html",
         "sha256": "bfb9ef7e9379e600064d5012319b43a74ddd9bb42b23624999f42bcae3cae495"
+      },
+      "feixia": {
+        "url": "https://www.cnbayarea.org.cn/english/News/content/post_1028230.html",
+        "sha256": "b70e9d053422a1393ff392fc4f4b15e0b70f9e7665e40dc7251e9c718be4719a"
+      },
+      "laoguanli": {
+        "url": "https://english.beijing.gov.cn/specials/cyclingroutes/route21/along/202306/t20230612_3129959.html",
+        "sha256": "9b5af450e8cc26dc0a39be016a1e04c1efc0c040e89f417f3ee85b8e890d62ea"
+      },
+      "wenzhou": {
+        "url": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv",
+        "sha256": "0fa86e461462e9546557c0f6d4f6ea8e8cb11c88e86407c53c29f3b14cef19f4"
+      },
+      "nanjing-s6": {
+        "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+        "sha256": "5c1f1f42c91a2841a96dced943a8a2e1637859730d093e9ee603adf47e5b7334"
+      },
+      "nanjing-hongshan-en": {
+        "url": "https://www.metroman.cn/en/cities/nanjing/stations/hongshanxincheng",
+        "sha256": "69d2d9e001d589cb83f7be4705c79e90ab4372537cb1ef1523f76ebc862cd337"
+      },
+      "foshan-osm": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+        "sha256": "ccf49c0aae5562ae535c606b3582d74368af6e129de393c9d19a51648d484d7e"
+      },
+      "nanjing-stations": {
+        "url": "https://www.metroman.cn/en/cities/nanjing/stations",
+        "sha256": "dc419cc1b10a1e061443e6e05950b0f760696e33ed2360af1dde64fb04b1815c"
       }
     },
     "published_route_sources": [
@@ -1430,6 +1458,34 @@
       {
         "url": "https://www.songjiang.gov.cn/shsj_main/5f4222a5-ed2c-4f5b-9b10-64d66e07c8a4/44c36247-33f9-4a7a-b84b-ad6ca10d3cf8/%E6%9D%BE%E6%B1%9F%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6%E4%BA%8C%E9%98%B6%E6%AE%B5%E5%85%AC%E4%BA%A4%E9%85%8D%E5%A5%9720190712.pdf",
         "sha256": "d1cfedce7915d4af403c6a30e08c17847f0a66fcc4e3f36ef278a43b9ca173f1"
+      },
+      {
+        "url": "https://www.beijing.gov.cn/renwen/rwzyd/qxdw/lsychmqdd/jkqT1x/202309/t20230927_3268022.html",
+        "sha256": "74760bdcb58ceeb1781aeb3ef447baec1e0415bda49f91411d88538b1cdadf90"
+      },
+      {
+        "url": "https://zjnews.zjol.com.cn/zjnews/wznews/201810/t20181015_8481247_ext.shtml",
+        "sha256": "771e90a35dedf1cd2d2fdcb68f3971c2121a4b26892898411ad797df300ee6ca"
+      },
+      {
+        "url": "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf",
+        "sha256": "b968621d669af63bb70c7e151bd1f5706cf5826a91e00204b734a38b5327e6ac"
+      },
+      {
+        "url": "https://www.nanjing.gov.cn/msxx/202609/t20260929_5919052.html",
+        "sha256": "95380dd7fe1be18446f0982538a54c9233481159dedea90c009b95ce21916919"
+      },
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_20931264",
+        "sha256": "952248e5a3f770a2754694322a0acbbfbd0a8d4950d29be134cef1385ad73ee4"
+      },
+      {
+        "url": "https://pc.nfnews.com/35420/8221466.html",
+        "sha256": "0112d0313e71ef43dc78c3dece32af06253b612df066ca1f7235b19595818d43"
+      },
+      {
+        "url": "https://api.openstreetmap.org/api/0.6/relation/14960779/2.json",
+        "sha256": "9c61d5d490be5503cd52da70fd4bd997349bc1df8a1066161588b907bf035466"
       }
     ],
     "versioned_geometry": [

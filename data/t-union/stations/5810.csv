@@ -399,7 +399,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000700005,乐同,Letong,,,58100070,广清城际,23.4261529,113.1698218,node/9198249304,tripreader-public
 581000700006,花都,Huadu,,,58100070,广清城际,23.3798718,113.1973841,node/9198249309,tripreader-public
 581000700007,飞霞,Feixia,,,58100070,广清城际,23.7440433,113.0794097,node/9330198476,tripreader-fork
-581000700008,飞霞山,,,,58100070,广清城际,,,,tripreader-fork
+581000700008,飞霞山,Feixia Mountain Station,,,58100070,广清城际,,,,tripreader-fork
 581000700009,洲心,Zhouxin,,,58100070,广清城际,23.6953057,113.1277274,node/9330198478,tripreader-fork
 581000700010,燕湖,Yanhu,,,58100070,广清城际,23.6727957,113.0842547,node/9330198479,tripreader-fork
 581000700011,神山,Shenshan,,,58100070,广清城际,23.3317335,113.1959782,node/12690215353,tripreader-fork

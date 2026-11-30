@@ -65,6 +65,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900773600069,우리들가정의원,,,,,37.5432423134,126.9876591627,node/6929456032,molit-observations
 900773900069,해방촌오거리,,解放村オゴリ,,,37.5457029481,126.9853964787,node/9796331092,molit-observations
 900774000069,신흥교회앞,,,,,,,,molit-observations
+900774800069,후암동종점,,,,,,,,molit-observations
 900775100069,용산고,,,,,,,,molit-observations
 900776300069,녹사평역.용산구청,"Noksapyeong station, Yongsan-gu office",,,,37.5351395786,126.9871837649,node/9796331078,molit-observations
 900777600069,삼각지역,Samgakji station,三角地駅,,,37.5345065492,126.9732731006,node/9796362762,molit-observations
@@ -98,6 +99,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 901060500069,연남동주민센터,,,,,37.5640863415,126.9230681745,,molit-observations
 901063100069,망원유수지.마포구민체육센터,,,,,37.55588,126.899167,,molit-observations
 901064700069,코오롱아파트사거리,,,,,37.5636983072,126.9208510308,,molit-observations
+901065400069,망원전철역,,,,,,,,molit-observations
 901067100069,교대역5번출구,Seoul National University of Education (Line 2) Exit 5,,,,37.4937995917,127.0147370359,node/9311286018,molit-observations
 901067500069,성산초등학교,,,,,37.5542263109,126.9123428704,,molit-observations
 901068900069,서초구민체육센터,Seocho-gu Citizens Sports Center,,,,37.4983811835,126.9903056015,node/9316453840,molit-observations
@@ -109,6 +111,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 901092600069,홍대정문,,,,,37.5520039,126.923651,,korean-stations
 901093700069,합정역1번출구,,,,,37.5505859949,126.9149513563,,molit-observations
 901093800069,성서초등학교,,,,,37.5586852894,126.9128379471,,molit-observations
+901094200069,홍대정문,,,,,,,,molit-observations
 901094400069,라사라패션직업전문학교,,,,,37.5541278,126.9295117,,korean-stations
 901098200069,신한은행서교동금융센터점,,,,,37.5573853,126.9183539,,korean-stations
 901100800069,임오빌딩,,,,,37.5587705681,126.917399414,,molit-observations

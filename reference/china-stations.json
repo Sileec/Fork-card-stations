@@ -361,6 +361,31 @@
       ]
     },
     {
+      "code": "10004F0031",
+      "city_code": "1000",
+      "name": "老观里",
+      "line": "亦庄T1线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Beijing publishes the T1 terminus label. The city records that opening of this station was deferred.",
+          "field_sources": {
+            "name_en": "https://english.beijing.gov.cn/specials/cyclingroutes/route21/along/202306/t20230612_3129959.html"
+          },
+          "english_label": {
+            "value": "Laoguanli",
+            "url": "https://english.beijing.gov.cn/specials/cyclingroutes/route21/along/202306/t20230612_3129959.html"
+          },
+          "sources": [
+            "https://english.beijing.gov.cn/specials/cyclingroutes/route21/along/202306/t20230612_3129959.html",
+            "https://www.beijing.gov.cn/renwen/rwzyd/qxdw/lsychmqdd/jkqT1x/202309/t20230927_3268022.html"
+          ]
+        }
+      ]
+    },
+    {
       "code": "1000530015",
       "city_code": "1000",
       "name": "沙城",
@@ -5867,6 +5892,58 @@
       ]
     },
     {
+      "code": "301000020014",
+      "city_code": "3010",
+      "name": "兴隆大街",
+      "line": "2号线",
+      "osm_ref": "node/9164739511",
+      "latitude": "32.0173844",
+      "longitude": "118.7308601",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "XINGLONGDAJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739511",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020015",
+      "city_code": "3010",
+      "name": "集庆门大街",
+      "line": "2号线",
+      "osm_ref": "node/9164739510",
+      "latitude": "32.0301623",
+      "longitude": "118.7343538",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "JIQINGMENDAJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739510",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "301000020016",
       "city_code": "3010",
       "name": "云锦路",
@@ -6022,6 +6099,32 @@
       ]
     },
     {
+      "code": "301000020020",
+      "city_code": "3010",
+      "name": "钟灵街",
+      "line": "2号线",
+      "osm_ref": "node/9164739498",
+      "latitude": "32.0416668",
+      "longitude": "118.8638447",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "ZHONGLINGJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739498",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "301000020021",
       "city_code": "3010",
       "name": "马群",
@@ -6084,6 +6187,84 @@
       ]
     },
     {
+      "code": "301000020023",
+      "city_code": "3010",
+      "name": "仙鹤门",
+      "line": "2号线",
+      "osm_ref": "node/9164739493",
+      "latitude": "32.0872274",
+      "longitude": "118.8999035",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "XIANHEMEN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739493",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020024",
+      "city_code": "3010",
+      "name": "学则路",
+      "line": "2号线",
+      "osm_ref": "node/9164739492",
+      "latitude": "32.0936278",
+      "longitude": "118.9117845",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "XUEZELU",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739492",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020025",
+      "city_code": "3010",
+      "name": "仙林中心",
+      "line": "2号线",
+      "osm_ref": "node/9164739491",
+      "latitude": "32.1009925",
+      "longitude": "118.9253838",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "XIANLIN ZHONGXIN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739491",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "301000020026",
       "city_code": "3010",
       "name": "羊山公园",
@@ -6104,6 +6285,58 @@
           "sources": [
             "https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shizxta/202411/t20241120_5014119.html",
             "https://www.openstreetmap.org/node/9164739490"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000020027",
+      "city_code": "3010",
+      "name": "南大仙林校区",
+      "line": "2号线",
+      "osm_ref": "node/9164739489",
+      "latitude": "32.1109794",
+      "longitude": "118.9544479",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "NJU XIANLIN Campus",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164739489",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000200A1",
+      "city_code": "3010",
+      "name": "天保街",
+      "line": "2号线",
+      "osm_ref": "node/4059246651",
+      "latitude": "31.97603",
+      "longitude": "118.6761963",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "TIANBAOJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/4059246651",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
           ]
         }
       ]
@@ -6323,6 +6556,32 @@
       ]
     },
     {
+      "code": "30100004003A",
+      "city_code": "3010",
+      "name": "江心洲",
+      "line": "10号线",
+      "osm_ref": "node/9167211259",
+      "latitude": "32.0343001",
+      "longitude": "118.6987035",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "JIANGXINZHOU",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9167211259",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "30100004003C",
       "city_code": "3010",
       "name": "浦口万汇城",
@@ -6380,6 +6639,32 @@
             "https://api.openstreetmap.org/api/0.6/relation/3955387/6.json",
             "https://www.openstreetmap.org/node/9167211263",
             "https://www.openstreetmap.org/relation/3955387"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100004003E",
+      "city_code": "3010",
+      "name": "龙华路",
+      "line": "10号线",
+      "osm_ref": "node/9167211264",
+      "latitude": "32.0669159",
+      "longitude": "118.6301961",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "LONGHUALU",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9167211264",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
           ]
         }
       ]
@@ -6501,6 +6786,32 @@
             "https://api.openstreetmap.org/api/0.6/relation/11805359/4.json",
             "https://www.openstreetmap.org/node/9164878198",
             "https://www.openstreetmap.org/relation/11805359"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000600B1",
+      "city_code": "3010",
+      "name": "毛纺厂路",
+      "line": "S8线",
+      "osm_ref": "node/10064297533",
+      "latitude": "32.1366529",
+      "longitude": "118.7214178",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "MAOFANGCHANGLU",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/10064297533",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
           ]
         }
       ]
@@ -7284,6 +7595,84 @@
       ]
     },
     {
+      "code": "301000080075",
+      "city_code": "3010",
+      "name": "九华山",
+      "line": "4号线",
+      "osm_ref": "node/9164951627",
+      "latitude": "32.0594559",
+      "longitude": "118.8007151",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "JIUHUASHAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164951627",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000080077",
+      "city_code": "3010",
+      "name": "蒋王庙",
+      "line": "4号线",
+      "osm_ref": "node/9164951629",
+      "latitude": "32.0797006",
+      "longitude": "118.82605",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "JIANGWANGMIAO",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164951629",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "301000080078",
+      "city_code": "3010",
+      "name": "王家湾",
+      "line": "4号线",
+      "osm_ref": "node/9164951630",
+      "latitude": "32.0875442",
+      "longitude": "118.8331103",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "WANGJIAWAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164951630",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "301000080079",
       "city_code": "3010",
       "name": "聚宝山",
@@ -7310,6 +7699,32 @@
             "https://api.openstreetmap.org/api/0.6/relation/11749520/3.json",
             "https://www.openstreetmap.org/node/9164951631",
             "https://www.openstreetmap.org/relation/11749520"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100008007A",
+      "city_code": "3010",
+      "name": "徐庄",
+      "line": "4号线",
+      "osm_ref": "node/9164951632",
+      "latitude": "32.0874529",
+      "longitude": "118.8833105",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "XUZHUANG",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/9164951632",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
           ]
         }
       ]
@@ -7562,6 +7977,188 @@
       ]
     },
     {
+      "code": "3010000C00A4",
+      "city_code": "3010",
+      "name": "百水桥",
+      "line": "S6线",
+      "osm_ref": "node/9165103268",
+      "latitude": "32.0554877",
+      "longitude": "118.9096918",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "BAISHUIQIAO",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103268",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00A5",
+      "city_code": "3010",
+      "name": "麒麟门",
+      "line": "S6线",
+      "osm_ref": "node/9165103269",
+      "latitude": "32.0552423",
+      "longitude": "118.9227839",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "QILINMEN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103269",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00A6",
+      "city_code": "3010",
+      "name": "东郊小镇",
+      "line": "S6线",
+      "osm_ref": "node/9165103270",
+      "latitude": "32.0539037",
+      "longitude": "118.9477044",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "DONGJIAOXIAOZHEN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103270",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00A7",
+      "city_code": "3010",
+      "name": "古泉",
+      "line": "S6线",
+      "osm_ref": "node/9165103271",
+      "latitude": "32.0512972",
+      "longitude": "119.0039055",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "GUQUAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103271",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00A8",
+      "city_code": "3010",
+      "name": "南京猿人洞",
+      "line": "S6线",
+      "osm_ref": "node/9165103272",
+      "latitude": "32.0633902",
+      "longitude": "119.0469393",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "NANJINGYUANRENDONG",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103272",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00A9",
+      "city_code": "3010",
+      "name": "汤山",
+      "line": "S6线",
+      "osm_ref": "node/9165103273",
+      "latitude": "32.0500379",
+      "longitude": "119.0626857",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "TANGSHAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103273",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000C00AA",
+      "city_code": "3010",
+      "name": "泉都大街",
+      "line": "S6线",
+      "osm_ref": "node/9165103274",
+      "latitude": "32.0351254",
+      "longitude": "119.0467607",
+      "evidence": [
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "QUANDUDAJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103274",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
       "code": "3010000C00AB",
       "city_code": "3010",
       "name": "黄梅",
@@ -7589,6 +8186,21 @@
             "longitude": "https://www.openstreetmap.org/node/9165103275",
             "osm_ref": "https://www.openstreetmap.org/node/9165103275"
           }
+        },
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "HUANGMEI",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103275",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
         }
       ]
     },
@@ -7620,6 +8232,21 @@
             "longitude": "https://www.openstreetmap.org/node/9165103276",
             "osm_ref": "https://www.openstreetmap.org/node/9165103276"
           }
+        },
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "TONGSHIJIE",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103276",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
         }
       ]
     },
@@ -7651,6 +8278,21 @@
             "longitude": "https://www.openstreetmap.org/node/9165103277",
             "osm_ref": "https://www.openstreetmap.org/node/9165103277"
           }
+        },
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "HUAYANG",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103277",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
         }
       ]
     },
@@ -7682,6 +8324,21 @@
             "longitude": "https://www.openstreetmap.org/node/9165103278",
             "osm_ref": "https://www.openstreetmap.org/node/9165103278"
           }
+        },
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "CHONGMING",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103278",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
+          ]
         }
       ]
     },
@@ -7713,6 +8370,20 @@
             "longitude": "https://www.openstreetmap.org/node/9165103279",
             "osm_ref": "https://www.openstreetmap.org/node/9165103279"
           }
+        },
+        {
+          "reason": "The published bilingual S6 roster labels the existing mapped metro station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "english_label": {
+            "value": "JURONG",
+            "url": "https://www.metroman.cn/en/cities/nanjing/lines/line-s6"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/lines/line-s6",
+            "https://www.openstreetmap.org/node/9165103279"
+          ]
         }
       ]
     },
@@ -7745,6 +8416,32 @@
             "https://www.openstreetmap.org/node/8263220926",
             "https://www.openstreetmap.org/relation/15336345",
             "https://www.openstreetmap.org/relation/15336347"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3010000D00B9",
+      "city_code": "3010",
+      "name": "尧化门",
+      "line": "7号线",
+      "osm_ref": "node/8283601959",
+      "latitude": "32.1450561",
+      "longitude": "118.8734731",
+      "evidence": [
+        {
+          "reason": "The current bilingual station directory and the published bilingual rail map give the same English name.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "YAOHUAMEN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations",
+            "https://www.openstreetmap.org/node/8283601959",
+            "https://www.thenanjinger.com/wp-content/uploads/2024/07/metro-map-nanjinger-dec2024.pdf"
           ]
         }
       ]
@@ -9682,6 +10379,31 @@
             "https://www.openstreetmap.org/node/14232500151",
             "https://www.openstreetmap.org/relation/21457468",
             "https://www.openstreetmap.org/relation/21457471"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30100011010E",
+      "city_code": "3010",
+      "name": "红山新城",
+      "line": "6号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "The published station directory pairs the English label with 红山新城. The Nanjing opening notice confirms the Line 6 identity.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations/hongshanxincheng"
+          },
+          "english_label": {
+            "value": "HONGSHANXINCHENG",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations/hongshanxincheng"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/nanjing/stations/hongshanxincheng",
+            "https://www.nanjing.gov.cn/msxx/202609/t20260929_5919052.html"
           ]
         }
       ]
@@ -17298,6 +18020,81 @@
             "https://www.openstreetmap.org/node/12960771942",
             "https://www.openstreetmap.org/relation/19314267",
             "https://www.openstreetmap.org/relation/19314268"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "333000010134",
+      "city_code": "3330",
+      "name": "秀屿",
+      "line": "S1号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Trip Reader publishes this exact English label against the existing full S1 code. The station is listed as reserved.",
+          "field_sources": {
+            "name_en": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "english_label": {
+            "value": "Xiuyu",
+            "url": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "sources": [
+            "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv",
+            "https://zjnews.zjol.com.cn/zjnews/wznews/201810/t20181015_8481247_ext.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "333000010138",
+      "city_code": "3330",
+      "name": "温州火车站",
+      "line": "S1号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Trip Reader publishes this exact English label against the existing full S1 code. The station is listed as reserved.",
+          "field_sources": {
+            "name_en": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "english_label": {
+            "value": "Wenzhou Railway Station",
+            "url": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "sources": [
+            "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv",
+            "https://zjnews.zjol.com.cn/zjnews/wznews/201810/t20181015_8481247_ext.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "333000010141",
+      "city_code": "3330",
+      "name": "文昌",
+      "line": "S1号线",
+      "osm_ref": "",
+      "latitude": "",
+      "longitude": "",
+      "evidence": [
+        {
+          "reason": "Trip Reader publishes this exact English label against the existing full S1 code. The station is listed as reserved.",
+          "field_sources": {
+            "name_en": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "english_label": {
+            "value": "Wenchang",
+            "url": "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv"
+          },
+          "sources": [
+            "https://raw.githubusercontent.com/HaoTian22/tripreader-data/a64e36604de1a834d80182272726dba8408a421b/Zhejiang/Wenzhou/metro-tu.csv",
+            "https://zjnews.zjol.com.cn/zjnews/wznews/201810/t20181015_8481247_ext.shtml"
           ]
         }
       ]
@@ -29160,6 +29957,20 @@
           "sources": [
             "https://www.gdebidding.com/zbxxgg/134022.jhtml"
           ]
+        },
+        {
+          "reason": "The Greater Bay Area publication pairs the English label with 飞霞山. The project notice identifies this as a separate reserved station.",
+          "field_sources": {
+            "name_en": "https://www.cnbayarea.org.cn/english/News/content/post_1028230.html"
+          },
+          "english_label": {
+            "value": "Feixia Mountain Station",
+            "url": "https://www.cnbayarea.org.cn/english/News/content/post_1028230.html"
+          },
+          "sources": [
+            "https://www.cnbayarea.org.cn/english/News/content/post_1028230.html",
+            "https://www.gdebidding.com/zbxxgg/134022.jhtml"
+          ]
         }
       ]
     },
@@ -34446,6 +35257,49 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/9016809537/7.json",
             "https://www.openstreetmap.org/node/9016809537"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5880610011",
+      "city_code": "5880",
+      "name": "文翰湖公园",
+      "line": "南海有轨电车1号线",
+      "osm_ref": "node/9032316973",
+      "latitude": "23.0215663",
+      "longitude": "113.2304897",
+      "evidence": [
+        {
+          "reason": "The opening notice documents the full station name. The station node and its stop area identify the same Nanhai Tram Line 1 station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json"
+          },
+          "english_label": {
+            "value": "Wenhanhu Park (Ji Hua Laboratory)",
+            "url": "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+            "osm_ref": "node/9032316973",
+            "osm_version": 6,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/9032316973",
+            "osm_version": 6
+          },
+          "route_relations": [
+            13103097,
+            13103098
+          ],
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/14960779/2.json",
+            "https://m.thepaper.cn/newsDetail_forward_20931264",
+            "https://pc.nfnews.com/35420/8221466.html",
+            "https://www.openstreetmap.org/relation/13103097",
+            "https://www.openstreetmap.org/relation/13103098"
           ]
         }
       ]

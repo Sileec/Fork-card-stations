@@ -352,6 +352,30 @@
       "reason": "The corresponding station with the station suffix is explicitly on Chengdu Metro Line 13.",
       "preserve_name": true,
       "preserve_code": true
+    },
+    {
+      "city_code": "5880",
+      "code": "5880610011",
+      "native_name": "文翰湖公园",
+      "osm_ref": "node/9032316973",
+      "current_osm_name": "文翰湖公园（季华实验室）",
+      "line": "南海有轨电车1号线",
+      "stop_area_id": 14960779,
+      "route_ids": [
+        13103097,
+        13103098
+      ],
+      "sources": [
+        "https://api.openstreetmap.org/api/0.6/node/9032316973/6.json",
+        "https://api.openstreetmap.org/api/0.6/relation/14960779/2.json",
+        "https://m.thepaper.cn/newsDetail_forward_20931264",
+        "https://pc.nfnews.com/35420/8221466.html",
+        "https://www.openstreetmap.org/relation/13103097",
+        "https://www.openstreetmap.org/relation/13103098"
+      ],
+      "reason": "The opening notice documents the full station name. The station node and its stop area identify the same Nanhai Tram Line 1 station.",
+      "preserve_name": true,
+      "preserve_code": true
     }
   ]
 }
