@@ -7,6 +7,14 @@ cards to station names, lines, coordinates, and OpenStreetMap references. The
 source is plain CSV, so contributions are easy to review. A small Python compiler
 validates the CSVs and generates the files that apps load.
 
+## Weekly download
+
+[Download the latest SQLite database](https://github.com/iebb/card-stations/releases/latest/download/card-stations.sqlite.gz).
+Decompress the file and open it with SQLite. The release is a single data file
+covering every card family below. [Schema and lookup examples](SCHEMA.md#weekly-sqlite-release)
+describe how to use it. [Dated releases](https://github.com/iebb/card-stations/releases)
+are available for apps that pin a particular snapshot.
+
 ## Coverage
 
 | Card family | Station files |

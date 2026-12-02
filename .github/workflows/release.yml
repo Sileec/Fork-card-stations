@@ -1,0 +1,51 @@
+name: Release station database
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: station-database-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Publish this week's database
+        run: |
+          week=$(date -u -d "$(date -u +%F) - $(( $(date -u +%u) - 1 )) days" +%F)
+          tag="stations-$week"
+          asset=dist/card-stations.sqlite.gz
+          draft=$(gh release view "$tag" --json isDraft,targetCommitish 2>/dev/null || true)
+          if [[ -n "$draft" ]]; then
+            if [[ $(jq -r .isDraft <<< "$draft") == false ]]; then
+              echo "$tag is already published"
+              exit 0
+            fi
+            if [[ $(jq -r .targetCommitish <<< "$draft") != "$GITHUB_SHA" ]]; then
+              echo "Re-run the original workflow for the existing $tag draft."
+              exit 1
+            fi
+          fi
+
+          python3 -m scripts.build_release --output "$asset"
+          if [[ -n "$draft" ]]; then
+            gh release upload "$tag" "$asset" --clobber
+            gh release edit "$tag" --draft=false --latest
+          else
+            gh release create "$tag" "$asset" --target "$GITHUB_SHA" --latest \
+              --title "Card Stations $week" \
+              --notes "Download and decompress card-stations.sqlite.gz to read the SQLite catalog. [Schema and examples]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/SCHEMA.md#weekly-sqlite-release) · [Data sources and attribution]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/DATA_SOURCES.md)"
+          fi
