@@ -65,6 +65,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 412446800245,능안2리,,,,,,molit-observations
 412504300245,산내마을10단지정문,,,,,,molit-observations
 412536400245,서울장신대학교(마을),,,,,,molit-observations
+413502800245,판교역북편,,,,,,molit-observations
 413503200245,머내기업은행,,,,,,molit-observations
 413503600245,미금역.2001아울렛,,,,,,molit-observations
 413503700245,미금역.2001아울렛,,,,,,molit-observations
@@ -97,3 +98,4 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 419756300245,단국대정문,,,37.3233146,127.1259246,node/8892124611,molit-observations
 419893300245,단국대.치과병원,,,37.3223059,127.1255055,node/8892156224,molit-observations
 419932500245,여월휴먼시아4.5단지,,,37.5106123,126.8003667,node/12161484725,molit-observations
+419982200245,성내미육교.판교박물관,,,,,,molit-observations

@@ -3,6 +3,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4100178001FF,방화중학교,,,,,,molit-observations
 4100192001FF,원종역2번출구.오정청년공간,,,,,,molit-observations
 4100193001FF,원종역3번출구,,,37.5233333,126.8046833,,korean-stations
+4100223001FF,오정동경인OBS방송국,,,,,,molit-observations
 4100231001FF,하나은행부천도당금융센터,,,,,,molit-observations
 4100262001FF,부천교육지원청.부천세무서,,,,,,molit-observations
 4100279001FF,부천역_국민은행,,,37.4862167,126.7815333,,korean-stations
@@ -39,6 +40,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4111376001FF,화도교(중),,,,,,molit-observations
 4111695001FF,용인터미널,,,,,,molit-observations
 4112147001FF,광주터미널.참조은병원앞,,,37.4105129,127.260462,node/8735609784,molit-observations
+4113374001FF,부천IC,,,,,,molit-observations
 4113409001FF,가평역,,,37.8138199,127.5112381,node/7653926624,molit-observations
 4113807001FF,롯데몰.김포공항역,,,,,,molit-observations
 4114181001FF,가평터미널,,,37.8246462,127.5153435,node/7652139796,molit-observations

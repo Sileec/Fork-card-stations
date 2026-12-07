@@ -14,6 +14,9 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 410683600244,대화역,Daewha Station,37.6763936,126.7472004,node/9019318963,molit-observations
 410683700244,대화역,Daehwa Station,37.6762043,126.7470741,node/9019318962,molit-observations
 410685800244,롯데백화점,,,,,molit-observations
+410788500244,효행구청.분천리,,,,,molit-observations
+410788600244,분천리.효행구청,,,,,molit-observations
+410789300244,장안대후문,,,,,molit-observations
 410818400244,불암산역,,,,,molit-observations
 410819200244,롯데백화점.범계역,Beomgye Station,37.3903979,126.9501216,node/357954568,molit-observations
 411088000244,일산동부경찰서(중),,,,,molit-observations
@@ -53,6 +56,8 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 412305100244,광교푸르지오월드마크(마을),,,,,molit-observations
 412305400244,삼송역8번출구,Samsong Station Exit 8,37.6538,126.8968333,node/5289698809,korean-stations
 412383300244,신리사거리,,,,,molit-observations
+412395200244,황새말앞,,,,,molit-observations
+412395300244,황새말앞,,,,,molit-observations
 412473200244,중흥S클래스더퍼스트,,,,,molit-observations
 412570200244,대림대학교,,37.4015833,126.93155,,korean-stations
 412574900244,백마역입구,,,,,molit-observations
@@ -60,6 +65,7 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 412796300244,(임시)장짐교차로,,,,,molit-observations
 413001800244,화랑대역1번출구,,,,,molit-observations
 413003100244,불암산역,,,,,molit-observations
+413014900244,분천교회.효행구청,,,,,molit-observations
 413025500244,화성종합경기타운,,37.1363167,126.9216167,,korean-stations
 413035400244,화성중앙병원.발안초등학교,,,,,molit-observations
 413035600244,장짐교차로,,,,,molit-observations

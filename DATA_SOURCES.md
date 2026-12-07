@@ -51,9 +51,10 @@ No APK, decompiled code, card identifiers, or travel histories are distributed.
 
 Chinese map references and English labels come from city-scoped Overpass
 snapshots, the [Geofabrik China extract](https://download.geofabrik.de/asia/china.html),
-and versioned OSM objects. Published English designations from municipal
-transport sources supplement the OSM labels. Official route records verify
-cross-boundary stations in the same card-code group.
+and versioned OSM objects. Municipal transport sources and bilingual
+[MetroMan station directories](https://www.metroman.cn/en/cities) supplement
+the English labels. Official route records verify cross-boundary stations in
+the same card-code group.
 
 - [China OSM provenance](reference/china-osm.json) records source and query
   hashes, explicit line memberships, and bilingual source tags.

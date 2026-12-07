@@ -304,7 +304,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 69005032,二郎,Erlang,,,690050,环线,29.507056,106.4582276,node/10180068992,tripreader-public
 69005033,华龙,Hualong,,,690050,环线,29.4981446,106.448869,node/8420596953,tripreader-public
 69005101,跳磴,Tiaodeng,,,690051,江跳线,29.4106753,106.4347655,node/10828329835,tripreader-public
-69005102,石林寺,,,,690051,江跳线,29.4068892,106.4261057,node/9929861044,tripreader-public
+69005102,石林寺,Shilinsi,,,690051,江跳线,29.4068892,106.4261057,node/9929861044,tripreader-public
 69005103,九龙园,Jiulongyuan,,,690051,江跳线,29.4017705,106.3508837,node/9929905028,tripreader-public
 69005104,双福,Shuangfu,,,690051,江跳线,29.4013642,106.3084048,node/9929915855,tripreader-public
 69005105,享堂,Xiangtang,,,690051,江跳线,29.3843868,106.2579209,node/9929915853,tripreader-public

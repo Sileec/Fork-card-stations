@@ -34,6 +34,8 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410357500215,안양시청,,安養市庁,37.39315,126.95765,node/8894280555,molit-observations
 410366400215,인덕원역1번출구,,,37.4010498,126.9780246,node/8915942647,molit-observations
 410375600215,의왕청계영업소,,,37.3931827,127.0234139,node/8894280566,molit-observations
+410484800215,파주프리미엄아울렛후문,,,,,,molit-observations
+410484900215,파주프리미엄아울렛후문,,,,,,molit-observations
 410495200215,롯데프리미엄아울렛,,,37.7175333,126.6926667,,korean-stations
 410530100215,푸른마을4단지,,,,,,molit-observations
 410530300215,푸른마을주공5단지,,,,,,molit-observations
@@ -59,6 +61,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410838200215,동대문역.흥인지문(중),,,,,,molit-observations
 410841800215,서울역버스환승센터(6번승강장)(중),,,,,,molit-observations
 410843100215,서울시청,,,,,,molit-observations
+410843400215,명동.롯데영플라자,,,,,,molit-observations
 410843600215,남산3호터널.정화예술대학교,,,,,,molit-observations
 410845600215,명동성당,,,,,,molit-observations
 410847100215,남대문세무서.국가인권위원회,,,,,,molit-observations
@@ -77,6 +80,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411036600215,학익시장,,,,,,molit-observations
 411072500215,학익시장,,,,,,molit-observations
 411090700215,송포파출소.송포농협,"Songpo Police Box, Songpo Nonghyup",,37.6720037,126.737741,node/9073001573,molit-observations
+411158700215,홀트아동복지회,,,,,,molit-observations
 411158800215,합정역,,,,,,korean-stations
 411159500215,현대백화점,,,,,,korean-stations
 411161400215,신한은행본점,,,,,,molit-observations
@@ -101,6 +105,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411303700215,성호아파트,,,,,,molit-observations
 411330900215,송정역(중),,,,,,molit-observations
 411345500215,강동자이.프라자아파트(중),,,,,,molit-observations
+411356900215,테크노마트앞.강변역(C),,,,,,molit-observations
 411360200215,신논현역.유화빌딩,,,,,,korean-stations
 411360400215,신논현역.주류성빌딩,,,,,,molit-observations
 411365800215,장안공원,,,,,,molit-observations
@@ -190,6 +195,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 413505800215,성남외고입구,,,37.3780746,127.1017944,node/12422574404,molit-observations
 413505900215,성남외고입구,,,37.3775679,127.1021397,node/12422574405,molit-observations
 413507000215,정자역,Jeongja Station,亭子駅,37.3658194,127.1079318,node/4745209340,molit-observations
+413508000215,율동공원,,,,,,molit-observations
 415018100215,단국대학교.죽전야외음악당.성현마을2단지,,,37.3251174,127.1246569,node/8915942640,molit-observations
 415018900215,에버랜드(승차홈),,,37.2935667,127.2069833,,korean-stations
 415034300215,꽃메마을2단지,,,37.3225411,127.1202314,node/8892156226,molit-observations
@@ -217,6 +223,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 417028400215,구문천리,,,,,,molit-observations
 417054300215,발안만세시장,,,37.1333,126.9094167,node/11538300301,molit-observations
 417063700215,발안만세시장,,,37.1326551,126.9084991,node/13732284752,molit-observations
+417082400215,상기리입구,,,,,,molit-observations
 417113800215,한강로사거리,,,,,,molit-observations
 417129900215,솔터마을입구.화성파크드림,,,,,,molit-observations
 417136400215,하늘휴게소,,,,,,molit-observations
@@ -255,6 +262,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 419698400215,태성중고등학교_현대아파트,,,37.22945,127.21075,,korean-stations
 419701900215,정자역,Jeongja Station,亭子駅,37.3667148,127.108318,node/4745209339,molit-observations
 419745000215,해방촌,,,,,,molit-observations
+419745100215,국군재정관리단,,,,,,molit-observations
 419756300215,단국대정문,,,37.3233146,127.1259246,node/8892124611,molit-observations
 419774000215,전대.에버랜드역,,,,,,korean-stations
 419775100215,태전효성해링턴플레이스,,,,,,molit-observations

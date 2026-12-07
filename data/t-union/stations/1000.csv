@@ -291,7 +291,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 10000D002D,芍药居,Shaoyaoju,,,,10000D00,13号线,39.9759527,116.4297381,node/5430392913,tripreader-public
 10000D002F,光熙门,Guangximen,,,,10000D00,13号线,39.9669843,116.425641,node/6617852357,tripreader-public
 10000D0031,柳芳,Liufang,,,,10000D00,13号线,39.9568025,116.4266211,node/6617852358,tripreader-public
-10000D0033,东直门,,,,,10000D00,13号线,39.9398861,116.4281041,node/5430434767,tripreader-public
+10000D0033,东直门,Dongzhimen,,,,10000D00,13号线,39.9398861,116.4281041,node/5430434767,tripreader-public
 10000E0015,张郭庄,Zhangguozhuang,,,,10000E00,14号线,39.8567434,116.1809825,way/329393593,tripreader-public
 10000E0017,园博园,Garden Expo Park,,,,10000E00,14号线,39.8599934,116.1956719,node/5442227596,tripreader-public
 10000E0019,大瓦窑,Dawayao,,,,10000E00,14号线,39.8583275,116.2344523,node/3365609790,tripreader-public
@@ -492,7 +492,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 10005B001F,四道桥,Sidaoqiao,,,,10005B00,S1线,39.9146792,116.1277367,node/4564208745,tripreader-public
 10005B0021,金安桥,Jin'anqiao,,,金安橋,10005B00,S1线,39.9219237,116.156827,node/6172173583,tripreader-public
 10005B0023,苹果园,Pingguoyuan,,,,10005B00,S1线,39.9243597,116.1713056,node/9380332412,tripreader-public
-10005C0015,燕山,,,,,10005C00,燕房线,39.7477611,115.9521142,node/1938418680,tripreader-public
+10005C0015,燕山,Yanshan,,,,10005C00,燕房线,39.7477611,115.9521142,node/1938418680,tripreader-public
 10005C0017,房山城关,Fangshan Chengguan,,,房山城關,10005C00,燕房线,39.7046285,115.9835976,node/5402956432,tripreader-public
 10005C0019,饶乐府,Raolefu,,,,10005C00,燕房线,39.7002557,116.000048,node/7796853448,tripreader-public
 10005C001B,马各庄,Magezhuang,,,,10005C00,燕房线,39.7037753,116.0105495,node/7796839024,tripreader-public

@@ -7,6 +7,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 505020300069,봉원사입구,,,,,,,,molit-observations
 505033700069,경수중학교입구,,,,,37.543514,127.060089,,korean-stations
 505033800069,성수역2번출구,,,,,37.544268,127.057638,,korean-stations
+505043500069,성균관대정문,,,,,,,,molit-observations
 505043600069,600주년기념관,,,,,,,,molit-observations
 505049800069,잠실역2번출구,,,,,37.512089,127.101458,,korean-stations
 900009800069,광진경찰서.건국사대부중,,,,,37.5415336614,127.0836883111,,molit-observations
@@ -45,8 +46,10 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900739200069,종로사우나,,,,,37.5738011149,126.9877503526,,molit-observations
 900740700069,정독도서관,,,,,,,,molit-observations
 900741100069,인사동들머리.3.1독립선언터,,,,,,,,molit-observations
+900743800069,종각역YMCA,,,,,,,,molit-observations
 900744400069,동대문역.2번출구,,,,,37.5720494465,127.0117218002,,molit-observations
 900745500069,종로2가.탑골공원,,,,,37.571455,126.98744,,korean-stations
+900747300069,재동초등학교,,,,,,,,molit-observations
 900754700069,로미오이발클럽,,,,,37.536154,126.853115,,korean-stations
 900757800069,북촌한옥마을입구.정세권활동터,,,,,37.5812807738,126.9851687446,,korean-stations
 900759200069,해방촌오거리,,解放村オゴリ,,,37.5457299,126.9851474,node/9796362721,korean-stations

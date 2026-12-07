@@ -261,6 +261,44 @@
       ]
     },
     {
+      "code": "10000D0033",
+      "city_code": "1000",
+      "name": "东直门",
+      "line": "13号线",
+      "osm_ref": "node/5430434767",
+      "latitude": "39.9398861",
+      "longitude": "116.4281041",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 13. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10655378373/3.json"
+          },
+          "english_label": {
+            "value": "Dongzhimen",
+            "url": "https://api.openstreetmap.org/api/0.6/node/10655378373/3.json",
+            "osm_ref": "node/10655378373",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/10655378373",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10655378373/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/1667375/30.json",
+            "https://api.openstreetmap.org/api/0.6/relation/1667376/29.json",
+            "https://www.metroman.cn/en/cities/beijing/stations"
+          ],
+          "route_relations": [
+            1667375,
+            1667376
+          ]
+        }
+      ]
+    },
+    {
       "code": "10000E002D",
       "city_code": "1000",
       "name": "北京南站",
@@ -588,6 +626,35 @@
       ]
     },
     {
+      "code": "10005C0015",
+      "city_code": "1000",
+      "name": "燕山",
+      "line": "燕房线",
+      "osm_ref": "node/1938418680",
+      "latitude": "39.7477611",
+      "longitude": "115.9521142",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Yanfang Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/beijing/stations"
+          },
+          "english_label": {
+            "value": "Yanshan",
+            "url": "https://www.metroman.cn/en/cities/beijing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/1938418680",
+            "osm_version": 8
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/1938418680/8.json",
+            "https://www.metroman.cn/en/cities/beijing/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "1000620015",
       "city_code": "1000",
       "name": "东直门",
@@ -869,6 +936,35 @@
             "longitude": "https://www.openstreetmap.org/relation/2433160",
             "osm_ref": "https://www.openstreetmap.org/relation/2433160"
           }
+        }
+      ]
+    },
+    {
+      "code": "112100010016",
+      "city_code": "1121",
+      "name": "张贵庄",
+      "line": "9号线",
+      "osm_ref": "node/9274358861",
+      "latitude": "39.0956694",
+      "longitude": "117.3198062",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 9. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "english_label": {
+            "value": "ZHANGGUIZHUANG",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9274358861",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9274358861/3.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ]
         }
       ]
     },
@@ -1590,6 +1686,35 @@
       ]
     },
     {
+      "code": "112100060038",
+      "city_code": "1121",
+      "name": "洞庭路",
+      "line": "6号线",
+      "osm_ref": "node/13461612564",
+      "latitude": "39.0911868",
+      "longitude": "117.6982681",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "english_label": {
+            "value": "DONGTINGLU",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/13461612564",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13461612564/1.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "112100070011",
       "city_code": "1121",
       "name": "赛达路",
@@ -1664,6 +1789,30 @@
             "https://www.openstreetmap.org/relation/19442544",
             "https://www.openstreetmap.org/relation/19442545"
           ]
+        },
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "english_label": {
+            "value": "LUBEILU",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/13069526406",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13069526406/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442544/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442545/13.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ],
+          "route_relations": [
+            19442544,
+            19442545
+          ]
         }
       ]
     },
@@ -1696,6 +1845,30 @@
             "https://www.openstreetmap.org/node/13069526403",
             "https://www.openstreetmap.org/relation/19442544",
             "https://www.openstreetmap.org/relation/19442545"
+          ]
+        },
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "english_label": {
+            "value": "HONGYUANDAO",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/13069526403",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13069526403/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442544/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442545/13.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ],
+          "route_relations": [
+            19442544,
+            19442545
           ]
         }
       ]
@@ -1809,6 +1982,30 @@
             "https://www.openstreetmap.org/node/12070438801",
             "https://www.openstreetmap.org/relation/19442544",
             "https://www.openstreetmap.org/relation/19442545"
+          ]
+        },
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "english_label": {
+            "value": "MEIJIANGHUIZHANZHONGXINNAN",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/12070438801",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12070438801/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442544/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19442545/13.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ],
+          "route_relations": [
+            19442544,
+            19442545
           ]
         }
       ]
@@ -2176,6 +2373,44 @@
       ]
     },
     {
+      "code": "112100090001",
+      "city_code": "1121",
+      "name": "刘园",
+      "line": "1号线",
+      "osm_ref": "node/13461971296",
+      "latitude": "39.2066048",
+      "longitude": "117.1095639",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/270230517/11.json"
+          },
+          "english_label": {
+            "value": "Liuyuan",
+            "url": "https://api.openstreetmap.org/api/0.6/node/270230517/11.json",
+            "osm_ref": "node/270230517",
+            "osm_version": 11,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/270230517",
+            "osm_version": 11
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/270230517/11.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5456344/42.json",
+            "https://api.openstreetmap.org/api/0.6/relation/8489964/32.json",
+            "https://www.metroman.cn/en/cities/tianjin/stations"
+          ],
+          "route_relations": [
+            5456344,
+            8489964
+          ]
+        }
+      ]
+    },
+    {
       "code": "112100090010",
       "city_code": "1121",
       "name": "二纬路",
@@ -2326,6 +2561,111 @@
             "https://api.openstreetmap.org/api/0.6/node/13462219864/2.json",
             "https://www.openstreetmap.org/node/13462469760",
             "https://www.openstreetmap.org/relation/19820374"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2210000200F5",
+      "city_code": "2210",
+      "name": "省博物馆",
+      "line": "2号线",
+      "osm_ref": "node/11224418444",
+      "latitude": "41.6765524",
+      "longitude": "123.4520933",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "english_label": {
+            "value": "SHENGBOWUGUAN",
+            "url": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224418444",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11224418444/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5490397/31.json",
+            "https://api.openstreetmap.org/api/0.6/relation/7894588/18.json",
+            "https://www.metroman.cn/en/cities/shenyang/stations"
+          ],
+          "route_relations": [
+            5490397,
+            7894588
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2210000200F7",
+      "city_code": "2210",
+      "name": "中央公园",
+      "line": "2号线",
+      "osm_ref": "node/11224418450",
+      "latitude": "41.6641664",
+      "longitude": "123.4519297",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "english_label": {
+            "value": "ZHONGYANGGONGYUAN",
+            "url": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224418450",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11224418450/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5490397/31.json",
+            "https://api.openstreetmap.org/api/0.6/relation/7894588/18.json",
+            "https://www.metroman.cn/en/cities/shenyang/stations"
+          ],
+          "route_relations": [
+            5490397,
+            7894588
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2210000200F9",
+      "city_code": "2210",
+      "name": "创新一路",
+      "line": "2号线",
+      "osm_ref": "node/11224434151",
+      "latitude": "41.6487597",
+      "longitude": "123.451809",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "english_label": {
+            "value": "CHUANGXINYILU",
+            "url": "https://www.metroman.cn/en/cities/shenyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224434151",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11224434151/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5490397/31.json",
+            "https://api.openstreetmap.org/api/0.6/relation/7894588/18.json",
+            "https://www.metroman.cn/en/cities/shenyang/stations"
+          ],
+          "route_relations": [
+            5490397,
+            7894588
           ]
         }
       ]
@@ -2839,6 +3179,73 @@
             "longitude": "https://www.openstreetmap.org/node/3506766919",
             "osm_ref": "https://www.openstreetmap.org/node/3506766919"
           }
+        }
+      ]
+    },
+    {
+      "code": "290000110017",
+      "city_code": "2900",
+      "name": "安亭",
+      "line": "11号线",
+      "osm_ref": "node/8453216531",
+      "latitude": "31.3068068",
+      "longitude": "121.1747843",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 11. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/shanghai/stations"
+          },
+          "english_label": {
+            "value": "Anting",
+            "url": "https://www.metroman.cn/en/cities/shanghai/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8453216531",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8453216531/3.json",
+            "https://www.metroman.cn/en/cities/shanghai/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "290000110020",
+      "city_code": "2900",
+      "name": "上海赛车场",
+      "line": "11号线",
+      "osm_ref": "way/1270619366",
+      "latitude": "31.3338783",
+      "longitude": "121.2216614",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 11. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14251151025/1.json"
+          },
+          "english_label": {
+            "value": "Shanghai Circuit",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14251151025/1.json",
+            "osm_ref": "node/14251151025",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/14251151025",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14251151025/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5611110/36.json",
+            "https://api.openstreetmap.org/api/0.6/relation/5611111/34.json",
+            "https://www.metroman.cn/en/cities/shanghai/stations"
+          ],
+          "route_relations": [
+            5611110,
+            5611111
+          ]
         }
       ]
     },
@@ -10689,6 +11096,321 @@
       ]
     },
     {
+      "code": "302004001F",
+      "city_code": "3020",
+      "name": "蠡湖大桥",
+      "line": "4号线",
+      "osm_ref": "node/9287642703",
+      "latitude": "31.5240048",
+      "longitude": "120.2615064",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Lihudaqiao",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287642703",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287642703/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040020",
+      "city_code": "3020",
+      "name": "大剧院",
+      "line": "4号线",
+      "osm_ref": "node/9287642706",
+      "latitude": "31.5136862",
+      "longitude": "120.2768144",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Wuxi Grand Theater",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287642706",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287642706/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040021",
+      "city_code": "3020",
+      "name": "五湖大道",
+      "line": "4号线",
+      "osm_ref": "node/9287642704",
+      "latitude": "31.5077244",
+      "longitude": "120.2825868",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Wuhu Avenue",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287642704",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287642704/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040022",
+      "city_code": "3020",
+      "name": "周新苑",
+      "line": "4号线",
+      "osm_ref": "node/9287642701",
+      "latitude": "31.506203",
+      "longitude": "120.296795",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Zhouxinyuan",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287642701",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287642701/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040024",
+      "city_code": "3020",
+      "name": "吴都路",
+      "line": "4号线",
+      "osm_ref": "node/9287659656",
+      "latitude": "31.4852177",
+      "longitude": "120.3038362",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Wudu Road",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287659656",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287659656/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040025",
+      "city_code": "3020",
+      "name": "丰润道",
+      "line": "4号线",
+      "osm_ref": "node/9287659657",
+      "latitude": "31.4760509",
+      "longitude": "120.3108335",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Fengrun Road",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9287659657",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9287659657/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040026",
+      "city_code": "3020",
+      "name": "博览中心",
+      "line": "4号线",
+      "osm_ref": "node/8840524848",
+      "latitude": "31.4788797",
+      "longitude": "120.3210878",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 4. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "english_label": {
+            "value": "Wuxi Taihu International Expo Center",
+            "url": "https://www.metroman.cn/en/cities/wuxi/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8840524848",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8840524848/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540932/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13540933/6.json",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ],
+          "route_relations": [
+            13540932,
+            13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "303000020024",
+      "city_code": "3030",
+      "name": "奔腾大道",
+      "line": "2号线",
+      "osm_ref": "node/6838446725",
+      "latitude": "34.2967632",
+      "longitude": "117.1852988",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Bentengdadao",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6838446725",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6838446725/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30300002002A",
+      "city_code": "3030",
+      "name": "中心医院",
+      "line": "2号线",
+      "osm_ref": "node/6838446726",
+      "latitude": "34.2437137",
+      "longitude": "117.1879024",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Xuzhou Central Hospital",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6838446726",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6838446726/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
       "code": "30300002002B",
       "city_code": "3030",
       "name": "淮塔",
@@ -10715,6 +11437,251 @@
             "https://api.openstreetmap.org/api/0.6/node/13352642005/1.json",
             "https://www.openstreetmap.org/node/9006301329",
             "https://www.openstreetmap.org/relation/12904522"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30300002002E",
+      "city_code": "3030",
+      "name": "百果园",
+      "line": "2号线",
+      "osm_ref": "node/8018396578",
+      "latitude": "34.2144767",
+      "longitude": "117.2206842",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Baiguoyuan",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8018396578",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8018396578/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30300002002F",
+      "city_code": "3030",
+      "name": "拖龙山",
+      "line": "2号线",
+      "osm_ref": "node/8018396579",
+      "latitude": "34.2129039",
+      "longitude": "117.2376359",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Tuolongshan",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8018396579",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8018396579/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
+      "code": "303000020030",
+      "city_code": "3030",
+      "name": "大龙湖",
+      "line": "2号线",
+      "osm_ref": "node/6893718079",
+      "latitude": "34.2116212",
+      "longitude": "117.2591363",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Dalonghu",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6893718079",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6893718079/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
+      "code": "303000020033",
+      "city_code": "3030",
+      "name": "新元大道",
+      "line": "2号线",
+      "osm_ref": "node/8018396582",
+      "latitude": "34.2082193",
+      "longitude": "117.2966133",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Xinyuandadao",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8018396582",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8018396582/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935362/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705866/18.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705866,
+            12935362
+          ]
+        }
+      ]
+    },
+    {
+      "code": "303000030025",
+      "city_code": "3030",
+      "name": "无名山公园",
+      "line": "3号线",
+      "osm_ref": "node/6838446762",
+      "latitude": "34.1799709",
+      "longitude": "117.1689963",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Wumingshan Park",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6838446762",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6838446762/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935363/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705867/20.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705867,
+            12935363
+          ]
+        }
+      ]
+    },
+    {
+      "code": "303000030027",
+      "city_code": "3030",
+      "name": "师范大学",
+      "line": "3号线",
+      "osm_ref": "node/8022286488",
+      "latitude": "34.1954",
+      "longitude": "117.1844539",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Jiangsu Normal University",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8022286488",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8022286488/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935363/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705867/20.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705867,
+            12935363
+          ]
+        }
+      ]
+    },
+    {
+      "code": "30300003002A",
+      "city_code": "3030",
+      "name": "矿大文昌校区",
+      "line": "3号线",
+      "osm_ref": "node/6838446690",
+      "latitude": "34.2267951",
+      "longitude": "117.1900463",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "CUMT Wenchang Campus",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6838446690",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6838446690/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12935363/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/6705867/20.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            6705867,
+            12935363
           ]
         }
       ]
@@ -11099,6 +12066,30 @@
             "https://www.openstreetmap.org/relation/12108850",
             "https://www.openstreetmap.org/relation/19656186"
           ]
+        },
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "english_label": {
+            "value": "Lishuilu",
+            "url": "https://www.metroman.cn/en/cities/xuzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8270403747",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8270403747/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12108850/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/19656186/4.json",
+            "https://www.metroman.cn/en/cities/xuzhou/stations"
+          ],
+          "route_relations": [
+            12108850,
+            19656186
+          ]
         }
       ]
     },
@@ -11384,6 +12375,41 @@
       ]
     },
     {
+      "code": "30400118",
+      "city_code": "3040",
+      "name": "常州火车站",
+      "line": "1号线",
+      "osm_ref": "way/717851976",
+      "latitude": "31.7888589",
+      "longitude": "119.969498",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/changzhou/stations"
+          },
+          "english_label": {
+            "value": "Changzhou Railway Station",
+            "url": "https://www.metroman.cn/en/cities/changzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "way/717851976",
+            "osm_version": 8
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/10149400/24.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10164420/17.json",
+            "https://api.openstreetmap.org/api/0.6/way/717851976/8.json",
+            "https://www.metroman.cn/en/cities/changzhou/stations"
+          ],
+          "route_relations": [
+            10149400,
+            10164420
+          ]
+        }
+      ]
+    },
+    {
       "code": "305000020045",
       "city_code": "3050",
       "name": "阳澄湖中路",
@@ -11448,6 +12474,630 @@
       ]
     },
     {
+      "code": "305000060022",
+      "city_code": "3050",
+      "name": "保丰",
+      "line": "6号线",
+      "osm_ref": "node/12022610594",
+      "latitude": "31.3678051",
+      "longitude": "120.5310702",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Baofeng",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/12022610594",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12022610594/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060023",
+      "city_code": "3050",
+      "name": "富强",
+      "line": "6号线",
+      "osm_ref": "node/6172569922",
+      "latitude": "31.3587254",
+      "longitude": "120.5400007",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Fuqiang",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569922",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569922/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060024",
+      "city_code": "3050",
+      "name": "长泾",
+      "line": "6号线",
+      "osm_ref": "node/12080252737",
+      "latitude": "31.3498172",
+      "longitude": "120.5501055",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Changjing",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/12080252737",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12080252737/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060026",
+      "city_code": "3050",
+      "name": "金鸡墩",
+      "line": "6号线",
+      "osm_ref": "node/12074652910",
+      "latitude": "31.335808",
+      "longitude": "120.5631588",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Jinjidun",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/12074652910",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12074652910/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060028",
+      "city_code": "3050",
+      "name": "青山桥浜",
+      "line": "6号线",
+      "osm_ref": "node/6172569927",
+      "latitude": "31.3344475",
+      "longitude": "120.5832068",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Qingshanqiaobang",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569927",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569927/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060033",
+      "city_code": "3050",
+      "name": "拙政园苏博",
+      "line": "6号线",
+      "osm_ref": "node/6172569930",
+      "latitude": "31.3246209",
+      "longitude": "120.6229829",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Humble Administrator's Garden Suzhou Museum",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569930",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569930/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060034",
+      "city_code": "3050",
+      "name": "悬桥巷",
+      "line": "6号线",
+      "osm_ref": "node/6172569931",
+      "latitude": "31.3164418",
+      "longitude": "120.6249365",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Xuanqiaoxiang",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569931",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569931/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060036",
+      "city_code": "3050",
+      "name": "望星桥苏大",
+      "line": "6号线",
+      "osm_ref": "node/12074652901",
+      "latitude": "31.3046366",
+      "longitude": "120.6313688",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Wangxingqiao Soochow University",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/12074652901",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12074652901/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060038",
+      "city_code": "3050",
+      "name": "惹云桥",
+      "line": "6号线",
+      "osm_ref": "node/6172569934",
+      "latitude": "31.3082373",
+      "longitude": "120.6584866",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Reyunqiao",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569934",
+            "osm_version": 7
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569934/7.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000060044",
+      "city_code": "3050",
+      "name": "儿童医院总院",
+      "line": "6号线",
+      "osm_ref": "node/6172569938",
+      "latitude": "31.3108711",
+      "longitude": "120.7515447",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 6. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Children's Hospital",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569938",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569938/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876036/16.json",
+            "https://api.openstreetmap.org/api/0.6/relation/17876039/15.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            17876036,
+            17876039
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070042",
+      "city_code": "3050",
+      "name": "常楼",
+      "line": "",
+      "osm_ref": "node/7099222620",
+      "latitude": "31.413859",
+      "longitude": "120.6490033",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Changlou",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222620",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222620/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070044",
+      "city_code": "3050",
+      "name": "蠡塘河路",
+      "line": "",
+      "osm_ref": "node/7099222616",
+      "latitude": "31.3917539",
+      "longitude": "120.640327",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Litanghelu",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222616",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222616/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070045",
+      "city_code": "3050",
+      "name": "春申湖东路",
+      "line": "",
+      "osm_ref": "node/7099222615",
+      "latitude": "31.3834708",
+      "longitude": "120.6407866",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Chunshenhudonglu",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222615",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222615/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070046",
+      "city_code": "3050",
+      "name": "华元路东",
+      "line": "",
+      "osm_ref": "node/7099222614",
+      "latitude": "31.3780025",
+      "longitude": "120.6417669",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Huayuanlu East",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222614",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222614/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070049",
+      "city_code": "3050",
+      "name": "板泾",
+      "line": "",
+      "osm_ref": "node/6898474812",
+      "latitude": "31.3427091",
+      "longitude": "120.6521201",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Banjing",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6898474812",
+            "osm_version": 7
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6898474812/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070050",
+      "city_code": "3050",
+      "name": "洋泾",
+      "line": "",
+      "osm_ref": "node/7099222610",
+      "latitude": "31.3360698",
+      "longitude": "120.6529952",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Yangjing",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222610",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222610/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070051",
+      "city_code": "3050",
+      "name": "积翠桥",
+      "line": "",
+      "osm_ref": "node/7099222609",
+      "latitude": "31.3219177",
+      "longitude": "120.6565394",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Jicuiqiao",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222609",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222609/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070053",
+      "city_code": "3050",
+      "name": "惹云桥",
+      "line": "",
+      "osm_ref": "node/6172569934",
+      "latitude": "31.3082373",
+      "longitude": "120.6584866",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Reyunqiao",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6172569934",
+            "osm_version": 7
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6172569934/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
       "code": "305000070055",
       "city_code": "3050",
       "name": "蒌葑",
@@ -11498,6 +13148,146 @@
             "longitude": "https://www.openstreetmap.org/node/6898474858",
             "osm_ref": "https://www.openstreetmap.org/node/6898474858"
           }
+        }
+      ]
+    },
+    {
+      "code": "305000070058",
+      "city_code": "3050",
+      "name": "林家潭",
+      "line": "",
+      "osm_ref": "node/7099222595",
+      "latitude": "31.2591061",
+      "longitude": "120.6700069",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Linjiatan",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222595",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222595/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070060",
+      "city_code": "3050",
+      "name": "尹山",
+      "line": "",
+      "osm_ref": "node/6898436238",
+      "latitude": "31.2436323",
+      "longitude": "120.6626838",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Yinshan",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/6898436238",
+            "osm_version": 8
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6898436238/8.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070061",
+      "city_code": "3050",
+      "name": "金家桥南",
+      "line": "",
+      "osm_ref": "node/7099222589",
+      "latitude": "31.2435708",
+      "longitude": "120.6417678",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Jinjiaqiao South",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222589",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222589/6.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
+        }
+      ]
+    },
+    {
+      "code": "305000070062",
+      "city_code": "3050",
+      "name": "枫津路",
+      "line": "",
+      "osm_ref": "node/7099222588",
+      "latitude": "31.2454024",
+      "longitude": "120.6329771",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 7. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "english_label": {
+            "value": "Fengjinlu",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7099222588",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7099222588/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356557/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/18356558/5.json",
+            "https://www.metroman.cn/en/cities/suzhou/stations"
+          ],
+          "route_relations": [
+            18356557,
+            18356558
+          ]
         }
       ]
     },
@@ -12549,6 +14339,35 @@
       ]
     },
     {
+      "code": "331000030044",
+      "city_code": "3310",
+      "name": "星桥",
+      "line": "3号线",
+      "osm_ref": "node/5578481526",
+      "latitude": "30.4190955",
+      "longitude": "120.243181",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "english_label": {
+            "value": "Xingqiao",
+            "url": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/5578481526",
+            "osm_version": 7
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/5578481526/7.json",
+            "https://www.metroman.cn/en/cities/hangzhou/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "331000050017",
       "city_code": "3310",
       "name": "香积寺路",
@@ -12585,6 +14404,64 @@
       ]
     },
     {
+      "code": "331000090052",
+      "city_code": "3310",
+      "name": "乔司",
+      "line": "9号线",
+      "osm_ref": "node/3196681654",
+      "latitude": "30.3779079",
+      "longitude": "120.2613617",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 9. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "english_label": {
+            "value": "Qiaosi",
+            "url": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/3196681654",
+            "osm_version": 6
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/3196681654/6.json",
+            "https://www.metroman.cn/en/cities/hangzhou/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "331000090056",
+      "city_code": "3310",
+      "name": "临平",
+      "line": "9号线",
+      "osm_ref": "node/7357921368",
+      "latitude": "30.4133466",
+      "longitude": "120.2909655",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 9. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "english_label": {
+            "value": "Linping",
+            "url": "https://www.metroman.cn/en/cities/hangzhou/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7357921368",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7357921368/3.json",
+            "https://www.metroman.cn/en/cities/hangzhou/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "332000010011",
       "city_code": "3320",
       "name": "东门口",
@@ -12613,6 +14490,64 @@
             "longitude": "https://www.openstreetmap.org/node/5325681121",
             "osm_ref": "https://www.openstreetmap.org/node/5325681121"
           }
+        }
+      ]
+    },
+    {
+      "code": "332000010023",
+      "city_code": "3320",
+      "name": "宝幢",
+      "line": "1号线",
+      "osm_ref": "node/7687024678",
+      "latitude": "29.8413233",
+      "longitude": "121.7155176",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "english_label": {
+            "value": "Baozhuang",
+            "url": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7687024678",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7687024678/1.json",
+            "https://www.metroman.cn/en/cities/ningbo/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "332000010025",
+      "city_code": "3320",
+      "name": "大碶",
+      "line": "1号线",
+      "osm_ref": "node/7687024679",
+      "latitude": "29.8798438",
+      "longitude": "121.8101674",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "english_label": {
+            "value": "Daqi",
+            "url": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7687024679",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7687024679/1.json",
+            "https://www.metroman.cn/en/cities/ningbo/stations"
+          ]
         }
       ]
     },
@@ -15333,6 +17268,64 @@
             "longitude": "https://www.openstreetmap.org/node/5325681121",
             "osm_ref": "https://www.openstreetmap.org/node/5325681121"
           }
+        }
+      ]
+    },
+    {
+      "code": "33200123",
+      "city_code": "3320",
+      "name": "宝幢",
+      "line": "1号线",
+      "osm_ref": "node/7687024678",
+      "latitude": "29.8413233",
+      "longitude": "121.7155176",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "english_label": {
+            "value": "Baozhuang",
+            "url": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7687024678",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7687024678/1.json",
+            "https://www.metroman.cn/en/cities/ningbo/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "33200125",
+      "city_code": "3320",
+      "name": "大碶",
+      "line": "1号线",
+      "osm_ref": "node/7687024679",
+      "latitude": "29.8798438",
+      "longitude": "121.8101674",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "english_label": {
+            "value": "Daqi",
+            "url": "https://www.metroman.cn/en/cities/ningbo/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7687024679",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7687024679/1.json",
+            "https://www.metroman.cn/en/cities/ningbo/stations"
+          ]
         }
       ]
     },
@@ -18666,6 +20659,111 @@
       ]
     },
     {
+      "code": "3750000E00C7",
+      "city_code": "3750",
+      "name": "花博园",
+      "line": "",
+      "osm_ref": "node/8957895490",
+      "latitude": "32.238504",
+      "longitude": "118.2978674",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Nanjing-Chuzhou Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "HUABOYUAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8957895490",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8957895490/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804056/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804057/11.json",
+            "https://www.metroman.cn/en/cities/nanjing/stations"
+          ],
+          "route_relations": [
+            15804056,
+            15804057
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3750000E00C8",
+      "city_code": "3750",
+      "name": "琅琊山",
+      "line": "",
+      "osm_ref": "node/9570091047",
+      "latitude": "32.2557154",
+      "longitude": "118.3030111",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Nanjing-Chuzhou Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "LANGYASHAN",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9570091047",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9570091047/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804056/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804057/11.json",
+            "https://www.metroman.cn/en/cities/nanjing/stations"
+          ],
+          "route_relations": [
+            15804056,
+            15804057
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3750000E00C9",
+      "city_code": "3750",
+      "name": "滁州政务中心",
+      "line": "",
+      "osm_ref": "node/9570091046",
+      "latitude": "32.2557009",
+      "longitude": "118.3307334",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Nanjing-Chuzhou Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "Chuzhou Government Affairs Center",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9570091046",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9570091046/4.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804056/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804057/11.json",
+            "https://www.metroman.cn/en/cities/nanjing/stations"
+          ],
+          "route_relations": [
+            15804056,
+            15804057
+          ]
+        }
+      ]
+    },
+    {
       "code": "3750000E00CB",
       "city_code": "3750",
       "name": "苏滁商务中心",
@@ -18689,6 +20787,41 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/8241001257/7.json",
             "https://www.openstreetmap.org/node/8241001257"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3750000E00CC",
+      "city_code": "3750",
+      "name": "大王郢",
+      "line": "",
+      "osm_ref": "node/8395851375",
+      "latitude": "32.3097217",
+      "longitude": "118.3858849",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Nanjing-Chuzhou Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "english_label": {
+            "value": "DAWANGYING",
+            "url": "https://www.metroman.cn/en/cities/nanjing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8395851375",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8395851375/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804056/10.json",
+            "https://api.openstreetmap.org/api/0.6/relation/15804057/11.json",
+            "https://www.metroman.cn/en/cities/nanjing/stations"
+          ],
+          "route_relations": [
+            15804056,
+            15804057
           ]
         }
       ]
@@ -19303,6 +21436,35 @@
             "https://epaper.jxxw.com.cn/resfile/2024-11-07/07/jxrb-20241107-007.pdf"
           ],
           "coordinate_source": "live primary OSM station node"
+        }
+      ]
+    },
+    {
+      "code": "421000020222",
+      "city_code": "4210",
+      "name": "生米",
+      "line": "2号线",
+      "osm_ref": "node/2280772560",
+      "latitude": "28.5841305",
+      "longitude": "115.7227346",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/nanchang/stations"
+          },
+          "english_label": {
+            "value": "Shengmi",
+            "url": "https://www.metroman.cn/en/cities/nanchang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/2280772560",
+            "osm_version": 8
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/2280772560/8.json",
+            "https://www.metroman.cn/en/cities/nanchang/stations"
+          ]
         }
       ]
     },
@@ -23840,6 +26002,30 @@
             "https://www.openstreetmap.org/relation/13068448",
             "https://www.openstreetmap.org/relation/13068449"
           ]
+        },
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 8. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/qingdao/stations"
+          },
+          "english_label": {
+            "value": "Fitness Center (Hongdao International Convention & Exhibition Center)",
+            "url": "https://www.metroman.cn/en/cities/qingdao/stations"
+          },
+          "station_identity": {
+            "osm_ref": "relation/13068397",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/13068397/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13068448/14.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13068449/14.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            13068448,
+            13068449
+          ]
         }
       ]
     },
@@ -23923,6 +26109,44 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/8253269143/5.json",
             "https://www.openstreetmap.org/node/8253269143"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520080036",
+      "city_code": "4520",
+      "name": "胶东",
+      "line": "8号线",
+      "osm_ref": "node/8989665704",
+      "latitude": "36.3133445",
+      "longitude": "120.112078",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 8. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/739809097/3.json"
+          },
+          "english_label": {
+            "value": "Jiaodong",
+            "url": "https://api.openstreetmap.org/api/0.6/way/739809097/3.json",
+            "osm_ref": "way/739809097",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "way/739809097",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/13068448/14.json",
+            "https://api.openstreetmap.org/api/0.6/relation/13068449/14.json",
+            "https://api.openstreetmap.org/api/0.6/way/739809097/3.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            13068448,
+            13068449
           ]
         }
       ]
@@ -24404,6 +26628,234 @@
       ]
     },
     {
+      "code": "4520110036",
+      "city_code": "4520",
+      "name": "水泊",
+      "line": "11号线",
+      "osm_ref": "node/13628962590",
+      "latitude": "36.4051269",
+      "longitude": "120.6750137",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/857129321/4.json"
+          },
+          "english_label": {
+            "value": "Shuipo",
+            "url": "https://api.openstreetmap.org/api/0.6/way/857129321/4.json",
+            "osm_ref": "way/857129321",
+            "osm_version": 4,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "way/857129321",
+            "osm_version": 4
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://api.openstreetmap.org/api/0.6/way/857129321/4.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520110037",
+      "city_code": "4520",
+      "name": "博览中心",
+      "line": "11号线",
+      "osm_ref": "node/13627019965",
+      "latitude": "36.4208971",
+      "longitude": "120.6996892",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14066156267/1.json"
+          },
+          "english_label": {
+            "value": "Expo Center",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14066156267/1.json",
+            "osm_ref": "node/14066156267",
+            "osm_version": 1,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/14066156267",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14066156267/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520110038",
+      "city_code": "4520",
+      "name": "温泉东",
+      "line": "11号线",
+      "osm_ref": "node/13628962588",
+      "latitude": "36.4441344",
+      "longitude": "120.6981106",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/857129312/2.json"
+          },
+          "english_label": {
+            "value": "Wenquan East",
+            "url": "https://api.openstreetmap.org/api/0.6/way/857129312/2.json",
+            "osm_ref": "way/857129312",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "way/857129312",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://api.openstreetmap.org/api/0.6/way/857129312/2.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520110039",
+      "city_code": "4520",
+      "name": "皋虞",
+      "line": "11号线",
+      "osm_ref": "node/13628994905",
+      "latitude": "36.4638636",
+      "longitude": "120.7060343",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/857129313/2.json"
+          },
+          "english_label": {
+            "value": "Gaoyu",
+            "url": "https://api.openstreetmap.org/api/0.6/way/857129313/2.json",
+            "osm_ref": "way/857129313",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "way/857129313",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://api.openstreetmap.org/api/0.6/way/857129313/2.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520110040",
+      "city_code": "4520",
+      "name": "臧村",
+      "line": "11号线",
+      "osm_ref": "node/9450007158",
+      "latitude": "36.4677217",
+      "longitude": "120.7278411",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/857129316/3.json"
+          },
+          "english_label": {
+            "value": "Zangcun",
+            "url": "https://api.openstreetmap.org/api/0.6/way/857129316/3.json",
+            "osm_ref": "way/857129316",
+            "osm_version": 3,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "way/857129316",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://api.openstreetmap.org/api/0.6/way/857129316/3.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4520110041",
+      "city_code": "4520",
+      "name": "钱谷山",
+      "line": "11号线",
+      "osm_ref": "node/9450007163",
+      "latitude": "36.4788575",
+      "longitude": "120.7555832",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Oceantec Valley Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14385636400/2.json"
+          },
+          "english_label": {
+            "value": "Qiangu Mountain",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14385636400/2.json",
+            "osm_ref": "node/14385636400",
+            "osm_version": 2,
+            "tag": "name:en"
+          },
+          "station_identity": {
+            "osm_ref": "node/14385636400",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14385636400/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467351/15.json",
+            "https://api.openstreetmap.org/api/0.6/relation/10467352/10.json",
+            "https://www.metroman.cn/en/cities/qingdao/stations"
+          ],
+          "route_relations": [
+            10467351,
+            10467352
+          ]
+        }
+      ]
+    },
+    {
       "code": "4520110042",
       "city_code": "4520",
       "name": "鳌山湾",
@@ -24459,6 +26911,111 @@
             "longitude": "https://www.openstreetmap.org/relation/13724104",
             "osm_ref": "https://www.openstreetmap.org/relation/13724104"
           }
+        }
+      ]
+    },
+    {
+      "code": "4930010004",
+      "city_code": "4930",
+      "name": "武汉路",
+      "line": "1号线",
+      "osm_ref": "node/8985401527",
+      "latitude": "34.6705015",
+      "longitude": "112.3612635",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "english_label": {
+            "value": "Wuhan Road",
+            "url": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8985401527",
+            "osm_version": 1
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8985401527/1.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12542585/11.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12942002/7.json",
+            "https://www.metroman.cn/en/cities/luoyang/stations"
+          ],
+          "route_relations": [
+            12542585,
+            12942002
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4930010005",
+      "city_code": "4930",
+      "name": "长安路",
+      "line": "1号线",
+      "osm_ref": "node/8985401528",
+      "latitude": "34.6635278",
+      "longitude": "112.3699449",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "english_label": {
+            "value": "Chang'an Road",
+            "url": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8985401528",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8985401528/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12542585/11.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12942002/7.json",
+            "https://www.metroman.cn/en/cities/luoyang/stations"
+          ],
+          "route_relations": [
+            12542585,
+            12942002
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4930010007",
+      "city_code": "4930",
+      "name": "牡丹广场",
+      "line": "1号线",
+      "osm_ref": "node/8985401530",
+      "latitude": "34.6575696",
+      "longitude": "112.3908808",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 1. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "english_label": {
+            "value": "Peony Square",
+            "url": "https://www.metroman.cn/en/cities/luoyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8985401530",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8985401530/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12542585/11.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12942002/7.json",
+            "https://www.metroman.cn/en/cities/luoyang/stations"
+          ],
+          "route_relations": [
+            12542585,
+            12942002
+          ]
         }
       ]
     },
@@ -27073,6 +29630,76 @@
             "https://www.openstreetmap.org/node/11454613204",
             "https://www.openstreetmap.org/relation/16890959",
             "https://www.openstreetmap.org/relation/16890960"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "551003000309",
+      "city_code": "5510",
+      "name": "东塘",
+      "line": "3号线",
+      "osm_ref": "node/7666452144",
+      "latitude": "28.172955",
+      "longitude": "112.988077",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/changsha/stations"
+          },
+          "english_label": {
+            "value": "Dongtang",
+            "url": "https://www.metroman.cn/en/cities/changsha/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7666452144",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7666452144/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/11257187/13.json",
+            "https://api.openstreetmap.org/api/0.6/relation/11257189/18.json",
+            "https://www.metroman.cn/en/cities/changsha/stations"
+          ],
+          "route_relations": [
+            11257187,
+            11257189
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5510030009",
+      "city_code": "5510",
+      "name": "东塘",
+      "line": "3号线",
+      "osm_ref": "node/7666452144",
+      "latitude": "28.172955",
+      "longitude": "112.988077",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 3. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/changsha/stations"
+          },
+          "english_label": {
+            "value": "Dongtang",
+            "url": "https://www.metroman.cn/en/cities/changsha/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/7666452144",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7666452144/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/11257187/13.json",
+            "https://api.openstreetmap.org/api/0.6/relation/11257189/18.json",
+            "https://www.metroman.cn/en/cities/changsha/stations"
+          ],
+          "route_relations": [
+            11257187,
+            11257189
           ]
         }
       ]
@@ -49912,6 +52539,35 @@
       ]
     },
     {
+      "code": "69005102",
+      "city_code": "6900",
+      "name": "石林寺",
+      "line": "江跳线",
+      "osm_ref": "node/9929861044",
+      "latitude": "29.4068892",
+      "longitude": "106.4261057",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Jiangtiao Line. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/chongqing/stations"
+          },
+          "english_label": {
+            "value": "Shilinsi",
+            "url": "https://www.metroman.cn/en/cities/chongqing/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/9929861044",
+            "osm_version": 8
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/9929861044/8.json",
+            "https://www.metroman.cn/en/cities/chongqing/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "70100116",
       "city_code": "7010",
       "name": "喷水池",
@@ -49938,6 +52594,286 @@
             "https://api.openstreetmap.org/api/0.6/node/11067514704/2.json",
             "https://www.openstreetmap.org/node/8676808954",
             "https://www.openstreetmap.org/relation/13310095"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100203",
+      "city_code": "7010",
+      "name": "云峰大道",
+      "line": "2号线",
+      "osm_ref": "node/8711080924",
+      "latitude": "26.681689",
+      "longitude": "106.6214587",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Yunfeng Avenue",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8711080924",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8711080924/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100210",
+      "city_code": "7010",
+      "name": "金阳医院",
+      "line": "2号线",
+      "osm_ref": "node/8711075956",
+      "latitude": "26.6155144",
+      "longitude": "106.6176951",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Jinyang Hospital",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8711075956",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8711075956/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100211",
+      "city_code": "7010",
+      "name": "金阳南路",
+      "line": "2号线",
+      "osm_ref": "node/4656392931",
+      "latitude": "26.606332",
+      "longitude": "106.6162485",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "South Jinyang Road",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/4656392931",
+            "osm_version": 3
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4656392931/3.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100212",
+      "city_code": "7010",
+      "name": "茶园",
+      "line": "2号线",
+      "osm_ref": "node/4656392932",
+      "latitude": "26.600467",
+      "longitude": "106.6202948",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Chayuan",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/4656392932",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4656392932/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100213",
+      "city_code": "7010",
+      "name": "百花大道",
+      "line": "2号线",
+      "osm_ref": "node/8711051409",
+      "latitude": "26.5933495",
+      "longitude": "106.6330484",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Baihua Avenue",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8711051409",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8711051409/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100215",
+      "city_code": "7010",
+      "name": "北京西路",
+      "line": "2号线",
+      "osm_ref": "node/8711051413",
+      "latitude": "26.596218",
+      "longitude": "106.6566007",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "West Beijing Road",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8711051413",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8711051413/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100216",
+      "city_code": "7010",
+      "name": "改茶路",
+      "line": "2号线",
+      "osm_ref": "node/8711051408",
+      "latitude": "26.5875041",
+      "longitude": "106.6638026",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Gaicha Road",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8711051408",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8711051408/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100217",
+      "city_code": "7010",
+      "name": "黔春路",
+      "line": "2号线",
+      "osm_ref": "node/4656392937",
+      "latitude": "26.5843421",
+      "longitude": "106.6764306",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "Qianchun Road",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/4656392937",
+            "osm_version": 5
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4656392937/5.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
           ]
         }
       ]
@@ -50031,6 +52967,41 @@
             "https://api.openstreetmap.org/api/0.6/node/4656392941/4.json",
             "https://www.openstreetmap.org/node/8676838637",
             "https://www.openstreetmap.org/relation/13320308"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "70100223",
+      "city_code": "7010",
+      "name": "宝山南路",
+      "line": "2号线",
+      "osm_ref": "node/8676796685",
+      "latitude": "26.5739695",
+      "longitude": "106.7252626",
+      "evidence": [
+        {
+          "reason": "The bilingual city station directory lists the exact Chinese name on Line 2. OpenStreetMap identifies the corresponding station.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "english_label": {
+            "value": "South Baoshan Road",
+            "url": "https://www.metroman.cn/en/cities/guiyang/stations"
+          },
+          "station_identity": {
+            "osm_ref": "node/8676796685",
+            "osm_version": 2
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8676796685/2.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791162/7.json",
+            "https://api.openstreetmap.org/api/0.6/relation/12791163/8.json",
+            "https://www.metroman.cn/en/cities/guiyang/stations"
+          ],
+          "route_relations": [
+            12791162,
+            12791163
           ]
         }
       ]

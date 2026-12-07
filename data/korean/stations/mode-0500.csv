@@ -1,5 +1,9 @@
 code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,data_source
+4100018001F4,원동초교.제일교회앞,,,,,,,,,molit-observations
+4100019001F4,원동초교.제일교회앞,,,,,,,,,molit-observations
 4100021001F4,오산역e-편한세상1단지아파트,,,,,,,,,molit-observations
+4100022001F4,오산역.오산터미널,,,,,,,,,molit-observations
+4100042001F4,오산역환승센터1층(1승강장),,,,,,,,,molit-observations
 4100061001F4,호계사거리.호계전통시장.윌스기념병원,,,,,,,,,molit-observations
 4100086001F4,한마음외과,,,,,,37.2547737,127.0208974,node/9362984556,molit-observations
 4100107001F4,수목원.종점,,,,,,,,,molit-observations
@@ -12,6 +16,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4100461001F4,금광1.2동행정복지센터.중원어린이도서관,,,,,,,,,molit-observations
 4100462001F4,금광1.2동행정복지센터.중원어린이도서관,,,,,,,,,molit-observations
 4100524001F4,남한산성입구역.법원검찰청,,,,,,,,,molit-observations
+4100531001F4,을지대학교,,,,,,,,,molit-observations
 4100537001F4,더블트리바이힐튼호텔.한국잡월드,,,,,,,,,molit-observations
 4100576001F4,이매촌한신.서현역.AK프라자,Imaechonhansin,,,,,37.3884265,127.1245819,node/357957598,molit-observations
 4100577001F4,이매촌한신.서현역.AK프라자,,,,,,,,,molit-observations
@@ -77,6 +82,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4102993001F4,선단1통.대진대학교,,,,,,,,,molit-observations
 4102994001F4,선단1통.대진대학교,,,,,,,,,molit-observations
 4103001001F4,주공2단지석향마을,,,,,,,,,molit-observations
+4103002001F4,주공2단지석향마을,,,,,,,,,molit-observations
 4103003001F4,송우리터미널,,,,,,,,,molit-observations
 4103004001F4,송우리터미널,,,,,,37.8294667,127.14795,,korean-stations
 4103005001F4,송우6리시장앞,,,,,,,,,molit-observations
@@ -124,6 +130,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4105298001F4,한양대입구,,,,,,,,,molit-observations
 4105385001F4,적성우체국,,,,,,,,,molit-observations
 4105394001F4,감악산출렁다리입구,,,,,,37.9395,126.9443333,,korean-stations
+4105464001F4,우리은행.덕계고등학교,,,,,,,,,molit-observations
 4105478001F4,양주역,,,,,,,,,molit-observations
 4105531001F4,대원여객,,,,,,37.7532,127.0435167,,korean-stations
 4105538001F4,의정부부대찌개거리.중앙역,,,,,,,,,molit-observations
@@ -164,17 +171,21 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4106936001F4,신장육교,,,,,,,,,molit-observations
 4106937001F4,신장육교,,,,,,,,,molit-observations
 4106938001F4,송탄클래시아,,,,,,,,,molit-observations
+4106939001F4,송탄클래시아,,,,,,,,,molit-observations
 4106940001F4,복창육교,,,,,,,,,molit-observations
 4106941001F4,복창육교,,,,,,,,,molit-observations
 4106945001F4,서정더샵아파트.힐스테이트평택더퍼스트,,,,,,,,,molit-observations
 4106946001F4,경기평택교육도서관,,,,,,,,,molit-observations
 4106950001F4,송탄출장소,,,,,,,,,molit-observations
 4106971001F4,송탄공단입구,,,,,,,,,molit-observations
+4106973001F4,고덕아이파크,,,,,,,,,molit-observations
 4107033001F4,평택지제역,,,,,,,,,molit-observations
+4107035001F4,고덕아이파크,,,,,,,,,molit-observations
 4107044001F4,서정동주민센터,,,,,,,,,molit-observations
 4107046001F4,영동빌라,,,,,,,,,molit-observations
 4107047001F4,영동빌라,,,,,,,,,molit-observations
 4107050001F4,송탄소방서,,,,,,,,,molit-observations
+4107054001F4,진사리입구.푸르지오2차후문,,,,,,,,,molit-observations
 4107085001F4,팽성미곡종합처리장,,,,,,,,,molit-observations
 4107102001F4,농성,,,,,,,,,molit-observations
 4107104001F4,K-6구정문,Bus Stop (20),,,,,36.9590524,127.0430153,node/4933481021,molit-observations
@@ -187,6 +198,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4107489001F4,진사리입구,,,,,,,,,molit-observations
 4107928001F4,매산시장,,,,,,37.2673365,127.0033445,node/6286182952,molit-observations
 4107929001F4,세무서_신용회복위원회,,,,,,37.2689333,127.0070167,node/6286182953,korean-stations
+4107930001F4,세무서.신용회복위원회,,,,,,,,,molit-observations
 4107935001F4,팔달문,Paldalmun Gate,八達門,,,,37.27735,127.0162167,node/9360442450,korean-stations
 4107936001F4,팔달문,,,,,,,,,molit-observations
 4107937001F4,팔달구청.화성행궁.수원성지,,,,,,37.2837781,127.0162869,node/9360442460,molit-observations
@@ -201,6 +213,8 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4108111001F4,남수원초등학교,,,,,,37.2508202,127.0164448,node/9366364062,molit-observations
 4108137001F4,만석공원_정자초교_벽산아파트,,,,,,37.2995,126.9967,,korean-stations
 4108192001F4,롯데백화점.범계역,,,,,,,,,molit-observations
+4108216001F4,영통역6번출구.영덕고등학교,,,,,,,,,molit-observations
+4108231001F4,경희대학교,,,,,,,,,molit-observations
 4108256001F4,망우역.망우지구대(중),,,,,,,,,molit-observations
 4108285001F4,서부트럭터미널.신정동일하이빌아파트,,,,,,,,,molit-observations
 4108287001F4,강신중학교,,,,,,,,,molit-observations
@@ -225,6 +239,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4110412001F4,평택경찰서사거리,Pyeongtaek Police Station Intersection,,,,,36.9934136,127.0889872,node/11943610510,molit-observations
 4110414001F4,박애병원,,,,,,36.9922319,127.0894215,node/11943610508,molit-observations
 4110417001F4,평택역.AKPLAZA(제1승강장),,,,,,,,,molit-observations
+4110418001F4,평택역.AKPLAZA,,,,,,,,,molit-observations
 4110419001F4,우리은행,,,,,,,,,molit-observations
 4110421001F4,통복시장,,,,,,,,,molit-observations
 4110734001F4,삼성아파트,,,,,,36.9918167,127.0786167,,korean-stations
@@ -341,13 +356,17 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4116852001F4,매탄주공4.5단지,,,,,,37.2660283,127.038,node/9351714930,molit-observations
 4116853001F4,매탄성일아파트,,,,,,,,,molit-observations
 4116854001F4,매탄초교,,,,,,,,,molit-observations
+4116874001F4,영통입구,,,,,,,,,molit-observations
 4116882001F4,영통역,,,,,,37.2537667,127.0739,node/7139198202,korean-stations
+4116883001F4,영통역8번출구.수원지방법원등기국,,,,,,,,,molit-observations
 4116889001F4,광교호수공원입구.원천교사거리,,,,,,37.2709214,127.0596011,node/9351714921,molit-observations
+4116893001F4,KT동수원지사,,,,,,,,,molit-observations
 4116895001F4,구법원사거리,,,,,,37.27395,127.0471833,node/9351699686,korean-stations
 4116897001F4,아주대삼거리,,,,,,37.2741667,127.0450833,node/9351699688,korean-stations
 4116898001F4,아주대학교입구,,,,,,,,,molit-observations
 4116899001F4,아주대학교입구,,,,,,37.2758324,127.0439798,node/9351699689,korean-stations
 4116900001F4,아주대.아주대학교병원,,,,,,37.2785673,127.0438024,node/4224808406,korean-stations
+4116906001F4,아주대병원,,,,,,,,,molit-observations
 4116914001F4,임광아파트.야외음악당,,,,,,,,,molit-observations
 4116922001F4,아주대입구.우리은행,,,,,,37.2752894,127.0423937,node/6283044144,molit-observations
 4116943001F4,훼미리타워,,,,,,37.2551833,127.07455,node/7139198204,korean-stations
@@ -374,6 +393,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4118931001F4,국민은행,KB Bank,,,,,37.7016755,126.9017562,node/9086023899,molit-observations
 4119100001F4,용인터미널,,,,,,,,,molit-observations
 4119369001F4,동화휴먼시아1단지.새말입구,,,,,,,,,molit-observations
+4119434001F4,장안대후문,,,,,,,,,molit-observations
 4120001001F4,화서문로터리,,,,,,37.2843232,127.0072121,node/9362949548,molit-observations
 4120008001F4,예비군훈련장,,,,,,,,,molit-observations
 4120069001F4,덕계역_현대윤중아파트,,,,,,37.8197667,127.0568,,korean-stations
@@ -407,6 +427,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4121402001F4,한양대구리병원(중),,,,,,,,,molit-observations
 4121443001F4,도농고앞,Donong High School,,,,,37.6112364,127.1522728,node/5518769518,molit-observations
 4121971001F4,방학초등학교,,,,,,,,,molit-observations
+4122030001F4,장안어린이공원,,,,,,,,,molit-observations
 4122101001F4,송내역A,,,,,,,,,molit-observations
 4122214001F4,수원역6번출구.AK플라자,,,,,,,,,molit-observations
 4122215001F4,수원역7번출구.AK플라자,,"水原駅,AKプラザ",,,,37.267347,127.0008422,node/7213601779,molit-observations
@@ -428,9 +449,11 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4124866001F4,서울대시흥캠퍼스연구동,,,,,,,,,molit-observations
 4124871001F4,서울대시흥캠퍼스연구동,,,,,,,,,molit-observations
 4125032001F4,MTV웨이브파크정문,,,,,,,,,molit-observations
+4125234001F4,제약공단후문,,,,,,,,,molit-observations
 4125338001F4,스마트밸리,,,,,,,,,molit-observations
 4125509001F4,설악터미널,,,,,,,,,molit-observations
 4125510001F4,설악터미널,,,,,,,,,molit-observations
+4126063001F4,두곡동,,,,,,,,,molit-observations
 4126198001F4,MTV단독주택남측,,,,,,,,,molit-observations
 4126199001F4,MTV단독주택남측,,,,,,,,,molit-observations
 4126247001F4,삼송역사거리(중),,,,,,,,,molit-observations
@@ -448,15 +471,20 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4130022001F4,태릉입구역,,,,,,,,,molit-observations
 4130031001F4,불암산역,,,,,,,,,molit-observations
 4130033001F4,서그내,,,,,,,,,molit-observations
+4130150001F4,효행구청.분천교회,,,,,,,,,molit-observations
 4130156001F4,삼봉마을.신안인스빌,,,,,,,,,molit-observations
 4130157001F4,장안대학,,,,,,,,,molit-observations
+4130269001F4,대양2리,,,,,,,,,molit-observations
 4130354001F4,화성중앙병원_발안초등학교,,,,,,37.1311833,126.9115,,korean-stations
 4130356001F4,장짐교차로,,,,,,37.1356167,126.9113,,korean-stations
 4130371001F4,구장삼거리,,,,,,37.1680167,126.8960333,,korean-stations
 4130412001F4,오산농협역전지점,,,,,,,,,molit-observations
 4130419001F4,문화의거리,,,,,,,,,molit-observations
+4130426001F4,남촌오거리,,,,,,,,,molit-observations
+4130445001F4,오산역환승센터2층(1승강장),,,,,,,,,molit-observations
 4130488001F4,화성초교,,,,,,,,,molit-observations
 4130491001F4,수청주공아파트,,,,,,,,,molit-observations
+4130540001F4,영일주유소,,,,,,,,,molit-observations
 4130665001F4,태봉초교,,,,,,,,,molit-observations
 4130667001F4,신평2리.요꼴사거리,,,,,,,,,molit-observations
 4131049001F4,꽃밭_식염온천,,,,,,37.0931,126.8619,,korean-stations
@@ -490,6 +518,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4151498001F4,화랑대역2번출구,,,,,,,,,molit-observations
 4151499001F4,경춘선숲길.토끼굴앞,,,,,,,,,molit-observations
 4151586001F4,디지털미디어시티역(중),,,,,,,,,molit-observations
+4151602001F4,개봉역.영화아파트(중),,,,,,,,,molit-observations
 4151604001F4,영등포역(중),,,,,,,,,molit-observations
 4151616001F4,상봉역.중랑우체국(중),,,,,,,,,korean-stations
 4151783001F4,반월역앞,Banwol Station,,,,,37.3117618,126.9048546,node/11504805778,molit-observations
@@ -506,6 +535,9 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4170100001F4,화성행궁,,,,,,37.2840169,127.0159777,node/9360442461,molit-observations
 4170101001F4,팔달문.수원백병원,,,,,,,,,molit-observations
 4170103001F4,수원고용복지플러스센터.동수원병원.라마다호텔,,,,,,37.2775344,127.0350868,node/6283044129,molit-observations
+4170106001F4,영통역7번출구.영덕고등학교,,,,,,,,,molit-observations
+4170110001F4,래미안영통마크원2단지,,,,,,,,,molit-observations
+4170112001F4,구법원사거리,,,,,,,,,molit-observations
 4170113001F4,아주대.아주대학교병원,,,,,,37.2786578,127.0437976,node/4224808405,molit-observations
 4170148001F4,대부영광교회,,,,,,,,,molit-observations
 4170214001F4,선부고등학교,,,,,,,,,molit-observations
@@ -560,6 +592,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4176711001F4,현대아파트.다보스병원앞,,,,,,,,,molit-observations
 4176761001F4,상미마을_신갈오거리_롯데캐슬레이시티,,,,,,37.2708167,127.1026167,,korean-stations
 4176783001F4,용인터미널,,,,,,37.2328333,127.2097333,,korean-stations
+4176981001F4,오산교통차고지,,,,,,,,,molit-observations
 4177066001F4,가운휴먼시아.다산효성해링턴타워.새마을금고다산본점(중),,,,,,,,,molit-observations
 4177069001F4,가운휴먼시아.다산효성해링턴타워.새마을금고다산본점(중),,,,,,,,,molit-observations
 4177532001F4,킨텍스,KINTEX,,,,,37.6679743,126.74157,node/9063419094,molit-observations
@@ -577,6 +610,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4178749001F4,한솔마트,,,,,,36.9900503,126.8412449,node/11943606705,molit-observations
 4178763001F4,광동제약.홈플러스,,,,,,,,,molit-observations
 4178906001F4,부천체육관,,,,,,,,,molit-observations
+4179138001F4,동아아파트,,,,,,,,,molit-observations
 4179180001F4,판교역동편,,,,,,37.3954408,127.1127774,node/4530371716,molit-observations
 4179200001F4,성남역.백현마을3단지,,,,,,37.3917763,127.1180576,node/4355887872,molit-observations
 4179224001F4,한국잡월드,,,,,,,,,molit-observations
@@ -632,6 +666,7 @@ code,name,name_en,name_ja,name_hanja,name_zh_hans,name_zh_hant,latitude,longitud
 4198939001F4,발안사거리_평리,,,,,,37.1317167,126.9105333,,korean-stations
 4199024001F4,신월사거리,,,,,,,,,molit-observations
 4199255001F4,범양2차아파트,,,,,,37.8218667,127.0512,,korean-stations
+4199274001F4,석향마을,,,,,,,,,molit-observations
 4199440001F4,광탄삼거리,,,,,,,,,molit-observations
 4199514001F4,미서엔에이티,,,,,,36.986471,126.848985,node/7885510521,molit-observations
 4199528001F4,안미장리,,,,,,,,,molit-observations

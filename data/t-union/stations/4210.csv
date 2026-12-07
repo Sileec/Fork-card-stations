@@ -1,7 +1,7 @@
 code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 421000020220,南路,Nanlu,42100002,2号线,28.5560661,115.7843274,node/2657254252,tripreader-public
 421000020221,大岗,Nanchang High School,42100002,2号线,28.563878,115.784322,node/2657254253,tripreader-public
-421000020222,生米,,42100002,2号线,28.5841305,115.7227346,node/2280772560,tripreader-public
+421000020222,生米,Shengmi,42100002,2号线,28.5841305,115.7227346,node/2280772560,tripreader-public
 421000020223,九龙湖南,Jiulong Lake South,42100002,2号线,28.5832452,115.7884097,node/2651436601,tripreader-public
 421000020224,市民中心,Civic Center,42100002,2号线,28.5966779,115.7911415,node/4242431862,tripreader-public
 421000020225,鹰潭街,Yingtan Street,42100002,2号线,28.602385,115.7940236,node/2651436600,tripreader-public

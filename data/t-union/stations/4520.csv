@@ -287,11 +287,11 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520080029,大洋,Dayang,,,,452008,8号线,36.1930304,120.2845673,node/8253269144,tripreader-fork
 4520080030,红岛科技馆（方特）,Hongdao Science and Technology Museum,,,,452008,8号线,36.2002769,120.2679607,node/8253269142,tripreader-fork
 4520080031,观涛,Guantao,,,,452008,8号线,36.2081005,120.238549,node/8253269140,tripreader-fork
-4520080032,健身中心（红岛会展）,,,,,452008,8号线,36.2338224,120.2101247,relation/13068397,tripreader-fork
+4520080032,健身中心（红岛会展）,Fitness Center (Hongdao International Convention & Exhibition Center),,,,452008,8号线,36.2338224,120.2101247,relation/13068397,tripreader-fork
 4520080033,健康中心,Health Center,,,,452008,8号线,36.2306421,120.1948954,node/8253269146,tripreader-fork
 4520080034,红岛火车站,Hongdao Railway Station,,,,452008,8号线,36.2480302,120.1861651,node/8253269145,tripreader-fork
 4520080035,大涧,Dajian,,,,452008,8号线,36.2587942,120.1558768,node/8253269143,tripreader-fork
-4520080036,胶东,,,,,452008,8号线,36.3133445,120.112078,node/8989665704,tripreader-fork
+4520080036,胶东,Jiaodong,,,,452008,8号线,36.3133445,120.112078,node/8989665704,tripreader-fork
 4520080037,胶东机场,Jiaodong International Airport,,,,452008,8号线,36.3588022,120.0894241,node/9158402156,tripreader-fork
 4520080038,胶州北站,Jiaozhoubei,,,,452008,8号线,36.3960111,120.0505364,node/6201492201,tripreader-fork
 45200828,青岛北站,Qingdao North Railway Station,青島北駅,,,452008,8号线,36.1694796,120.3719797,node/5303810100,tripreader-public
@@ -320,12 +320,12 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520110033,鳌山卫,Aoshanwei,,,,452011,11号线,36.3489138,120.6560701,node/13628962534,tripreader-fork
 4520110034,山东大学,Shandong University,,,,452011,11号线,36.3688546,120.6737612,node/13628962539,tripreader-fork
 4520110035,蓝色硅谷,Oceantec Valley,,,,452011,11号线,36.3850211,120.6745259,node/13628962550,tripreader-fork
-4520110036,水泊,,,,,452011,11号线,36.4051269,120.6750137,node/13628962590,tripreader-fork
-4520110037,博览中心,,,,,452011,11号线,36.4208971,120.6996892,node/13627019965,tripreader-fork
-4520110038,温泉东,,,,,452011,11号线,36.4441344,120.6981106,node/13628962588,tripreader-fork
-4520110039,皋虞,,,,,452011,11号线,36.4638636,120.7060343,node/13628994905,tripreader-fork
-4520110040,臧村,,,,,452011,11号线,36.4677217,120.7278411,node/9450007158,tripreader-fork
-4520110041,钱谷山,,,,,452011,11号线,36.4788575,120.7555832,node/9450007163,tripreader-fork
+4520110036,水泊,Shuipo,,,,452011,11号线,36.4051269,120.6750137,node/13628962590,tripreader-fork
+4520110037,博览中心,Expo Center,,,,452011,11号线,36.4208971,120.6996892,node/13627019965,tripreader-fork
+4520110038,温泉东,Wenquan East,,,,452011,11号线,36.4441344,120.6981106,node/13628962588,tripreader-fork
+4520110039,皋虞,Gaoyu,,,,452011,11号线,36.4638636,120.7060343,node/13628994905,tripreader-fork
+4520110040,臧村,Zangcun,,,,452011,11号线,36.4677217,120.7278411,node/9450007158,tripreader-fork
+4520110041,钱谷山,Qiangu Mountain,,,,452011,11号线,36.4788575,120.7555832,node/9450007163,tripreader-fork
 4520110042,鳌山湾,Aoshan Bay,,,,452011,11号线,36.4822337,120.7920411,relation/13724104,tripreader-fork
 4520110043,王村,,,,,452011,11号线,,,,tripreader-fork
 4520110044,沙戈庄,,,,,452011,11号线,,,,tripreader-fork

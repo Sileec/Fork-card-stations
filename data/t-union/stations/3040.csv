@@ -14,7 +14,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 30400115,同济桥,Tongji Bridge,304001,1号线,31.7703244,119.9569952,node/6883763802,tripreader-public
 30400116,文化宫,Palace of Culture,304001,1号线,31.7769635,119.9594784,node/6253614266,tripreader-public
 30400117,博爱路,Boai Road,304001,1号线,31.7847273,119.9639616,node/5353379419,tripreader-public
-30400118,常州火车站,,304001,1号线,31.7888589,119.969498,way/717851976,tripreader-public
+30400118,常州火车站,Changzhou Railway Station,304001,1号线,31.7888589,119.969498,way/717851976,tripreader-public
 30400119,翠竹,Cuizhu,304001,1号线,31.7951017,119.9716387,node/5353379417,tripreader-public
 30400120,市民广场,Civic Center,304001,1号线,31.8045926,119.9703092,node/6883763803,tripreader-public
 30400121,奥体中心,Olympic Sports Center,304001,1号线,31.8132458,119.9770502,node/5353379415,tripreader-public

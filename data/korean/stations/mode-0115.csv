@@ -181,6 +181,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 800314300073,신분당선강남역,Sinbundang Line Gangnam station,シンブンダン線・カンナム駅,新盆塘线江南站,新盆塘線江南站,37.4958485587,127.0285365859,way/494828564,korean-stations
 800314500073,용암초등학교.이태원2동주민센터,"Yongam elementary school, Itaewon 2(i)-dong community service center",ヨンアム小学校、イテウォン2ドン住民センター,龙岩小学·梨泰院2洞居民中心,龍巖小學·梨泰院2洞居民中心,37.5448496669,126.9909320571,node/9796362734,korean-stations
 800315300073,홍파초등학교,,,,,37.5855971,127.0383377,,korean-stations
+800317800073,불광역3호선.서울혁신파크,,,,,,,,molit-observations
 810191800073,김포공항국제선,Gimpo Int'l Airport (international),キンポ空港・国際線,金浦机场国际航站楼,金浦機場國際航站樓,37.56531,126.801112,,korean-stations
 850100300073,수유시장.성신여대미아캠퍼스앞,"Suyu market, Sungshin Women's Univ. Mia campus",スユ市場、ソンシン女子大学校・ミアキャンパス前,水逾市场·诚信女大弥阿校区前,水逾市場·誠信女大彌阿校區前,37.6312262117,127.0241719892,,molit-observations
 850100500073,미아역.신일중고,"Mia station, Shinil Junior middle & high school",ミア駅、シニル中学・高等学校,弥阿站·信一中学,彌阿站·信一中學,37.6248696784,127.0266493048,,molit-observations
@@ -262,6 +263,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850242500073,디지털단지오거리.가산파출소,"Digital Complex Ogeori, Gasan Police Box",デジタル団地五叉路、カサン交番,数码园区五岔路口、加山派出所,數碼園區五岔路口、加山派出所,37.4798243646,126.8883314379,,korean-stations
 850254500073,남산1호터널,Namsan Tunnel 1,ナムサン（南山）一号トンネル,南山1号隧道,南山1號隧道,37.5574051765,126.9921666231,,molit-observations
 850264100073,천호역,Cheonho station,チョンホ駅,千户站,千戶站,37.5376532944,127.1270521339,,molit-observations
+850265200073,창덕궁.서울돈화문국악당,,,,,,,,molit-observations
 850268900073,홍대입구역(가상),,,,,,,,korean-stations
 850284300073,신분당선.강남역4번출구,,,,,,,,molit-observations
 850289600073,영등포소방서.타임스퀘어,,,,,,,,molit-observations
@@ -286,6 +288,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900013000073,신사중학교,Sinsa middle school,シンサ中学校,新沙中学,新沙中學,37.5229277357,127.0204991277,node/357825230,korean-stations
 900013100073,신사중학교,Sinsa middle school,シンサ中学校,新沙中学,新沙中學,37.523733,127.021302,node/357935608,korean-stations
 900013400073,신사역1번출구,Sinsa station exit 1,シンサ駅1番出口,新沙站1号出口,新沙站1號出口,37.5168574262,127.0217344165,node/357883705,korean-stations
+900013500073,신사동고개,,,,,,,,molit-observations
 900014300073,신사역3번출구,,,,,,,,molit-observations
 900017200073,봉은사.삼성1파출소앞,"Bongeunsa, Samsung 1(il) police precinct",ポンウンサ、サムソン1交番前,奉恩寺·三成1派出所前,奉恩寺·三成1派出所前,37.5149677625,127.0594353837,node/357825260,korean-stations
 900017300073,봉은사역3번출구.삼성1파출소,"Bongeunsa station exit 3, Samsung 1(il) police precinct",ポンウンサ駅3番出口、サムソン1交番,奉恩寺站3号出口·三成1派出所,奉恩寺站3號出口·三成1派出所,37.5151079658,127.0601628839,node/357935852,korean-stations

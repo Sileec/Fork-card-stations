@@ -1318,6 +1318,46 @@
       "objects-way-202253216": {
         "url": "https://api.openstreetmap.org/api/0.6/ways.json?ways=202253216,717851976,764201434,837511729,899361044,899361045,917311630,966514099,966515816,996270383,1009539152,1011184530,1086183848,1137444279,1270619366,1453033817",
         "sha256": "433af7c0f585dbe69a3f3ae4abafbe1fc2273452a08c49aae9021ba0e451036d"
+      },
+      "2026-12-07-node-01": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=35722742,127263177,270230517,414558595,694517354,1226476733,1226476825,1226477102,1361129314,1408034407,1408034516,1408034560,1408034647,1408034676,1408034697,1583217741,1583217902,1652505362,1652646131,1652646155,1652646159,1652646165,1652646169,1654247977,1672941859",
+        "sha256": "174f024f502b1071b36e605920c0231655bd72b1e8f160ddff37c49b1db3a9ec"
+      },
+      "2026-12-07-node-02": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=1802535930,1802535941,1802535949,1802595177,1802595184,1819087384,1930752188,1930752190,1938418680,1984756119,2010768183,2099399332,2099430244,2280772560,2462518741,2462518746,2462543540,2462912872,2462937719,2462937721,2462937723,2462948264,2462949367,2463036097,2463036108",
+        "sha256": "c05111a5e2f1cd00a1d777c4d61aff8d3b6c043661980f168589695ae408a98d"
+      },
+      "2026-12-07-node-03": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=2501844495,3196681654,4448942197,4656392931,4656392932,4656392937,4708113057,5365586568,5430434767,5442212133,5578481526,6172569922,6172569927,6172569930,6172569931,6172569934,6172569938,6172569943,6786771119,6838446690,6838446725,6838446726,6838446762,6893718079,6898436238",
+        "sha256": "0e34e3445eca30ba025cf3626780ffdee802c6f06fb4663deca4904433b1bfb6"
+      },
+      "2026-12-07-node-04": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=6898474812,7099222588,7099222589,7099222595,7099222609,7099222610,7099222613,7099222614,7099222615,7099222616,7099222620,7357921368,7548997391,7605612401,7666452144,7687024678,7687024679,7930649661,8018396578,8018396579,8018396582,8022286488,8069593852,8069593863,8162951988",
+        "sha256": "f613dd3bae57bf7c4acd0728628e6c03ed953b4eb5708bfc59a63a4bc91ae806"
+      },
+      "2026-12-07-node-05": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=8162951990,8259080342,8270403747,8395851375,8453216531,8454361480,8676796685,8711051408,8711051409,8711051413,8711075956,8711080924,8736064118,8756066324,8840524848,8948967845,8957895490,8985401527,8985401528,8985401530,8988340199,8989665704,9274358861,9287642701,9287642703",
+        "sha256": "ce129bd468fa6829c91f2e305083278663c2ed08d225e88a56e21f6d80fc848e"
+      },
+      "2026-12-07-node-06": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=9287642704,9287642706,9287659656,9287659657,9450007158,9450007163,9570091046,9570091047,9660934592,9794903180,9795124836,9929861044,10288256400,10295316888,10655378373,10911073042,10926382598,10926401267,10926401271,10926401272,10926401273,10926401274,10926401297,11224418444,11224418450",
+        "sha256": "ec58aaedb3d5fe9e5eb44bf70d5e3bdabafbb19df1a51de086f0254331958d32"
+      },
+      "2026-12-07-node-07": {
+        "url": "https://api.openstreetmap.org/api/0.6/nodes.json?nodes=11224434151,11328669749,12022610594,12070438801,12074652901,12074652910,12080252737,12299823361,12761852351,12798456764,13069526403,13069526406,13461612564,13461971296,13627019965,13628962588,13628962590,13628994905,14066156267,14251151025,14385636400",
+        "sha256": "a3361201b3545e9a2bbacd26d9fce52a0429b5f5d36d23523f4935fbbc765a52"
+      },
+      "2026-12-07-relation-01": {
+        "url": "https://api.openstreetmap.org/api/0.6/relations.json?relations=1667375,1667376,2061635,2061711,2061713,2334368,2433160,3255587,5456344,5490397,5611110,5611111,6705866,6705867,7894588,8489964,10149400,10164420,10467351,10467352,11257187,11257189,12108850,12542585,12791162",
+        "sha256": "72d4f23853642a8ab5bba102e1a22624868d08a34f0a399f38180241b578b1a3"
+      },
+      "2026-12-07-relation-02": {
+        "url": "https://api.openstreetmap.org/api/0.6/relations.json?relations=12791163,12935362,12935363,12942002,13068397,13068448,13068449,13540932,13540933,15804056,15804057,17876036,17876039,18356557,18356558,19083793,19083800,19442544,19442545,19656186",
+        "sha256": "f8ce2adc90cbd8e761589c4404eea293555a541c29902d067d1a10715879551e"
+      },
+      "2026-12-07-way-01": {
+        "url": "https://api.openstreetmap.org/api/0.6/ways.json?ways=717851976,739809097,857129312,857129313,857129316,857129321,917311630,1270619366",
+        "sha256": "72e1c6087feac5bbb05ab6db3ce584e24d59a9e7d162efdca9353d36a0c1aa58"
       }
     },
     "city_boundary_sha256": "9691752a4324b722b353611da04f4b7a7f73e8a43d3686115538db16aa98a8db",
@@ -1402,6 +1442,74 @@
       "nanjing-stations": {
         "url": "https://www.metroman.cn/en/cities/nanjing/stations",
         "sha256": "dc419cc1b10a1e061443e6e05950b0f760696e33ed2360af1dde64fb04b1815c"
+      },
+      "metroman-guiyang-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/guiyang/stations",
+        "sha256": "54ea5763a1c8a0e8e03c8c28efd6a2957cb46c70cec63a656da9fef7b509ab08"
+      },
+      "metroman-changsha-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/changsha/stations",
+        "sha256": "c8f618883481a7f152355f0de7d702ff12508f1aded10a183ac012a774613ef0"
+      },
+      "metroman-hangzhou-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/hangzhou/stations",
+        "sha256": "33c2ea122423c994b52fd41c8cc3b7711d586f38d432c5f220a674fc8895d62f"
+      },
+      "metroman-tianjin-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/tianjin/stations",
+        "sha256": "49f5f5ed7c6d9cd5a308dba3ff6b272103d9b0df08caaacb9b8c109a2583df5c"
+      },
+      "metroman-xuzhou-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/xuzhou/stations",
+        "sha256": "8291ea8268d0a70c4c4dcefd82fe9c9bf3561077b5908370f0f08923b9d8c145"
+      },
+      "metroman-shanghai-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/shanghai/stations",
+        "sha256": "7f65b60196aeb2867fa3ce2cfac64af81963310fc10b246a56fb9f841e8db596"
+      },
+      "metroman-wuxi-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/wuxi/stations",
+        "sha256": "aad044d7d9570da9a66349e3baba87bc5c8799dd09f61661ae5fe8fb890999a9"
+      },
+      "metroman-qingdao-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/qingdao/stations",
+        "sha256": "acf601b16a2b36ae945dd61c166b12e13009e6c658cad658fa4758d9702d9feb"
+      },
+      "metroman-nanjing-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/nanjing/stations",
+        "sha256": "dc419cc1b10a1e061443e6e05950b0f760696e33ed2360af1dde64fb04b1815c"
+      },
+      "metroman-beijing-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/beijing/stations",
+        "sha256": "91df9400f1fa984c6ff564f86379cb71000ce13a9d11dba1711f008add1c2b31"
+      },
+      "metroman-shenyang-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/shenyang/stations",
+        "sha256": "21d8c582142fa18ea9ea8ce2de8e6207dfb92984a19e5c914363ac3aab1febf8"
+      },
+      "metroman-luoyang-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/luoyang/stations",
+        "sha256": "84fe4360cbee3f0fcbe2273c14af894fb8aa271203f861788c0c7efc125cc911"
+      },
+      "metroman-changzhou-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/changzhou/stations",
+        "sha256": "d99abc3fd0164b905ae3f1ada5886ce2fefec31121c2167d4ee826e1270498ce"
+      },
+      "metroman-suzhou-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/suzhou/stations",
+        "sha256": "ae7637a854416adcd71c78f1d6b91d93421bc3eb1f666d6579ee3871d0af510d"
+      },
+      "metroman-ningbo-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/ningbo/stations",
+        "sha256": "b6f32e9f52c3a04023d7785cea0209b4c63f32c276dad02f994708adf9f13e48"
+      },
+      "metroman-chongqing-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/chongqing/stations",
+        "sha256": "23ae0b98c8f3d0f4b23ce5bf1b2c002f0e7c37755c32f07f90ef1b4578089736"
+      },
+      "metroman-nanchang-2026-12-07": {
+        "url": "https://www.metroman.cn/en/cities/nanchang/stations",
+        "sha256": "9cc8006f03bbcc9d76004fc8dbc525f7a8897306f9917034241362a2a7a8d32c"
       }
     },
     "published_route_sources": [
